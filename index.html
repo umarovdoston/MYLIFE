@@ -191,9 +191,10 @@ nav.sub a:hover,nav.sub a:focus-visible{background:var(--fire);color:#fff;outlin
 </header>
 <nav class="lnav" id="lnav" aria-label="LOTR bo'limlari">
  <span>Uzuklar hukmdori olami</span>
- <a href="#lotr-olami">LOTR olami</a>
- <a href="#hobbit">Hobbit</a>
- <a href="#lotr">Uzuklar hukmdori</a>
+ <a href="#lotr-olami">Umumiy</a>
+ <a href="#lotr-kinolar">Kinolar</a>
+ <a href="#lotr-seriallar">Seriallar</a>
+ <a href="#lotr-kitoblar">Kitoblar</a>
  <a href="#xronologiya">Xronologiya</a>
  <a href="#obrazlar">Obrazlar</a>
  <a href="#tavsiyalar">Tavsiyalar</a>
@@ -402,6 +403,60 @@ nav.sub a:hover,nav.sub a:focus-visible{background:var(--fire);color:#fff;outlin
  </div>
 </section>
 
+<section class="band view" id="lotr-kinolar">
+ <div class="in">
+  <div class="crumb"><a href="#kutubxona">Kinolar</a> / <a href="#lotr-olami">LOTR</a> / Kinolar</div>
+  <h2>LOTR kinolari</h2>
+  <p>O'rta Yer haqidagi barcha to'liq metrajli filmlar. Ko'rganlaringiz belgilangan; posterni bossangiz, syujet va obrazlar sahifasi ochiladi.</p>
+  <h3 style="margin-top:22px">Piter Jekson: Uzuklar hukmdori (2001–2003)</h3>
+  <div class="grid" id="lk1" style="margin:14px 0 26px"></div>
+  <h3>Piter Jekson: Hobbit (2012–2014)</h3>
+  <div class="grid" id="lk2" style="margin:14px 0 26px"></div>
+  <h3>Boshqa filmlar</h3>
+  <div class="grid" id="lk3" style="margin:14px 0 26px"></div>
+  <p class="note">Qayerda ko'rish mumkinligi davlatga qarab farq qiladi: <a href="https://www.justwatch.com/" style="color:var(--fire)">JustWatch</a> saytida film nomini qidirib, O'zbekistonda qaysi rasmiy platformada borligini ko'rish mumkin.</p>
+ </div>
+</section>
+
+<section class="band view" id="lotr-seriallar">
+ <div class="in">
+  <div class="crumb"><a href="#kutubxona">Kinolar</a> / <a href="#lotr-olami">LOTR</a> / Seriallar</div>
+  <h2>LOTR seriallari</h2>
+  <div class="hub" style="background:linear-gradient(110deg,#0c0d10 0%,rgba(12,13,16,.7) 50%,rgba(12,13,16,.15)),linear-gradient(160deg,#2f5f8a,#1a2a3a 55%,#8a6a1c)">
+   <div><span class="chip">Serial · 2022– · Ko'rilmagan</span><h3>Qudrat uzuklari</h3><p>The Lord of the Rings: The Rings of Power. Amazon Prime Video. Siz ko'rgan voqealardan minglab yil oldin, Ikkinchi davrda: uzuklar qanday yasalgani, Sauronning qaytishi va Numenor.</p></div>
+  </div>
+  <div class="kpis">
+   <div><b>3</b><span>mavsum (2022, 2024, 2026)</span></div>
+   <div><b>8</b><span>har mavsumda qism</span></div>
+   <div><b>~$250 mln</b><span>faqat ekranlashtirish huquqi narxi</span></div>
+   <div><b>II davr</b><span>voqealar vaqti</span></div>
+  </div>
+  <div class="tl" id="ls-seasons"></div>
+  <div class="two">
+   <div><h3>Asosiy obrazlar</h3><ul class="diff" id="ls-cast"></ul></div>
+   <div><h3>Bilib qo'ying</h3>
+    <ul class="diff">
+     <li><b>Manba</b>"Uzuklar hukmdori" kitobi va uning ilovalari. Serial mualliflarida "Silmarillion" va "Tugallanmagan hikoyalar"ga huquq yo'q edi, shuning uchun ko'p narsa o'ylab topilgan.</li>
+     <li><b>Tomoshabinlar fikri</b>Vizual tomoni maqtalgan, lekin kitobdan chetga chiqishlar ko'p muxlislar orasida bahs uyg'otgan.</li>
+     <li><b>Kimlar uchun</b>Agar LOTR olamini yana ko'rmoqchi bo'lsangiz va Sauronning "boshlanishi" qiziq bo'lsa.</li>
+    </ul>
+   </div>
+  </div>
+  <p class="note">Manba: Tolkien Gateway, TheOneRing.net. Rasmiy tomosha: Amazon Prime Video.</p>
+ </div>
+</section>
+
+<section class="band view" id="lotr-kitoblar">
+ <div class="in">
+  <div class="crumb"><a href="#kutubxona">Kinolar</a> / <a href="#lotr-olami">LOTR</a> / Kitoblar</div>
+  <h2>LOTR kitoblari</h2>
+  <p>Filmlar va serial olingan Tolkien kitoblari, o'qish tartibida. O'qiganingizni menga yozing, "o'qildi" deb belgilab, bahoingizni qo'yaman.</p>
+  <div class="grid" id="lb-p" style="margin:18px 0 26px"></div>
+  <div class="tl" id="lb-tl"></div>
+  <p class="note">Rasmiy nashrlarni kitob do'konlarida, Amazon Kindle yoki Google Play Kitoblar orqali olish mumkin.</p>
+ </div>
+</section>
+
 <div id="franchises"></div>
 
 <section class="band view" id="obrazlar">
@@ -578,7 +633,7 @@ const diagram=f=>{
 
 document.getElementById('franchises').innerHTML=FR.map(f=>`<section class="band fr view" id="${f.id}">
  <div class="in">
-  <div class="crumb"><a href="#kutubxona">Kinolar</a> / <a href="#lotr-olami">LOTR</a> / ${esc(f.name)}</div>
+  <div class="crumb"><a href="#kutubxona">Kinolar</a> / <a href="#lotr-olami">LOTR</a> / <a href="#lotr-kinolar">Kinolar</a> / ${esc(f.name)}</div>
   <div class="fhead"><div><h2>${esc(f.name)}</h2><p>${esc(f.kind)}, ${esc(f.years)}, rejissyor ${esc(f.dir)}. Manba: ${esc(f.src.title)}, ${esc(f.src.author)}, ${esc(f.src.year)}.</p><p class="note">${esc(f.src.note)}</p></div></div>
   <div class="parts">${f.parts.map((p,i)=>`<div class="part"><h3>${i+1}. ${esc(p.t)}</h3><div class="meta">${esc(p.en)} · ${p.y} · ${p.min} daqiqa</div><p>${esc(p.s)}</p><div class="myr">Mening bahoim: ${rate(p.rate)}</div></div>`).join('')}</div>
   <h3>Obrazlar xaritasi</h3>
@@ -597,7 +652,7 @@ const route=()=>{let h=location.hash.slice(1),t=null;const el=h&&document.getEle
  if(el&&!el.classList.contains('view')){const v=el.closest('.view');if(v){t=el;h=v.id}}
  if(!document.querySelector('.view#'+CSS.escape(h||'x')))h='bosh';
  document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id===h));
- const LV=['lotr-olami','hobbit','lotr','xronologiya','obrazlar','tavsiyalar'],inL=LV.includes(h),top=inL?'kutubxona':h;document.getElementById('lnav').classList.toggle('on',inL);document.querySelectorAll('#lnav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h));
+ const LV=['lotr-olami','lotr-kinolar','lotr-seriallar','lotr-kitoblar','hobbit','lotr','xronologiya','obrazlar','tavsiyalar'],inL=LV.includes(h),top=inL?'kutubxona':h;document.getElementById('lnav').classList.toggle('on',inL);const lh=(h==='hobbit'||h==='lotr')?'lotr-kinolar':h;document.querySelectorAll('#lnav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+lh));
  document.querySelectorAll('#menu a').forEach(a=>{const on=a.getAttribute('href')==='#'+top;a.classList.toggle('on',on);if(on){const n=a.parentElement;n.scrollLeft=a.offsetLeft-n.offsetLeft-16}});
  const go=()=>t?t.scrollIntoView():scrollTo(0,0);go();requestAnimationFrame(go)};
 addEventListener('hashchange',route);addEventListener('load',()=>setTimeout(route,0));
@@ -606,7 +661,7 @@ const BOOKS=[
  ['1937','Hobbit','Bolalar uchun sarguzasht: Bilbo va mittilar sayohati. Eng yengil kirish nuqtasi.','O\'qishni shundan boshlang'],
  ['1954–1955','Uzuklar hukmdori','Asosiy roman: 6 kitob va ilovalar (O\'rta Yer tarixi, shajaralar, tillar).','Filmlaringizning asosi'],
  ['1977','Silmarillion','Dunyoning yaratilishidan Birinchi davr oxirigacha: elflar, Morgot va Silmarillar. O\'g\'li Kristofer Tolkien nashr qilgan.','Chuqurroq tarix'],
- ['1980','Tugallanmagan hikoyalar','Numenor, Isildurning o\'limi, Gendalf va boshqa sehrgarlar haqida qo\'shimcha hikoyalar.','"Qudrat uzuklari" serialiga manba'],
+ ['1980','Tugallanmagan hikoyalar','Numenor, Isildurning o\'limi, Gendalf va boshqa sehrgarlar haqida qo\'shimcha hikoyalar.','Ikkinchi davr haqida ko\'proq'],
  ['2007','Hurin bolalari','Birinchi davrdagi fojiali qahramon Turin Turambar hikoyasi, to\'liq roman holida.','Eng qorong\'i hikoya'],
  ['1983–1996','O\'rta Yer tarixi (12 tom)','Tolkienning qoralamalari va variantlari. Faqat juda qiziqqanlar uchun.','Muxlislar uchun']
 ];
@@ -684,6 +739,22 @@ document.getElementById('o-tbl').innerHTML='<tr><th>Film</th><th>Yil</th><th>Kas
 document.getElementById('o-adapt').innerHTML=ADAPT.map(([y,t,d])=>`<div class="row"><div class="yr">${esc(y)}</div><div><b>${esc(t)}</b><br>${esc(d)}</div></div>`).join('');
 document.getElementById('bookp').innerHTML=BOOKS.slice(0,3).map(([y,t,d],j)=>poster({t,y:y,href:'#o-kitob',badge:'Kitob',i:3+j,sub:'J. R. R. Tolkien'})).join('')+RECS.filter(r=>/Kitob|Manga/.test(r[2])&&!/Tolkien/.test(r[2])).map(([t,k,s],j)=>poster({t:s.replace(/^(Kitob|Manga), /,''),y:'→ '+t,href:'#tavsiyalar',badge:/Manga/.test(s)?'Manga':'Kitob',i:8+j,sub:t})).join('');
 document.getElementById('serp').innerHTML=RECS.map((r,j)=>[r,j]).filter(([r])=>/Serial/.test(r[1])).map(([[t,k,s],j])=>poster({t,y:k,href:'#tavsiyalar',badge:/manga/i.test(s)?'Manga':'Kitob',i:6+j,sub:s})).join('');
+
+
+const posterOf=(t,y,i,badge,sub,href,r)=>poster({t,y,href,badge,r,i,sub});
+let li=0;const FP=f=>f.parts.map((p,k)=>posterOf(p.t,p.y+' · '+p.min+' daq',li++,p.rate==null?'Ko\'rildi':'★ '+p.rate+'/10',p.en,'#'+f.id,p.rate!=null)).join('');
+document.getElementById('lk1').innerHTML=FP(FR.find(f=>f.id==='lotr'));
+document.getElementById('lk2').innerHTML=FP(FR.find(f=>f.id==='hobbit'));
+document.getElementById('lk3').innerHTML=[
+ ['Rohirrimlar urushi','2024 · anime','Ko\'rilmagan','Rohan qiroli Helm haqida'],
+ ['Gollum ovi','2027-dekabr','Kutilmoqda','Endi Serkis rejissyorligida'],
+ ['Uzuklar hukmdori (Bakshi)','1978 · animatsiya','Ko\'rilmagan','Klassik animatsion versiya']
+].map(([t,y,b,sub],j)=>posterOf(t,y,9+j,b,sub,'#o-yana')).join('');
+const SEAS=[['1-mavsum','2022-yil 1-sentyabr','8 qism. Galadriel Sauronni qidiradi, Numenor va janubiy yerlar; oxirida Halbrand aslida kim ekani ochiladi.'],['2-mavsum','2024-yil 29-avgust','8 qism. Sauron "Annatar" qiyofasida Kelebrimborni aldaydi, mittilar va odamlar uchun uzuklar yasaladi.'],['3-mavsum','2026-yil 11-noyabr','8 qism. Yangi mavsum, hozir efirda.']];
+document.getElementById('ls-seasons').innerHTML=SEAS.map(([a,b,c],i)=>`<div class="row${i==2?' big':''}"><div class="yr">${esc(a)}<small>${esc(b)}</small></div><div>${esc(c)}</div></div>`).join('');
+document.getElementById('ls-cast').innerHTML=[['Galadriel','Morfid Klark: yosh, jangovar Galadriel'],['Elrond','Robert Aramayo'],['Sauron (Halbrand / Annatar)','Charli Vikers'],['Kelebrimbor','Charlz Edvards: uzuklarni yasagan elf ustasi'],['Isildur','Maksim Boldri'],['Gil-galad','Benjamin Uoker: elflar oliy qiroli']].map(([a,b])=>`<li><b>${esc(a)}</b>${esc(b)}</li>`).join('');
+document.getElementById('lb-p').innerHTML=BOOKS.map(([y,t,d,n],j)=>posterOf(t,y,3+j,'O\'qilmagan',n,'#lotr-kitoblar')).join('');
+document.getElementById('lb-tl').innerHTML=BOOKS.map(([y,t,d,n])=>`<div class="row"><div class="yr">${esc(y)}</div><div><b>${esc(t)}</b><span class="tag k">${esc(n)}</span><br>${esc(d)}</div></div>`).join('');
 
 route();
 }
