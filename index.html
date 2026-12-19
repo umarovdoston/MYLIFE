@@ -83,6 +83,32 @@ footer p{color:var(--mute)}
 .cap{padding:8px 2px 0;font-size:15px;font-weight:600;line-height:1.3}
 .cap span{display:block;font-weight:400;color:var(--mute);font-size:14px}
 @media(prefers-reduced-motion:reduce){.art{transition:none}}
+/* olam */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;margin:22px 0}
+.kpis div{background:var(--panel);border-radius:12px;padding:16px}
+.kpis b{display:block;font:700 32px/1.1 Cinzel,serif;color:var(--fire)}
+.kpis span{font-size:15px;color:var(--mute)}
+nav.sub{display:flex;gap:6px;flex-wrap:nowrap;padding:6px 0 10px;border-bottom:1px solid var(--line);margin-bottom:8px}
+nav.sub a{flex:none;text-decoration:none;padding:9px 14px;border-radius:999px;background:var(--panel);font-size:15px;font-weight:600;min-height:40px}
+nav.sub a:hover,nav.sub a:focus-visible{background:var(--fire);color:#fff;outline:none}
+.sec{padding-top:36px}
+.sec h3{font-size:clamp(22px,3vw,28px);margin-bottom:14px}
+.rings{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:10px}
+.ring{display:flex;gap:14px;align-items:flex-start;background:var(--panel);border-radius:12px;padding:16px}
+.ring>b{flex:none;width:56px;height:56px;border-radius:50%;border:5px solid #8a8f98;display:grid;place-items:center;font:700 22px Cinzel,serif}
+.ring.one>b{border-color:#d8b04a;color:#d8b04a}
+.ring h4{margin:0 0 4px;font-size:18px}.ring p{margin:0;font-size:15px;color:var(--mute)}
+.bars{display:grid;gap:10px;margin:16px 0 20px}
+.bar{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) auto;gap:12px;align-items:center;font-size:15px}
+.bar i{display:block;height:22px;border-radius:4px;background:var(--fire)}
+.bar em{font-style:normal;font-weight:700}
+@media(max-width:600px){.bar{grid-template-columns:1fr auto}.bar i{grid-column:1/-1;grid-row:2}}
+.tbl{width:100%;border-collapse:collapse;font-size:15px;min-width:520px}
+.tbl th,.tbl td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}
+.tbl th{color:var(--mute);font-weight:600}
+.src-list{padding-left:20px}.src-list li{margin-bottom:6px}.src-list a{color:var(--fire)}
+.empty{border:1px dashed var(--line);border-radius:14px;padding:22px;margin-top:18px}
+.empty b{font-size:19px}
 /* hero */
 .hero{background:var(--forest);color:#eef3ee;padding-bottom:0;padding-top:clamp(20px,3vw,40px)}
 .hero .top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:end}
@@ -150,7 +176,10 @@ footer p{color:var(--mute)}
  <a class="logo" href="#bosh"><i></i>MYLIFE</a>
  <nav aria-label="Sayt menyusi" id="menu">
   <a href="#bosh">Bosh sahifa</a>
-  <a href="#kutubxona">Kutubxona</a>
+  <a href="#kutubxona">Kinolar</a>
+  <a href="#seriallar">Seriallar</a>
+  <a href="#kitoblar">Kitoblar</a>
+  <a href="#lotr-olami">LOTR olami</a>
   <a href="#hobbit">Hobbit</a>
   <a href="#lotr">Uzuklar hukmdori</a>
   <a href="#xronologiya">Xronologiya</a>
@@ -196,7 +225,7 @@ footer p{color:var(--mute)}
   <h1>Uzuklar hukmdori</h1>
   <div class="meta">2001–2003 · 3 film · Fentezi · Rejissyor Piter Jekson · Manba: Tolkien kitobi</div>
   <p>Frodo va to'qqiz kishilik Birodarlik Hukmdor Uzukni Halokat tog'ida yo'q qilish uchun Mordorga yo'l oladi. Do'stlik, vasvasa va kichkina odamning katta jasorati haqida.</p>
-  <div class="acts"><a class="btn" href="#lotr">Batafsil</a><a class="btn gh" href="#hobbit">Hobbit trilogiyasi</a><a class="btn gh" href="#xronologiya">Xronologiya</a></div>
+  <div class="acts"><a class="btn" href="#lotr">Batafsil</a><a class="btn gh" href="#hobbit">Hobbit trilogiyasi</a><a class="btn gh" href="#lotr-olami">LOTR olami</a></div>
  </div>
 </section>
 <div class="strip" id="stats"></div>
@@ -216,7 +245,10 @@ footer p{color:var(--mute)}
  <div class="in">
   <h2>Bo'limlar</h2>
   <div class="quick">
-   <a href="#kutubxona"><b>Kutubxona</b><span>Ko'rilgan barcha kino va seriallar, baholar bilan</span></a>
+   <a href="#lotr-olami"><b>LOTR olami</b><span>Tolkien, kitoblar, joylar, xalqlar, uzuklar, davrlar va faktlar</span></a>
+   <a href="#kutubxona"><b>Kinolar</b><span>Ko'rilgan barcha filmlar, baholar bilan</span></a>
+   <a href="#seriallar"><b>Seriallar</b><span>Ko'rilgan seriallar va tavsiyalar</span></a>
+   <a href="#kitoblar"><b>Kitoblar</b><span>O'qilgan kitoblar va ularning ekran versiyalari</span></a>
    <a href="#hobbit"><b>Hobbit</b><span>3 film: syujet, obrazlar xaritasi, kitob farqlari</span></a>
    <a href="#lotr"><b>Uzuklar hukmdori</b><span>3 film: syujet, obrazlar xaritasi, kitob farqlari</span></a>
    <a href="#xronologiya"><b>Xronologiya</b><span>Ikkala trilogiya bitta tarixda</span></a>
@@ -230,7 +262,7 @@ footer p{color:var(--mute)}
 
 <section class="band view" id="kutubxona">
  <div class="in">
-  <h2>Kutubxona</h2>
+  <h2>Kinolar</h2>
   <p>Har bir franshiza manbasi bilan. Baho bo'sh bo'lsa, menga chatda yozing ("Fellowship 9/10"), shu yerga qo'shaman.</p>
   <div class="grid" id="libp" style="margin:18px 0 36px"></div>
   <h2>Franshizalar</h2>
@@ -243,6 +275,122 @@ footer p{color:var(--mute)}
   <h2>O'rta Yer xronologiyasi</h2>
   <p>Ikkala trilogiya bitta tarixning qismlari: Hobbit 2941-yilda, Uzuklar hukmdori 3018–3019-yillarda bo'ladi. Ikkalasini bog'laydigan ip — Uzuk.</p>
   <div class="tl" id="tl"></div>
+ </div>
+</section>
+
+<section class="band view" id="lotr-olami">
+ <div class="in">
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / LOTR olami</div>
+  <h2>O'rta Yer olami: Tolkien yaratgan dunyo</h2>
+  <p>Hobbit va Uzuklar hukmdori orqasidagi butun olam: muallif, kitoblar, xaritadagi joylar, xalqlar, Qudrat uzuklari, davrlar, filmlar va qiziqarli faktlar. Ochiq manbalar asosida o'zbek tilida jamlangan.</p>
+  <div class="kpis">
+   <div><b>150 mln+</b><span>"Uzuklar hukmdori" kitobi sotilgan nusxa</span></div>
+   <div><b>17</b><span>LOTR filmlari olgan Oskar (30 nominatsiyadan)</span></div>
+   <div><b>$5,8 mlrd</b><span>6 ta filmning butun dunyo kassasi (taxminan)</span></div>
+   <div><b>~11 yil</b><span>Tolkien romanni yozgan vaqt (1937–1948)</span></div>
+  </div>
+  <nav class="sub scroll" aria-label="LOTR olami bo'limlari">
+   <a href="#o-muallif">Muallif</a><a href="#o-kitob">Kitoblar</a><a href="#o-joy">Joylar</a><a href="#o-xalq">Xalqlar</a><a href="#o-uzuk">Uzuklar</a><a href="#o-davr">Davrlar</a><a href="#o-film">Filmlar</a><a href="#o-yana">Boshqa ekranlashtirishlar</a><a href="#o-fakt">Faktlar</a><a href="#o-manba">Manbalar</a>
+  </nav>
+
+  <article class="sec" id="o-muallif">
+   <h3>Muallif: J. R. R. Tolkien (1892–1973)</h3>
+   <div class="two">
+    <div>
+     <p>Jon Ronald Ruel Tolkien 1892-yil 3-yanvarda Janubiy Afrikaning Blumfontein shahrida tug'ilgan, 1973-yil 2-sentyabrda Angliyada vafot etgan. U Oksford universitetida qadimgi ingliz tili va adabiyoti professori, ya'ni tilshunos (filolog) bo'lgan.</p>
+     <p>Tolkien avval tillarni o'ylab topgan (elflarning kvenya va sindarin tillari), keyin shu tillarda gapiradigan xalqlar va ularning tarixini yozgan. Uning o'zi aytganidek, hikoyalar tillarga "uy" bo'lishi uchun yaratilgan.</p>
+    </div>
+    <div>
+     <p><b>Nimadan ilhomlangan:</b> Birinchi jahon urushi (1916-yilda Somma jangida qatnashgan), qadimgi ingliz dostoni "Beovulf", skandinav afsonalari va fin eposi "Kalevala".</p>
+     <p><b>Do'stlari:</b> "Narniya xronikalari" muallifi K. S. Lyuis bilan birga "Inklinglar" adabiy to'garagida bo'lgan.</p>
+     <p><b>Asosiy g'oyalar:</b> yaxshilik va yovuzlik kurashi, kamtarlikning g'urur ustidan g'alabasi, rahm-shafqat va hokimiyatning odamni buzishi.</p>
+    </div>
+   </div>
+  </article>
+
+  <article class="sec" id="o-kitob">
+   <h3>Tolkien kitoblari: qaysi tartibda o'qish kerak</h3>
+   <div class="tl" id="o-books"></div>
+   <p class="note">"Uzuklar hukmdori" aslida bitta roman: Tolkien uni oltita "kitob" va ilovalar sifatida yozgan, nashriyot qog'oz qimmatligi uchun uch tomga bo'lgan. Tomlar 1954-yil 29-iyul, 1954-yil 11-noyabr va 1955-yil 20-oktyabrda chiqqan.</p>
+  </article>
+
+  <article class="sec" id="o-joy">
+   <h3>Asosiy joylar: g'arbdan sharqqa</h3>
+   <div class="arch" id="o-places"></div>
+  </article>
+
+  <article class="sec" id="o-xalq">
+   <h3>O'rta Yer xalqlari</h3>
+   <div class="arch" id="o-races"></div>
+  </article>
+
+  <article class="sec" id="o-uzuk">
+   <h3>Qudrat uzuklari: 3 + 7 + 9 + 1</h3>
+   <p>Ikkinchi davrda elf ustasi Kelebrimbor Sauron (o'zini "Annatar", ya'ni "Sovg'alar egasi" deb tanishtirgan) yordamida uzuklar yasaydi. Sauron esa yashirincha Halokat tog'ida Hukmdor uzugini yasab, qolganlarini boshqarmoqchi bo'ladi.</p>
+   <div class="rings" id="o-rings"></div>
+  </article>
+
+  <article class="sec" id="o-davr">
+   <h3>O'rta Yer davrlari</h3>
+   <div class="tl" id="o-ages"></div>
+  </article>
+
+  <article class="sec" id="o-film">
+   <h3>Piter Jekson filmlari raqamlarda</h3>
+   <p>Butun dunyo kassasi, million dollarda. Eng ko'p ishlagan film "Qirolning qaytishi" bo'ldi va 11 Oskar bilan "Titanik" hamda "Ben-Gur" rekordini takrorladi.</p>
+   <div class="bars" id="o-bars"></div>
+   <div class="scroll"><table class="tbl" id="o-tbl"></table></div>
+   <p class="note">Kassa: The Numbers va Vikipediya. Oskar: Vikipediyadagi mukofotlar ro'yxati. Hobbit filmlari byudjeti alohida e'lon qilinmagani uchun ko'rsatilmadi.</p>
+  </article>
+
+  <article class="sec" id="o-yana">
+   <h3>Boshqa ekranlashtirishlar</h3>
+   <div class="tl" id="o-adapt"></div>
+  </article>
+
+  <article class="sec" id="o-fakt">
+   <h3>Qiziqarli faktlar</h3>
+   <div class="arch" id="o-facts"></div>
+  </article>
+
+  <article class="sec" id="o-manba">
+   <h3>Manbalar</h3>
+   <ul class="src-list">
+    <li><a href="https://tolkiengateway.net/wiki/The_Lord_of_the_Rings">Tolkien Gateway: The Lord of the Rings</a> (yozilish tarixi, nashr sanalari, sotuvlar)</li>
+    <li><a href="https://en.wikipedia.org/wiki/List_of_accolades_received_by_The_Lord_of_the_Rings_film_series">Vikipediya: LOTR filmlari mukofotlari</a> (Oskar, kassa, byudjet)</li>
+    <li><a href="https://www.the-numbers.com/movies/franchise/Hobbit-The">The Numbers: Hobbit filmlari kassasi</a></li>
+    <li><a href="https://www.theonering.net/torwp/2026/05/11/121807-rings-of-power-season-3-release-date-confirmed-for-november-11-on-prime-video/">TheOneRing.net: "Qudrat uzuklari" 3-mavsumi</a></li>
+    <li><a href="https://nerdist.com/article/lord-of-the-rings-the-hunt-for-gollum-sets-december-2027-release-date/">Nerdist: "Gollum ovi" filmi sanasi</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/J._R._R._Tolkien">Vikipediya: J. R. R. Tolkien</a></li>
+   </ul>
+   <p class="note">Matnlar manbalardan ko'chirilmagan, o'zbek tilida qayta yozilgan. Ma'lumotlar 2026-yil dekabr holatiga.</p>
+  </article>
+ </div>
+</section>
+
+<section class="band view" id="kitoblar">
+ <div class="in">
+  <h2>Kitoblar</h2>
+  <p>O'qigan kitoblaringiz shu yerda turadi: muallif, qachon o'qilgani, bahoingiz va qaysi kino yoki serial shu kitobdan olingani.</p>
+  <div class="empty">
+   <b>Hozircha o'qilgan kitob qo'shilmagan</b>
+   <p>Menga kitob nomini va bahoingizni yozing, masalan "Hobbit kitobini o'qiganman, 9/10". Men uni shu yerga qo'shaman va unga bog'liq filmlar bilan ulayman.</p>
+  </div>
+  <h3 style="margin-top:28px">Kinolaringizga bog'liq kitoblar</h3>
+  <div class="grid" id="bookp"></div>
+ </div>
+</section>
+
+<section class="band view" id="seriallar">
+ <div class="in">
+  <h2>Seriallar</h2>
+  <p>Ko'rgan seriallaringiz shu yerda turadi: mavsumlar, syujet, obrazlar va manbasi (kitob yoki manga).</p>
+  <div class="empty">
+   <b>Hozircha ko'rilgan serial qo'shilmagan</b>
+   <p>Serial nomini va bahoingizni yozing, masalan "Taxtlar o'yini, 8/10". Men uni shu yerga qo'shaman.</p>
+  </div>
+  <h3 style="margin-top:28px">Tavsiya qilingan seriallar</h3>
+  <div class="grid" id="serp"></div>
  </div>
 </section>
 
@@ -268,7 +416,7 @@ footer p{color:var(--mute)}
 <footer class="band">
  <div class="in">
   <p><b style="color:#fff">Yangi kino qo'shish yoki tuzatish.</b> Kinoni ko'rib bo'lgach, loyihada nomini va bahoingizni yozing, yoki sahifaning kerakli joyiga izoh (comment) qoldiring. Claude saytni o'sha yerda yangilaydi.</p>
-  <p>MYLIFE · Doston uchun shaxsiy kino kutubxonasi · Oxirgi yangilanish: 2026-12-19</p>
+  <p>MYLIFE · Doston uchun shaxsiy kino kutubxonasi · Oxirgi yangilanish: 2026-12-19 (LOTR olami)</p>
  </div>
 </footer>
 
@@ -422,7 +570,7 @@ const diagram=f=>{
 
 document.getElementById('franchises').innerHTML=FR.map(f=>`<section class="band fr view" id="${f.id}">
  <div class="in">
-  <div class="crumb"><a href="#kutubxona">Kutubxona</a> / ${esc(f.name)}</div>
+  <div class="crumb"><a href="#kutubxona">Kinolar</a> / ${esc(f.name)}</div>
   <div class="fhead"><div><h2>${esc(f.name)}</h2><p>${esc(f.kind)}, ${esc(f.years)}, rejissyor ${esc(f.dir)}. Manba: ${esc(f.src.title)}, ${esc(f.src.author)}, ${esc(f.src.year)}.</p><p class="note">${esc(f.src.note)}</p></div></div>
   <div class="parts">${f.parts.map((p,i)=>`<div class="part"><h3>${i+1}. ${esc(p.t)}</h3><div class="meta">${esc(p.en)} · ${p.y} · ${p.min} daqiqa</div><p>${esc(p.s)}</p><div class="myr">Mening bahoim: ${rate(p.rate)}</div></div>`).join('')}</div>
   <h3>Obrazlar xaritasi</h3>
@@ -432,17 +580,102 @@ document.getElementById('franchises').innerHTML=FR.map(f=>`<section class="band 
    <div><h3>Kitob va film farqlari</h3><ul class="diff">${f.diffs.map(([a,b])=>`<li><b>${esc(a)}</b>${esc(b)}</li>`).join('')}</ul></div>
    <div><h3>Hayotiy saboqlar</h3>${f.lessons.map(([a,b])=>`<div class="lesson"><q>${esc(a.replace(/^"|"$/g,''))}</q><span>${esc(b)}</span></div>`).join('')}</div>
   </div>
-  <div class="pager">${FR.filter(g=>g!==f).map(g=>`<a href="#${g.id}">Keyingi: ${esc(g.name)}</a>`).join('')}<a href="#xronologiya">Xronologiya</a></div>
+  <div class="pager">${FR.filter(g=>g!==f).map(g=>`<a href="#${g.id}">Keyingi: ${esc(g.name)}</a>`).join('')}<a href="#lotr-olami">LOTR olami</a></div>
  </div>
 </section>`).join('');
 
 document.getElementById('arch').innerHTML=ARCH.map(([a,b])=>`<div><b>${esc(a)}</b><p>${esc(b)}</p></div>`).join('');
-const route=()=>{let h=location.hash.slice(1);if(!document.querySelector('.view#'+CSS.escape(h||'x')))h='bosh';
+const route=()=>{let h=location.hash.slice(1),t=null;const el=h&&document.getElementById(h);
+ if(el&&!el.classList.contains('view')){const v=el.closest('.view');if(v){t=el;h=v.id}}
+ if(!document.querySelector('.view#'+CSS.escape(h||'x')))h='bosh';
  document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id===h));
  document.querySelectorAll('#menu a').forEach(a=>{const on=a.getAttribute('href')==='#'+h;a.classList.toggle('on',on);if(on){const n=a.parentElement;n.scrollLeft=a.offsetLeft-n.offsetLeft-16}});
- window.scrollTo(0,0);requestAnimationFrame(()=>scrollTo(0,0))};
-addEventListener('hashchange',route);addEventListener('load',()=>setTimeout(()=>scrollTo(0,0),0));
+ const go=()=>t?t.scrollIntoView():scrollTo(0,0);go();requestAnimationFrame(go)};
+addEventListener('hashchange',route);addEventListener('load',()=>setTimeout(route,0));
 document.getElementById('recs').innerHTML=RECS.map(([t,k,s,w],j)=>`<div>${recP[j].replace('href="#tavsiyalar"','href="#tavsiyalar" tabindex="-1"')}<p class="why">${esc(w)}</p></div>`).join('');
+const BOOKS=[
+ ['1937','Hobbit','Bolalar uchun sarguzasht: Bilbo va mittilar sayohati. Eng yengil kirish nuqtasi.','O\'qishni shundan boshlang'],
+ ['1954–1955','Uzuklar hukmdori','Asosiy roman: 6 kitob va ilovalar (O\'rta Yer tarixi, shajaralar, tillar).','Filmlaringizning asosi'],
+ ['1977','Silmarillion','Dunyoning yaratilishidan Birinchi davr oxirigacha: elflar, Morgot va Silmarillar. O\'g\'li Kristofer Tolkien nashr qilgan.','Chuqurroq tarix'],
+ ['1980','Tugallanmagan hikoyalar','Numenor, Isildurning o\'limi, Gendalf va boshqa sehrgarlar haqida qo\'shimcha hikoyalar.','"Qudrat uzuklari" serialiga manba'],
+ ['2007','Hurin bolalari','Birinchi davrdagi fojiali qahramon Turin Turambar hikoyasi, to\'liq roman holida.','Eng qorong\'i hikoya'],
+ ['1983–1996','O\'rta Yer tarixi (12 tom)','Tolkienning qoralamalari va variantlari. Faqat juda qiziqqanlar uchun.','Muxlislar uchun']
+];
+const PLACES=[
+ ['Shir','Hobbitlar yurti: yashil tepaliklar, tinch hayot. Bilbo va Frodoning uyi Beg-Endda.'],
+ ['Rivendell (Imladris)','Elrondning elf vodiysi. Birodarlik shu yerda kengashda tuzilgan.'],
+ ['Moriya (Khazad-dum)','Tog\' ostidagi ulkan mitti shahri. Gendalf shu yerda Balrog bilan jang qilgan.'],
+ ['Lotlorien','Galadriel va Keleborn yashaydigan oltin daraxtli elf o\'rmoni.'],
+ ['Izengard','Sarumanning Ortank minorasi. Keyin entlar uni suv bilan bosgan.'],
+ ['Rohan','Otliqlar yurti, qirol Teoden. Xelm jarligi shu yerda.'],
+ ['Gondor','Odamlarning eng katta qirolligi. Poytaxti Minas Tirit, Aragorn shu taxtga qaytgan.'],
+ ['Mordor','Sauronning qora mamlakati: Barad-dur minorasi va Halokat tog\'i.'],
+ ['Mirkvud','Trandual elflari va o\'rgimchaklar o\'rmoni (Hobbit).'],
+ ['Erebor (Yolg\'iz tog\')','Mittilar qirolligi, Smaug tortib olgan xazina (Hobbit).']
+];
+const RACES=[
+ ['Elflar','O\'lmas, dono va go\'zal. Dunyodan charchab, oxirida G\'arbga suzib ketadi. Vakillari: Elrond, Galadriel, Legolas, Arven.'],
+ ['Odamlar','Umri qisqa, lekin kuchli va o\'zgaruvchan; "o\'lim" ular uchun sovg\'a deyiladi. Vakillari: Aragorn, Boromir, Eovin, Bard.'],
+ ['Mittilar (gnomlar)','Tog\' ostida yashovchi usta va konchilar, qaysar va g\'ururli. Vakillari: Torin, Gimli.'],
+ ['Hobbitlar','Kichkina, tinchliksevar, ovqat va qulaylikni sevuvchi xalq. Vakillari: Bilbo, Frodo, Sem, Merri, Pippin.'],
+ ['Sehrgarlar (Istari)','Odam qiyofasidagi farishtasimon ruhlar (Mayarlar), Sauronga qarshi yuborilgan. Gendalf, Saruman, Radagast.'],
+ ['Orklar','Sauron va Saruman qo\'shini. Afsonaga ko\'ra, buzib yuborilgan mavjudotlar. Uruk-xaylar ularning kuchlirog\'i.'],
+ ['Entlar','Daraxtlarning cho\'ponlari, juda sekin va juda kuchli. Yetakchisi Daraxtsoqol.'],
+ ['Sauron','Mayar ruhi, Morgotning shogirdi. Ikkinchi va Uchinchi davrlarning asosiy dushmani.']
+];
+const RINGS=[
+ ['3','Elflar uchun','Narya, Nenya, Vilya. Sauron tegmagan, shuning uchun toza qolgan. Gendalf, Galadriel va Elrondda bo\'lgan.'],
+ ['7','Mittilar qirollari uchun','Boylik va ochko\'zlikni kuchaytirgan; ko\'pi ajdaholar tomonidan yo\'q qilingan yoki Sauronga qaytgan.'],
+ ['9','Odamlar qirollari uchun','Egalarini Nazgullarga, ya\'ni Uzuk qullariga aylantirgan.'],
+ ['1','Hukmdor uzugi','Sauron kuchining bir qismi shu uzukda. Faqat Halokat tog\'ining olovida yo\'q qilish mumkin edi.']
+];
+const AGES=[
+ ['Yaratilish','Eru Iluvatar va Aynurlar musiqasi bilan dunyo (Arda) paydo bo\'ladi. Melkor (keyin Morgot) isyon qiladi.'],
+ ['Birinchi davr','Elflar va Morgot o\'rtasida Silmarillar uchun urush. Oxirida Morgot dunyodan haydaladi. ("Silmarillion")'],
+ ['Ikkinchi davr','Odamlarning Numenor oroli gullaydi va g\'arq bo\'ladi. Qudrat uzuklari yasaladi, Oxirgi ittifoq Sauronni yengadi.'],
+ ['Uchinchi davr','Uzuk yo\'qoladi va topiladi: "Hobbit" va "Uzuklar hukmdori" voqealari. Sauron butunlay quladi.'],
+ ['To\'rtinchi davr','Elflar ketadi, odamlar davri boshlanadi. Aragorn va uning avlodlari hukmronligi.']
+];
+const FILMS=[
+ ['Uzuk birodarligi',2001,872,93,'13 / 4'],
+ ['Ikki qal\'a',2002,926,94,'6 / 2'],
+ ['Qirolning qaytishi',2003,1120,94,'11 / 11'],
+ ['Kutilmagan sayohat',2012,1015,null,'3 / 0'],
+ ['Smaug vayronasi',2013,959,null,'3 / 0'],
+ ['Besh qo\'shin jangi',2014,940,null,'1 / 0']
+];
+const ADAPT=[
+ ['1977','Hobbit (multfilm)','Rankin/Bass studiyasining televizion multfilmi.'],
+ ['1978','Uzuklar hukmdori (Ralf Bakshi)','Animatsion film, hikoyaning faqat birinchi yarmini qamragan.'],
+ ['1980','Qirolning qaytishi (multfilm)','Rankin/Bass davomi, televizion.'],
+ ['2001–2003','Piter Jekson trilogiyasi','Yangi Zelandiyada uchala film birga suratga olingan.'],
+ ['2012–2014','Hobbit trilogiyasi','Yana Piter Jekson, bitta kitobdan uchta film.'],
+ ['2022–','Qudrat uzuklari (serial)','Amazon Prime Video, Ikkinchi davr. 3-mavsum 2026-yil 11-noyabrda boshlangan.'],
+ ['2024','Rohirrimlar urushi (anime)','Teodendan 200 yil oldingi Rohan qiroli Helm haqida.'],
+ ['2027-dek','Gollum ovi','Endi Serkis rejissyorligidagi yangi film, 2027-yil 17-dekabrga rejalashtirilgan.']
+];
+const FACTS=[
+ ['Tillar birinchi','Tolkien hikoyalardan oldin elf tillarini yaratgan; kvenya fin tilidan, sindarin uels tilidan ilhomlangan.'],
+ ['Bitta roman','Tolkien uch tomga bo\'lishni "sun\'iy" deb bilgan, asar unga ko\'ra bitta kitob.'],
+ ['Yangi Zelandiya','Uchala film bir vaqtda, bir yildan ortiq davom etgan suratga olishda yaratilgan.'],
+ ['Kristofer Li','Sarumanni o\'ynagan aktyor Tolkienni hayotda uchratgan yagona asosiy aktyor bo\'lgan.'],
+ ['Gollum texnologiyasi','Endi Serkis harakatni yozib olish (motion capture) texnologiyasi bilan Gollumni jonlantirgan; bu kinoda yangi davr boshlagan.'],
+ ['11 dan 11','"Qirolning qaytishi" barcha 11 nominatsiyasida g\'olib bo\'lgan: bu hali ham rekord.']
+];
+document.getElementById('o-books').innerHTML=BOOKS.map(([y,t,d,n])=>`<div class="row"><div class="yr">${esc(y)}</div><div><b>${esc(t)}</b><span class="tag k">${esc(n)}</span><br>${esc(d)}</div></div>`).join('');
+const cards=a=>a.map(([t,d])=>`<div><b>${esc(t)}</b><p>${esc(d)}</p></div>`).join('');
+document.getElementById('o-places').innerHTML=cards(PLACES);
+document.getElementById('o-races').innerHTML=cards(RACES);
+document.getElementById('o-facts').innerHTML=cards(FACTS);
+document.getElementById('o-rings').innerHTML=RINGS.map(([n,t,d])=>`<div class="ring${n==='1'?' one':''}"><b>${n}</b><div><h4>${esc(t)}</h4><p>${esc(d)}</p></div></div>`).join('');
+document.getElementById('o-ages').innerHTML=AGES.map(([t,d],i)=>`<div class="row${i==3?' big':''}"><div class="yr">${esc(t)}</div><div>${esc(d)}</div></div>`).join('');
+const mx=Math.max(...FILMS.map(f=>f[2]));
+document.getElementById('o-bars').innerHTML=FILMS.map(([t,y,b])=>`<div class="bar"><span>${esc(t)} (${y})</span><i style="width:${(b/mx*100).toFixed(1)}%"></i><em>$${b} mln</em></div>`).join('');
+document.getElementById('o-tbl').innerHTML='<tr><th>Film</th><th>Yil</th><th>Kassa</th><th>Byudjet</th><th>Oskar (nom. / g\'alaba)</th></tr>'+FILMS.map(([t,y,b,bu,o])=>`<tr><td>${esc(t)}</td><td>${y}</td><td>$${b} mln</td><td>${bu?'$'+bu+' mln':'—'}</td><td>${esc(o)}</td></tr>`).join('');
+document.getElementById('o-adapt').innerHTML=ADAPT.map(([y,t,d])=>`<div class="row"><div class="yr">${esc(y)}</div><div><b>${esc(t)}</b><br>${esc(d)}</div></div>`).join('');
+document.getElementById('bookp').innerHTML=BOOKS.slice(0,3).map(([y,t,d],j)=>poster({t,y:y,href:'#o-kitob',badge:'Kitob',i:3+j,sub:'J. R. R. Tolkien'})).join('')+RECS.filter(r=>/Kitob|Manga/.test(r[2])&&!/Tolkien/.test(r[2])).map(([t,k,s],j)=>poster({t:s.replace(/^(Kitob|Manga), /,''),y:'→ '+t,href:'#tavsiyalar',badge:/Manga/.test(s)?'Manga':'Kitob',i:8+j,sub:t})).join('');
+document.getElementById('serp').innerHTML=RECS.map((r,j)=>[r,j]).filter(([r])=>/Serial/.test(r[1])).map(([[t,k,s],j])=>poster({t,y:k,href:'#tavsiyalar',badge:/manga/i.test(s)?'Manga':'Kitob',i:6+j,sub:s})).join('');
+
 route();
 }
 </script>
