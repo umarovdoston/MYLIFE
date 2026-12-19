@@ -47,6 +47,7 @@ a{color:inherit}
 .pager a:hover{border-color:var(--fire)}
 .quick{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-top:22px}
 .quick a{background:var(--panel);border-radius:12px;padding:16px;text-decoration:none}
+.quick .qk{background:var(--panel);border-radius:12px;padding:16px}
 .quick b{display:block;font:700 19px Cinzel,serif}.quick span{font-size:15px;color:var(--mute)}
 footer{background:#08090b;border-top:1px solid var(--line);color:var(--mute);font-size:15px}
 footer p{color:var(--mute)}
@@ -231,49 +232,32 @@ h4.wo{margin:0 0 8px;font-size:17px;color:var(--fire)}
 <main>
 <div class="view" id="bosh">
 <section class="banner">
- <svg viewBox="0 0 1200 300" preserveAspectRatio="xMaxYMax slice" aria-hidden="true" role="img" aria-label="O'rta Yer manzarasi: Shir tepaliklari, Tumanli tog'lar, Yolg'iz tog' va Halokat tog'i">
-   <defs>
-    <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b5643"/><stop offset="1" stop-color="#9ab9a3"/></linearGradient>
-    <linearGradient id="lava" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7a3d"/><stop offset="1" stop-color="#b8261a"/></linearGradient>
-   </defs>
-   <rect width="1200" height="300" fill="url(#sk)"/>
-   <circle cx="850" cy="60" r="22" fill="#f4e7c8" opacity=".85"/>
-   <!-- far misty mountains -->
-   <path d="M0 210 L90 150 L150 190 L230 120 L300 180 L370 110 L440 175 L520 130 L600 200 L1200 200 L1200 300 L0 300Z" fill="#7d9b88"/>
-   <path d="M230 120 L250 140 L238 138 L230 150 L220 136 L210 140Z M370 110 L390 132 L376 130 L370 142 L360 128 L352 130Z" fill="#e9efe9"/>
-   
-   <!-- lonely mountain -->
-   <path d="M560 230 L680 95 L720 120 L800 230Z" fill="#4c6a58"/>
-   <path d="M680 95 L720 120 L800 230 L700 230Z" fill="#3a5546"/>
-   
-   <!-- mount doom -->
-   <path d="M900 260 L1010 120 L1040 120 L1160 260Z" fill="#2a2420"/>
-   <path d="M1025 120 L1040 120 L1160 260 L1060 260Z" fill="#1a1613"/>
-   <path d="M1010 120 L1040 120 L1032 150 L1022 175 L1016 140Z" fill="url(#lava)"/>
-   <path d="M1012 118 C1000 90 1030 80 1020 50 C1045 70 1035 95 1040 118Z" fill="#5a4a44" opacity=".7"/>
-   
-   <!-- shire hills -->
-   <path d="M0 300 L0 240 C80 200 160 200 240 235 C300 210 380 215 440 250 L440 300Z" fill="#3f7a4f"/>
-   <path d="M0 300 L0 262 C90 236 180 240 260 270 L260 300Z" fill="#2f6340"/>
-   <circle cx="150" cy="262" r="14" fill="#1d3a28"/><circle cx="150" cy="262" r="9" fill="#d8b04a"/><circle cx="150" cy="262" r="2" fill="#1d3a28"/>
-   
-   <!-- path of the journey -->
-   <path d="M165 262 C320 270 480 250 640 235 C780 222 880 250 1010 175" fill="none" stroke="#f4e7c8" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
-   <path d="M0 300 L1200 300 L1200 280 C1000 272 800 290 600 284 C400 278 200 292 0 282Z" fill="#1d3f2f"/>
-  </svg>
+ <svg viewBox="0 0 1200 300" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+  <defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14161c"/><stop offset=".55" stop-color="#2a1416"/><stop offset="1" stop-color="#e8442a"/></linearGradient>
+  <radialGradient id="hl" cx=".8" cy=".35" r=".5"><stop offset="0" stop-color="#ffd9a8" stop-opacity=".55"/><stop offset="1" stop-color="#ffd9a8" stop-opacity="0"/></radialGradient></defs>
+  <rect width="1200" height="300" fill="url(#hg)"/><rect width="1200" height="300" fill="url(#hl)"/>
+  <g fill="#fff" opacity=".55"><circle cx="640" cy="40" r="1.4"/><circle cx="720" cy="90" r="1"/><circle cx="1100" cy="30" r="1.6"/><circle cx="1010" cy="70" r="1"/><circle cx="880" cy="25" r="1.2"/><circle cx="1160" cy="120" r="1"/><circle cx="780" cy="150" r="1.3"/></g>
+  <g transform="rotate(-12 900 170)"><rect x="620" y="130" width="640" height="78" fill="#0c0d10" opacity=".85"/>
+   <g fill="#e9e2d0" opacity=".8"><rect x="630" y="136" width="14" height="9" rx="2"/><rect x="660" y="136" width="14" height="9" rx="2"/><rect x="690" y="136" width="14" height="9" rx="2"/><rect x="720" y="136" width="14" height="9" rx="2"/><rect x="750" y="136" width="14" height="9" rx="2"/><rect x="780" y="136" width="14" height="9" rx="2"/><rect x="810" y="136" width="14" height="9" rx="2"/><rect x="840" y="136" width="14" height="9" rx="2"/><rect x="870" y="136" width="14" height="9" rx="2"/><rect x="900" y="136" width="14" height="9" rx="2"/><rect x="930" y="136" width="14" height="9" rx="2"/><rect x="960" y="136" width="14" height="9" rx="2"/><rect x="990" y="136" width="14" height="9" rx="2"/><rect x="1020" y="136" width="14" height="9" rx="2"/><rect x="1050" y="136" width="14" height="9" rx="2"/><rect x="1080" y="136" width="14" height="9" rx="2"/><rect x="1110" y="136" width="14" height="9" rx="2"/><rect x="1140" y="136" width="14" height="9" rx="2"/><rect x="1170" y="136" width="14" height="9" rx="2"/><rect x="1200" y="136" width="14" height="9" rx="2"/><rect x="1230" y="136" width="14" height="9" rx="2"/></g>
+   <g fill="#e9e2d0" opacity=".8"><rect x="630" y="193" width="14" height="9" rx="2"/><rect x="660" y="193" width="14" height="9" rx="2"/><rect x="690" y="193" width="14" height="9" rx="2"/><rect x="720" y="193" width="14" height="9" rx="2"/><rect x="750" y="193" width="14" height="9" rx="2"/><rect x="780" y="193" width="14" height="9" rx="2"/><rect x="810" y="193" width="14" height="9" rx="2"/><rect x="840" y="193" width="14" height="9" rx="2"/><rect x="870" y="193" width="14" height="9" rx="2"/><rect x="900" y="193" width="14" height="9" rx="2"/><rect x="930" y="193" width="14" height="9" rx="2"/><rect x="960" y="193" width="14" height="9" rx="2"/><rect x="990" y="193" width="14" height="9" rx="2"/><rect x="1020" y="193" width="14" height="9" rx="2"/><rect x="1050" y="193" width="14" height="9" rx="2"/><rect x="1080" y="193" width="14" height="9" rx="2"/><rect x="1110" y="193" width="14" height="9" rx="2"/><rect x="1140" y="193" width="14" height="9" rx="2"/><rect x="1170" y="193" width="14" height="9" rx="2"/><rect x="1200" y="193" width="14" height="9" rx="2"/><rect x="1230" y="193" width="14" height="9" rx="2"/></g>
+   <g opacity=".9"><rect x="680" y="150" width="90" height="38" fill="#3e5068"/><rect x="790" y="150" width="90" height="38" fill="#8a5a1e"/><rect x="900" y="150" width="90" height="38" fill="#7a2f2f"/><rect x="1010" y="150" width="90" height="38" fill="#2b6243"/><rect x="1120" y="150" width="90" height="38" fill="#5a3a7a"/></g></g>
+ </svg>
  <div class="txt">
-  <span class="chip">Ko'rildi · 2026-dekabr</span>
-  <h1>Uzuklar hukmdori</h1>
-  <div class="meta">2001–2003 · 3 film · Fentezi · Rejissyor Piter Jekson · Manba: Tolkien kitobi</div>
-  <p>Frodo va to'qqiz kishilik Birodarlik Hukmdor Uzukni Halokat tog'ida yo'q qilish uchun Mordorga yo'l oladi. Do'stlik, vasvasa va kichkina odamning katta jasorati haqida.</p>
-  <div class="acts"><a class="btn" href="#lotr">Batafsil</a><a class="btn gh" href="#hobbit">Hobbit trilogiyasi</a><a class="btn gh" href="#sw-olami">Star Wars</a></div>
+  <span class="chip">Shaxsiy kutubxona</span>
+  <h1>MYLIFE</h1>
+  <div class="meta">Kinolar · Seriallar · Kitoblar · Hayot saboqlari</div>
+  <p>Ko'rgan kinolarim, seriallarim va o'qigan kitoblarim bir joyda: qayta ko'rmasdan eslash uchun qisqa mazmun, qahramonlar sxemasi, xronologiya va o'z bahoim.</p>
+  <div class="acts"><a class="btn" href="#lotr-olami">LOTR</a><a class="btn gh" href="#sw-olami">Star Wars</a></div>
  </div>
 </section>
 <div class="strip" id="stats"></div>
 <section class="band">
  <div class="in">
-  <div class="rowh"><h2>Ko'rilganlar</h2><div class="nb"><button type="button" data-r="r1" data-d="-1" aria-label="Oldingi">‹</button><button type="button" data-r="r1" data-d="1" aria-label="Keyingi">›</button></div></div>
-  <div class="rail" id="r1"></div>
+  <h2>Franshizalar</h2>
+  <div class="hubs">
+   <a class="hub" href="#lotr-olami"><div><span class="chip">Franshiza</span><h3>Uzuklar hukmdori olami</h3><p>Hobbit, Uzuklar hukmdori, Qudrat uzuklari va Tolkien kitoblari.</p><div class="prog" id="pg-lotr"></div><b class="btn">Ichiga kirish</b></div></a>
+   <a class="hub" href="#sw-olami" style="background:linear-gradient(110deg,#0c0d10 0%,rgba(12,13,16,.75) 45%,rgba(12,13,16,.15)),linear-gradient(160deg,#0b1a3a,#05060a 55%,#7a1010)"><div><span class="chip">Franshiza</span><h3>Star Wars</h3><p>Skayuoker dostoni, Mandalorian, Andor va galaktika kitoblari.</p><div class="prog" id="pg-sw"></div><b class="btn">Ichiga kirish</b></div></a>
+  </div>
  </div>
 </section>
 <section class="band" style="padding-top:0">
@@ -284,12 +268,19 @@ h4.wo{margin:0 0 8px;font-size:17px;color:var(--fire)}
 </section>
 <section class="band" style="padding-top:0">
  <div class="in">
+  <h2>Yaqinda chiqadi</h2>
+  <div class="tl" id="soon"></div>
+ </div>
+</section>
+<section class="band" style="padding-top:0">
+ <div class="in">
   <h2>Qidiruv</h2>
   <form class="srch" id="hs" role="search"><input id="hq" type="search" placeholder="Film, serial, kitob, qahramon yoki joy nomi..." aria-label="Saytdan qidirish"><button class="btn" type="submit">Qidirish</button></form>
-  <h2 style="margin-top:34px">Franshizalar</h2>
+  <h2 style="margin-top:34px">Qanday ishlaydi</h2>
   <div class="quick">
-   <a href="#lotr-olami"><b>LOTR</b><span id="qp-lotr"></span></a>
-   <a href="#sw-olami"><b>Star Wars</b><span id="qp-sw"></span></a>
+   <div class="qk"><b>1. Ko'ring yoki o'qing</b><span>Kino, serial yoki kitobni tugating.</span></div>
+   <div class="qk"><b>2. Menga yozing</b><span>Nomi va bahoingiz, masalan "Andor 9/10".</span></div>
+   <div class="qk"><b>3. Saytda paydo bo'ladi</b><span>Qisqa mazmun, sxema, saboqlar va bahoingiz bilan.</span></div>
   </div>
  </div>
 </section>
@@ -595,7 +586,7 @@ h4.wo{margin:0 0 8px;font-size:17px;color:var(--fire)}
 <footer class="band">
  <div class="in">
   <p><b style="color:#fff">Yangi kino qo'shish yoki tuzatish.</b> Kinoni ko'rib bo'lgach, loyihada nomini va bahoingizni yozing, yoki sahifaning kerakli joyiga izoh (comment) qoldiring. Claude saytni o'sha yerda yangilaydi.</p>
-  <p>MYLIFE · Doston uchun shaxsiy kino kutubxonasi · Oxirgi yangilanish: 2026-12-19 (menyu: LOTR, Star Wars)</p>
+  <p>MYLIFE · Doston uchun shaxsiy kino kutubxonasi · Oxirgi yangilanish: 2026-12-19 (yangi bosh sahifa)</p>
  </div>
 </footer>
 
@@ -705,7 +696,7 @@ const RECS=[
 const allParts=FR.flatMap(f=>f.parts);
 const mins=allParts.reduce((a,p)=>a+p.min,0);
 document.getElementById('stats').innerHTML=[
- [allParts.length,'film ko\'rilgan'],[FR.length,'franshiza'],[Math.round(mins/60),'soat ekranda'],[new Set(FR.map(f=>f.src.author)).size,'muallif (Tolkien)']
+ [allParts.length,'film ko\'rilgan'],[0,'serial ko\'rilgan'],[0,'kitob o\'qilgan'],[Math.round(mins/60),'soat ekranda'],[2,'franshiza']
 ].map(([n,l])=>`<div><b>${n}</b><span>${esc(l)}</span></div>`).join('');
 
 const COL=[['#8a5a1e','#1a0f06'],['#9a2c12','#160605'],['#4a5260','#0d0f13'],['#2b6243','#08120c'],['#3e5068','#0b0f16'],['#8a6a1c','#130d04'],
@@ -716,7 +707,6 @@ const LK=(q,kind)=>{const e=encodeURIComponent;return kind==='book'?`<a href="ht
 const poster=({t,sub,y,href,badge,r,i,cap,q,kind})=>{const a=`<a class="pst" href="${href||'#'}"><div class="art" style="--a:${COL[i%COL.length][0]};--b:${COL[i%COL.length][1]}">${motif(i)}<span class="badge${r?' r':''}">${esc(badge)}</span><b>${esc(t)}</b><small>${esc(y)}</small></div><div class="cap">${esc(cap||t)}<span>${esc(sub)}</span></div></a>`;return q?`<div class="pw">${a}<div class="lk">${LK(q,kind)}</div></div>`:a};
 let pi=0;
 const watchedP=FR.flatMap(f=>f.parts.map((p,k)=>poster({q:(f.id==='lotr'?'The Lord of the Rings ':'The Hobbit ')+p.en,t:p.t,y:p.y+' · '+p.min+' daq',href:'#'+f.id,badge:p.rate==null?'Ko\'rildi':'★ '+p.rate+'/10',r:p.rate!=null,i:pi++,sub:f.name+', '+(k+1)+'-qism'}))).join('');
-document.getElementById('r1').innerHTML=watchedP;
 const recP=RECS.map(([t,k,s,w],j)=>poster({t,y:k,href:'#tavsiyalar',badge:/manga/i.test(s)?'Manga':'Kitob',i:6+j,sub:s}));
 document.getElementById('r2').innerHTML=recP.join('');
 document.querySelectorAll('.rowh button').forEach(b=>b.addEventListener('click',()=>{const r=document.getElementById(b.dataset.r);r.scrollBy({left:+b.dataset.d*r.clientWidth*.8,behavior:'smooth'})}));
@@ -936,8 +926,11 @@ const PB=(n,m,l)=>`<span><b>${n}/${m}</b> ${esc(l)}<i><em style="width:${m?Math.
 const lotrW=FR.reduce((a,f)=>a+f.parts.length,0),lotrT=lotrW+3;
 const PR={'pg-lotr':PB(lotrW,lotrT,'film')+PB(0,1,'serial')+PB(0,BOOKS.length,'kitob'),'pg-sw':PB(0,SWF.length,'film')+PB(0,SWS.length,'serial')+PB(0,SWB.length,'kitob'),'pg-lb':PB(0,BOOKS.length,'o\'qilgan'),'pg-swb':PB(0,SWB.length,'o\'qilgan')};
 Object.entries(PR).forEach(([k,v])=>{const e=document.getElementById(k);if(e)e.innerHTML=v});
-document.getElementById('qp-lotr').textContent=`${lotrW}/${lotrT} film ko'rilgan`;
-document.getElementById('qp-sw').textContent=`0/${SWF.length} film · boshlanmagan`;
+document.getElementById('soon').innerHTML=[
+ ['Hozir efirda','Qudrat uzuklari, 3-mavsum','LOTR · 2026-yil 11-noyabrdan, Prime Video','#lotr-seriallar'],
+ ['2027-may','Star Wars: Starfighter','Star Wars · yangi kino, rejissyor Shon Levi','#sw-kinolar'],
+ ['2027-dekabr','Gollum ovi','LOTR · yangi kino, rejissyor Endi Serkis','#lotr-kinolar']
+].map(([y,t,d,h])=>`<div class="row"><div class="yr">${esc(y)}</div><div><a href="${h}"><b>${esc(t)}</b></a><br>${esc(d)}</div></div>`).join('');
 // Qidiruv
 const IDX=[];const ad=(t,k,h,d)=>IDX.push({t,k,h,d:d||''});
 FR.forEach(f=>{f.parts.forEach(p=>ad(p.t,'Film · '+f.name,'#'+f.id,p.en+' '+p.y));f.nodes.forEach(n=>ad(n[0],'Qahramon · '+f.name,'#'+f.id,''))});
