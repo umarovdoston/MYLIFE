@@ -48,6 +48,10 @@ a{color:inherit}
 .quick{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-top:22px}
 .quick a{background:var(--panel);border-radius:12px;padding:16px;text-decoration:none}
 .quick .qk{background:var(--panel);border-radius:12px;padding:16px}
+.maps{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px;margin-top:18px}
+.map{margin:0;background:var(--panel);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.map img{display:block;width:100%;height:240px;object-fit:contain;background:#f3eee2}
+.map figcaption{padding:14px 16px}.map figcaption b{display:block;font:700 19px Cinzel,serif;margin:8px 0 4px}.map p{margin:0 0 8px;color:#d7dbe0}.map small{color:var(--mute)}
 .quick b{display:block;font:700 19px Cinzel,serif}.quick span{font-size:15px;color:var(--mute)}
 footer{background:#08090b;border-top:1px solid var(--line);color:var(--mute);font-size:15px}
 footer p{color:var(--mute)}
@@ -225,6 +229,7 @@ h4.wo{margin:0 0 8px;font-size:17px;color:var(--fire)}
  <a href="#lotr-kinolar">Kinolar</a>
  <a href="#lotr-seriallar">Seriallar</a>
  <a href="#lotr-kitoblar">Kitoblar</a>
+ <a href="#lotr-xarita">Xaritalar</a>
  <a href="#xronologiya">Xronologiya</a>
  <a href="#obrazlar">Obrazlar</a>
  <a href="#tavsiyalar">Tavsiyalar</a>
@@ -423,6 +428,21 @@ h4.wo{margin:0 0 8px;font-size:17px;color:var(--fire)}
  </div>
 </section>
 
+<section class="band view" id="lotr-xarita">
+ <div class="in">
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#lotr-olami">LOTR</a> / Xaritalar</div>
+  <h2>Tolkien dunyosi xaritalari</h2>
+  <p>Har bir davr uchun ochiq litsenziyali (Wikimedia Commons) xaritalar. Rasmni bossangiz, to'liq o'lchamdagi asl fayl ochiladi. Joy nomlari ingliz tilida.</p>
+  <div class="maps" id="maps"></div>
+  <h3 style="margin-top:34px">Interaktiv xaritalar (internetda)</h3>
+  <ul class="src">
+   <li><a href="http://lotrproject.com/map/" target="_blank" rel="noopener">LOTR Project: interaktiv O'rta Yer xaritasi</a>: qahramonlar yo'llari va voqealar sanasi bilan.</li>
+   <li><a href="https://middle-earth.jeantinland.com/" target="_blank" rel="noopener">Middle-earth (Jean Tinland)</a>: zamonaviy, kattalashtiriladigan xarita.</li>
+   <li><a href="https://tolkiengateway.net/wiki/Category:Maps_of_Middle-earth" target="_blank" rel="noopener">Tolkien Gateway: xaritalar katalogi</a>, jumladan Tolkienning o'z xaritalari haqida.</li>
+  </ul>
+  <p class="note">Tolkien va Kristofer Tolkien chizgan asl kitob xaritalari mualliflik huquqi bilan himoyalangan, shuning uchun saytga faqat erkin litsenziyali xaritalar qo'yildi.</p>
+ </div>
+</section>
 <section class="band view" id="lotr-seriallar">
  <div class="in">
   <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#lotr-olami">LOTR</a> / Seriallar</div>
@@ -586,7 +606,7 @@ h4.wo{margin:0 0 8px;font-size:17px;color:var(--fire)}
 <footer class="band">
  <div class="in">
   <p><b style="color:#fff">Yangi kino qo'shish yoki tuzatish.</b> Kinoni ko'rib bo'lgach, loyihada nomini va bahoingizni yozing, yoki sahifaning kerakli joyiga izoh (comment) qoldiring. Claude saytni o'sha yerda yangilaydi.</p>
-  <p>MYLIFE · Doston uchun shaxsiy kino kutubxonasi · Oxirgi yangilanish: 2026-12-19 (Qudrat uzuklari: 3 mavsum ko'rildi)</p>
+  <p>MYLIFE · Doston uchun shaxsiy kino kutubxonasi · Oxirgi yangilanish: 2026-12-19 (Tolkien xaritalari)</p>
  </div>
 </footer>
 
@@ -752,7 +772,7 @@ const route=()=>{let h=location.hash.slice(1),t=null;const el=h&&document.getEle
  if(el&&!el.classList.contains('view')){const v=el.closest('.view');if(v){t=el;h=v.id}}
  if(!document.querySelector('.view#'+CSS.escape(h||'x')))h='bosh';
  document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id===h));
- const LV=['lotr-olami','lotr-kinolar','lotr-seriallar','lotr-kitoblar','hobbit','lotr','xronologiya','obrazlar','tavsiyalar'],SV=['sw-olami','sw-kinolar','sw-seriallar','sw-kitoblar','sw-xron','sw-obraz'],inL=LV.includes(h),inS=SV.includes(h),top=inL?'lotr-olami':inS?'sw-olami':h;
+ const LV=['lotr-olami','lotr-xarita','lotr-kinolar','lotr-seriallar','lotr-kitoblar','hobbit','lotr','xronologiya','obrazlar','tavsiyalar'],SV=['sw-olami','sw-kinolar','sw-seriallar','sw-kitoblar','sw-xron','sw-obraz'],inL=LV.includes(h),inS=SV.includes(h),top=inL?'lotr-olami':inS?'sw-olami':h;
  document.getElementById('lnav').classList.toggle('on',inL);document.getElementById('swnav').classList.toggle('on',inS);
  const lh=(h==='hobbit'||h==='lotr')?'lotr-kinolar':h;document.querySelectorAll('.lnav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+lh));
  document.querySelectorAll('#menu a').forEach(a=>{const on=a.getAttribute('href')==='#'+top;a.classList.toggle('on',on);if(on){const n=a.parentElement;n.scrollLeft=a.offsetLeft-n.offsetLeft-16}});
@@ -950,6 +970,18 @@ const search=q=>{q=q.trim();qr.textContent='';if(!q){qn.textContent='Filmlar, se
 qq.addEventListener('input',()=>search(qq.value));
 document.getElementById('qs').addEventListener('submit',e=>{e.preventDefault();search(qq.value)});
 document.getElementById('hs').addEventListener('submit',e=>{e.preventDefault();qq.value=document.getElementById('hq').value;location.hash='qidiruv';search(qq.value)});
+const CM='https://commons.wikimedia.org/wiki/File:';
+const MAPS=[
+ ['Daraxtlar yillari','Quyosh va Oydan oldin','Arda_in_the_Years_of_the_Trees.svg','https://upload.wikimedia.org/wikipedia/commons/d/d7/Arda_in_the_Years_of_the_Trees.svg','Dunyo tekis disk. G\'arbda Valinor va ikki Daraxt (kumush Telperion, oltin Laurelin), sharqda O\'rta Yer. Elflar uyg\'onishi shu davrda.','Ian Alexander','CC BY-SA 4.0'],
+ ['I davr','Arda umumiy ko\'rinishi','Arda_in_the_First_Age.svg','https://upload.wikimedia.org/wikipedia/commons/3/30/Arda_in_the_First_Age.svg','Daraxtlar o\'ldirilgach Quyosh va Oy yaratiladi. Shimoli-g\'arbda Beleriand, Morgotning Angband qal\'asi.','Ian Alexander','Jamoat mulki'],
+ ['I davr','Beleriand','Sketch_Map_of_Beleriand.svg','https://upload.wikimedia.org/wikipedia/commons/4/46/Sketch_Map_of_Beleriand.svg','"Silmarillion" voqealari yurti: Doriat, Gondolin, Nargotrond. I davr oxirida G\'azab urushida dengizga cho\'kib ketgan.','Chiswick Chap','CC BY-SA 4.0'],
+ ['II davr','Numenor gullagan davr','Arda_in_Second_Age.svg','https://upload.wikimedia.org/wikipedia/commons/2/24/Arda_in_Second_Age.svg','Beleriand yo\'q, Buyuk dengiz o\'rtasida Numenor oroli. "Qudrat uzuklari" serialining davri.','Ian Alexander','CC BY-SA 4.0'],
+ ['II davr oxiri','Numenorning halokati','Downfall_of_N%C3%BAmenor.svg','https://upload.wikimedia.org/wikipedia/commons/b/be/Downfall_of_N%C3%BAmenor.svg','Numenor g\'arq bo\'ladi, dunyo yumaloq bo\'ladi va Valinor odamlar uchun yetib bo\'lmaydigan joyga aylanadi.','Ian Alexander','CC BY-SA 4.0'],
+ ['III davr','O\'rta Yer (Hobbit va LOTR)','Sketch_Map_of_Middle-earth.svg','https://upload.wikimedia.org/wikipedia/commons/b/b7/Sketch_Map_of_Middle-earth.svg','Siz ko\'rgan filmlar xaritasi: Shir, Rivendell, Moriya, Rohan, Gondor, Mordor.','Ian Alexander','CC BY-SA 4.0'],
+ ['III davr','Frodo va Aragorn yo\'llari','RolfsMapOfTolkiensMiddleEarth_Frodos_and_Aragorns_Travels.jpg','https://commons.wikimedia.org/wiki/Special:FilePath/RolfsMapOfTolkiensMiddleEarth_Frodos_and_Aragorns_Travels.jpg?width=1200','Qo\'lda chizilgan batafsil xarita: Birodarlik, Frodo va Aragornning butun sayohati chizib ko\'rsatilgan.','Rolf Schwemmer','CC BY 3.0'],
+ ['III–IV davr','Arda sxemasi','Arda_TE.svg','https://upload.wikimedia.org/wikipedia/commons/f/f6/Arda_TE.svg','Uchinchi va To\'rtinchi davrlarda dunyo qanday ko\'rinishi: Aman endi dunyodan ajratilgan.','Jacob Lundberg, Rondador','CC BY-SA 3.0']
+];
+document.getElementById('maps').innerHTML=MAPS.map(([era,t,f,src,d,a,l])=>`<figure class="map"><a href="${CM+f}" target="_blank" rel="noopener"><img src="${src}" alt="${esc(t)} xaritasi" loading="lazy"></a><figcaption><span class="chip">${esc(era)}</span><b>${esc(t)}</b><p>${esc(d)}</p><small>Muallif: ${esc(a)} · ${esc(l)} · <a href="${CM+f}" target="_blank" rel="noopener">Wikimedia Commons</a></small></figcaption></figure>`).join('');
 route();
 }
 </script>
