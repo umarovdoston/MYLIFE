@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MYLIFE</title>
+<meta name="claude:search" content="Kino platformasiga o'xshash qorong'i shaxsiy kino sayti: katta banner, poster qatorlari, menyu va alohida sahifalar. ko'rilgan filmlar, ularning qisqa syujeti, obrazlar xaritasi, xronologiyasi va kitob yoki mangadagi manbasi bir sahifada. Har bir film uchun shaxsiy baho joyi, hayotiy saboqlar va keyingi ko'rish uchun tavsiyalar bor. Movie tracker, watchlist va fanat ensiklopediyasiga o'xshaydi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;
+--bg:#0c0d10;--ink:#eceef1;--mute:#9aa1ab;--line:#262a31;--panel:#16181d;--panel2:#1e2128;
+--forest:#16181d;--fire:#e5402a;--stone:#2a2e36}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;line-height:1.05;margin:0}
+h2{letter-spacing:0}
+h1{font-size:clamp(36px,6vw,52px)}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px}
+h3{font-size:21px;margin-bottom:6px}
+p{margin:0 0 10px;max-width:70ch}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}
+/* site */
+.site{position:sticky;top:0;z-index:9;background:rgba(12,13,16,.92);backdrop-filter:blur(8px);color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;padding:8px max(5vw,16px);box-shadow:0 1px 0 rgba(0,0,0,.25)}
+.logo{font:700 22px Cinzel,serif;color:#fff;text-decoration:none;display:flex;align-items:center;gap:8px;min-height:44px}
+.logo i{width:20px;height:20px;border-radius:50%;border:4px solid var(--fire);display:inline-block}
+.site nav{display:flex;gap:2px;overflow-x:auto;flex:1 1 auto;scrollbar-width:none}
+.site nav a{flex:none;color:#dbe6de;text-decoration:none;padding:11px 12px;border-radius:8px;font-weight:600;font-size:15px}
+.site nav a:hover,.site nav a:focus-visible{background:rgba(255,255,255,.1);outline:none}
+.site nav a.on{color:#fff;box-shadow:inset 0 -3px 0 var(--fire)}
+.view{display:none}.view.on{display:block}
+.crumb{font-size:15px;margin-bottom:14px}.crumb a{color:var(--fire);font-weight:600}
+.pager{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:36px}
+.pager a{border:1px solid var(--line);border-radius:10px;padding:12px 16px;text-decoration:none;font-weight:600;min-height:44px}
+.pager a:hover{border-color:var(--fire)}
+.quick{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-top:22px}
+.quick a{background:var(--panel);border-radius:12px;padding:16px;text-decoration:none}
+.quick b{display:block;font:700 19px Cinzel,serif}.quick span{font-size:15px;color:var(--mute)}
+footer{background:#08090b;border-top:1px solid var(--line);color:var(--mute);font-size:15px}
+footer p{color:var(--mute)}
+/* banner */
+.banner{position:relative;min-height:min(78vh,620px);display:flex;align-items:flex-end;overflow:hidden;padding:0 max(5vw,16px) clamp(28px,5vw,56px)}
+.banner>svg{position:absolute;inset:0;width:100%;height:100%}
+.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,13,16,.95) 0%,rgba(12,13,16,.6) 45%,rgba(12,13,16,0) 75%),linear-gradient(0deg,#0c0d10 0%,rgba(12,13,16,0) 40%)}
+.banner .txt{position:relative;z-index:1;max-width:620px}
+.chip{display:inline-block;background:var(--fire);color:#fff;font-size:13px;font-weight:700;padding:3px 10px;border-radius:6px;margin-bottom:14px}
+.banner h1{font-size:clamp(38px,6vw,64px);margin-bottom:12px}
+.banner .meta{color:#c5cad1;font-size:15px;margin-bottom:12px}
+.banner p{color:#d7dbe0}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn.gh{background:rgba(255,255,255,.14);color:#fff}
+.strip{display:flex;flex-wrap:wrap;gap:12px 36px;padding:18px max(5vw,16px);border-block:1px solid var(--line);background:var(--panel)}
+.strip b{font:700 28px/1 Cinzel,serif;color:#fff;margin-right:6px}.strip span{color:var(--mute);font-size:15px}
+.rowh{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.rowh h2{font-size:clamp(22px,3vw,28px);margin:0}
+.rowh .nb{display:flex;gap:6px}
+.rowh button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:20px;cursor:pointer}
+.rowh button:hover,.rowh button:focus-visible{border-color:var(--fire);outline:none}
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.rail>.pst{flex:0 0 clamp(140px,17vw,200px);scroll-snap-align:start}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px}
+.pst{text-decoration:none;display:block}
+.art{position:relative;aspect-ratio:2/3;border-radius:10px;overflow:hidden;background:linear-gradient(165deg,var(--a),var(--b));box-shadow:0 6px 18px rgba(0,0,0,.4);transition:transform .2s}
+.pst:hover .art,.pst:focus-visible .art{transform:scale(1.04);outline:2px solid var(--fire)}
+.pst:focus-visible{outline:none}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.art b{position:absolute;left:10px;right:10px;bottom:28px;font:700 clamp(15px,1.6vw,19px)/1.1 Cinzel,serif;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.7)}
+.art small{position:absolute;left:10px;bottom:9px;font-size:13px;color:#e2e5ea}
+.badge{position:absolute;top:8px;left:8px;background:rgba(0,0,0,.65);color:#fff;font-size:13px;font-weight:700;padding:2px 8px;border-radius:6px}
+.badge.r{background:var(--fire)}
+.cap{padding:8px 2px 0;font-size:15px;font-weight:600;line-height:1.3}
+.cap span{display:block;font-weight:400;color:var(--mute);font-size:14px}
+@media(prefers-reduced-motion:reduce){.art{transition:none}}
+/* hero */
+.hero{background:var(--forest);color:#eef3ee;padding-bottom:0;padding-top:clamp(20px,3vw,40px)}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:end}
+.hero p{color:#c9d8cd}
+.stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:18px}
+.stats b{display:block;font:700 40px/1 Cinzel,serif;color:#fff}
+.stats span{font-size:14px;color:#b7c9bc}
+.hero svg{display:block;width:100%;height:auto;margin-top:20px}
+@media(max-width:760px){.hero .top{grid-template-columns:1fr}}
+/* library */
+.lib{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.card{background:var(--panel);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.card .src{font-size:15px;color:var(--mute)}
+.card .src b{color:var(--ink)}
+.films{list-style:none;margin:0;padding:0}
+.films li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--line);font-size:16px}
+.rate{font-weight:700;white-space:nowrap}
+.rate.no{color:var(--mute);font-weight:400}
+.btn{display:inline-block;align-self:flex-start;background:var(--fire);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:10px;min-height:44px}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+/* timeline */
+.tl{display:grid;gap:0}
+.tl .row{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:12px 0;border-top:1px solid var(--line)}
+.tl .yr{font:700 18px/1.2 Cinzel,serif}
+.tl .yr small{display:block;font:400 13px "Source Sans 3",sans-serif;color:var(--mute)}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:2px 8px;border-radius:6px;margin-left:6px;vertical-align:1px}
+.tag.h{background:var(--stone);color:var(--ink)}
+.tag.l{background:var(--forest);color:#fff}
+.tag.k{background:transparent;border:1px solid var(--mute);color:var(--mute)}
+.tl .row.big .yr{color:var(--fire)}
+/* franchise */
+.fr{border-top:8px solid var(--forest)}
+.fhead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:end;margin-bottom:18px}
+.parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin:18px 0 28px}
+.part{border:1px solid var(--line);border-radius:12px;padding:16px}
+.part .meta{font-size:14px;color:var(--mute);margin-bottom:8px}
+.part .myr{margin-top:8px;font-size:15px}
+.dg{background:var(--panel);border-radius:14px;padding:12px}
+.dg svg{display:block;width:100%;min-width:640px;height:auto}
+.dg text{font-family:"Source Sans 3",sans-serif}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:28px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.diff{list-style:none;padding:0;margin:0}
+.diff li{padding:10px 0;border-top:1px solid var(--line)}
+.diff b{display:block}
+.arch{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:14px}
+.arch div{background:var(--panel);border-radius:12px;padding:14px}
+.arch b{font-family:Cinzel,serif;font-size:18px}
+.arch p{font-size:15px;margin:4px 0 0}
+.lesson{border-left:4px solid var(--fire);padding:6px 0 6px 14px;margin:0 0 14px}
+.lesson q{font-style:italic}
+.lesson span{display:block;font-size:14px;color:var(--mute)}
+/* recs */
+.recs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px}
+.rec{border:1px solid var(--line);border-radius:12px;padding:16px}
+.rec .why{font-size:15px;color:var(--mute);margin:6px 0 0}
+.how{background:var(--forest);color:#eef3ee}
+.how p{color:#d3e0d6}
+.note{font-size:14px;color:var(--mute)}
+@media(max-width:600px){.tl .row{grid-template-columns:86px minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="site">
+ <a class="logo" href="#bosh"><i></i>MYLIFE</a>
+ <nav aria-label="Sayt menyusi" id="menu">
+  <a href="#bosh">Bosh sahifa</a>
+  <a href="#kutubxona">Kutubxona</a>
+  <a href="#hobbit">Hobbit</a>
+  <a href="#lotr">Uzuklar hukmdori</a>
+  <a href="#xronologiya">Xronologiya</a>
+  <a href="#obrazlar">Obrazlar</a>
+  <a href="#tavsiyalar">Tavsiyalar</a>
+ </nav>
+</header>
+<main>
+<div class="view" id="bosh">
+<section class="banner">
+ <svg viewBox="0 0 1200 300" preserveAspectRatio="xMaxYMax slice" aria-hidden="true" role="img" aria-label="O'rta Yer manzarasi: Shir tepaliklari, Tumanli tog'lar, Yolg'iz tog' va Halokat tog'i">
+   <defs>
+    <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b5643"/><stop offset="1" stop-color="#9ab9a3"/></linearGradient>
+    <linearGradient id="lava" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7a3d"/><stop offset="1" stop-color="#b8261a"/></linearGradient>
+   </defs>
+   <rect width="1200" height="300" fill="url(#sk)"/>
+   <circle cx="850" cy="60" r="22" fill="#f4e7c8" opacity=".85"/>
+   <!-- far misty mountains -->
+   <path d="M0 210 L90 150 L150 190 L230 120 L300 180 L370 110 L440 175 L520 130 L600 200 L1200 200 L1200 300 L0 300Z" fill="#7d9b88"/>
+   <path d="M230 120 L250 140 L238 138 L230 150 L220 136 L210 140Z M370 110 L390 132 L376 130 L370 142 L360 128 L352 130Z" fill="#e9efe9"/>
+   
+   <!-- lonely mountain -->
+   <path d="M560 230 L680 95 L720 120 L800 230Z" fill="#4c6a58"/>
+   <path d="M680 95 L720 120 L800 230 L700 230Z" fill="#3a5546"/>
+   
+   <!-- mount doom -->
+   <path d="M900 260 L1010 120 L1040 120 L1160 260Z" fill="#2a2420"/>
+   <path d="M1025 120 L1040 120 L1160 260 L1060 260Z" fill="#1a1613"/>
+   <path d="M1010 120 L1040 120 L1032 150 L1022 175 L1016 140Z" fill="url(#lava)"/>
+   <path d="M1012 118 C1000 90 1030 80 1020 50 C1045 70 1035 95 1040 118Z" fill="#5a4a44" opacity=".7"/>
+   
+   <!-- shire hills -->
+   <path d="M0 300 L0 240 C80 200 160 200 240 235 C300 210 380 215 440 250 L440 300Z" fill="#3f7a4f"/>
+   <path d="M0 300 L0 262 C90 236 180 240 260 270 L260 300Z" fill="#2f6340"/>
+   <circle cx="150" cy="262" r="14" fill="#1d3a28"/><circle cx="150" cy="262" r="9" fill="#d8b04a"/><circle cx="150" cy="262" r="2" fill="#1d3a28"/>
+   
+   <!-- path of the journey -->
+   <path d="M165 262 C320 270 480 250 640 235 C780 222 880 250 1010 175" fill="none" stroke="#f4e7c8" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+   <path d="M0 300 L1200 300 L1200 280 C1000 272 800 290 600 284 C400 278 200 292 0 282Z" fill="#1d3f2f"/>
+  </svg>
+ <div class="txt">
+  <span class="chip">Ko'rildi · 2026-dekabr</span>
+  <h1>Uzuklar hukmdori</h1>
+  <div class="meta">2001–2003 · 3 film · Fentezi · Rejissyor Piter Jekson · Manba: Tolkien kitobi</div>
+  <p>Frodo va to'qqiz kishilik Birodarlik Hukmdor Uzukni Halokat tog'ida yo'q qilish uchun Mordorga yo'l oladi. Do'stlik, vasvasa va kichkina odamning katta jasorati haqida.</p>
+  <div class="acts"><a class="btn" href="#lotr">Batafsil</a><a class="btn gh" href="#hobbit">Hobbit trilogiyasi</a><a class="btn gh" href="#xronologiya">Xronologiya</a></div>
+ </div>
+</section>
+<div class="strip" id="stats"></div>
+<section class="band">
+ <div class="in">
+  <div class="rowh"><h2>Ko'rilganlar</h2><div class="nb"><button type="button" data-r="r1" data-d="-1" aria-label="Oldingi">‹</button><button type="button" data-r="r1" data-d="1" aria-label="Keyingi">›</button></div></div>
+  <div class="rail" id="r1"></div>
+ </div>
+</section>
+<section class="band" style="padding-top:0">
+ <div class="in">
+  <div class="rowh"><h2>Kitob va mangadan: keyingi nima?</h2><div class="nb"><button type="button" data-r="r2" data-d="-1" aria-label="Oldingi">‹</button><button type="button" data-r="r2" data-d="1" aria-label="Keyingi">›</button></div></div>
+  <div class="rail" id="r2"></div>
+ </div>
+</section>
+<section class="band" style="padding-top:0">
+ <div class="in">
+  <h2>Bo'limlar</h2>
+  <div class="quick">
+   <a href="#kutubxona"><b>Kutubxona</b><span>Ko'rilgan barcha kino va seriallar, baholar bilan</span></a>
+   <a href="#hobbit"><b>Hobbit</b><span>3 film: syujet, obrazlar xaritasi, kitob farqlari</span></a>
+   <a href="#lotr"><b>Uzuklar hukmdori</b><span>3 film: syujet, obrazlar xaritasi, kitob farqlari</span></a>
+   <a href="#xronologiya"><b>Xronologiya</b><span>Ikkala trilogiya bitta tarixda</span></a>
+   <a href="#obrazlar"><b>Obrazlar lug'ati</b><span>Odamlarni kino obrazlariga qiyoslash</span></a>
+   <a href="#tavsiyalar"><b>Tavsiyalar</b><span>Kitob va mangadan olingan keyingi kinolar</span></a>
+  </div>
+ </div>
+</section>
+</div>
+
+
+<section class="band view" id="kutubxona">
+ <div class="in">
+  <h2>Kutubxona</h2>
+  <p>Har bir franshiza manbasi bilan. Baho bo'sh bo'lsa, menga chatda yozing ("Fellowship 9/10"), shu yerga qo'shaman.</p>
+  <div class="grid" id="libp" style="margin:18px 0 36px"></div>
+  <h2>Franshizalar</h2>
+  <div class="lib" id="lib"></div>
+ </div>
+</section>
+
+<section class="band view" id="xronologiya">
+ <div class="in">
+  <h2>O'rta Yer xronologiyasi</h2>
+  <p>Ikkala trilogiya bitta tarixning qismlari: Hobbit 2941-yilda, Uzuklar hukmdori 3018–3019-yillarda bo'ladi. Ikkalasini bog'laydigan ip — Uzuk.</p>
+  <div class="tl" id="tl"></div>
+ </div>
+</section>
+
+<div id="franchises"></div>
+
+<section class="band view" id="obrazlar">
+ <div class="in">
+  <h2>Obrazlar lug'ati: odamlarni kimga qiyoslash mumkin</h2>
+  <p>Hayotdagi odamlarni kino obrazlariga qiyoslash uchun tayyor turlar. Har bir tur qaysi obrazdan olingani bilan.</p>
+  <div class="arch" id="arch"></div>
+ </div>
+</section>
+
+<section class="band view" id="tavsiyalar">
+ <div class="in">
+  <h2>Keyingi nima? Tavsiyalar</h2>
+  <p>LOTR va Hobbitni yoqtirgan odam uchun tanlangan. Hammasi kitob yoki mangadan olingan. Bu hali sizning ro'yxatingiz emas: qaysi birini ko'rmoqchi bo'lsangiz, menga ayting, "Ko'rish kerak" ro'yxatiga qo'shaman.</p>
+  <div class="grid" id="recs"></div>
+ </div>
+</section>
+
+</main>
+<footer class="band">
+ <div class="in">
+  <p><b style="color:#fff">Yangi kino qo'shish yoki tuzatish.</b> Kinoni ko'rib bo'lgach, loyihada nomini va bahoingizni yozing, yoki sahifaning kerakli joyiga izoh (comment) qoldiring. Claude saytni o'sha yerda yangilaydi.</p>
+  <p>MYLIFE · Doston uchun shaxsiy kino kutubxonasi</p>
+ </div>
+</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+// ===== MA'LUMOTLAR (yangi kino shu yerga qo'shiladi) =====
+const FR=[
+{id:'hobbit',name:'Hobbit',kind:'Film trilogiyasi',years:'2012–2014',dir:'Piter Jekson',
+ src:{type:'Kitob',title:'"Hobbit" (The Hobbit, or There and Back Again)',author:'J. R. R. Tolkien',year:1937,
+  note:'Bolalar uchun yozilgan bitta yupqa (~300 bet) kitob. Filmlar uni uchta filmga cho\'zgan va "Uzuklar hukmdori" ilovalaridan (Dol Guldur, Nekromant) qo\'shimcha syujet olgan.'},
+ status:'Ko\'rildi, 2026-dekabr',
+ parts:[
+  {t:'Kutilmagan sayohat',en:'An Unexpected Journey',y:2012,min:169,rate:null,
+   s:'Gendalf uyda o\'tirishni yaxshi ko\'radigan Bilbo Begginsni Torin boshchiligidagi 13 mitti bilan sayohatga yuboradi: maqsad Smaug ajdahosi tortib olgan Erebor (Yolg\'iz tog\') ni qaytarish. Troll, orklar, Rivendell. Goblinlar g\'orida Bilbo Gollum bilan topishmoq o\'ynaydi va Uzukni topadi. Oxirida Bilbo Torinni Azogdan qutqarib, uning hurmatini qozonadi.'},
+  {t:'Smaug vayronasi',en:'The Desolation of Smaug',y:2013,min:161,rate:null,
+   s:'Mirkvud o\'rmonida o\'rgimchaklar, keyin Trandual elflarining zindoni. Bilbo mittilarni bochkalarda qochiradi. Ko\'l shahrida kamonchi Bard bilan tanishishadi. Gendalf Dol Guldurda Nekromant aslida Sauron ekanini bilib qoladi. Bilbo tog\' ichida Smaug bilan gaplashadi, ajdaho uyg\'onib Ko\'l shahriga uchadi.'},
+  {t:'Besh qo\'shin jangi',en:'The Battle of the Five Armies',y:2014,min:144,rate:null,
+   s:'Bard Qora o\'q bilan Smaugni o\'ldiradi. Torin xazina kasaliga ("ajdaho kasali") chalinib, do\'stlariga ham ishonmay qoladi. Bilbo Arkenstoun toshini tinchlik uchun Bardga beradi. Mittilar, elflar, odamlar orklar va burgutlar bilan katta jang. Torin, Fili va Kili halok bo\'ladi; Torin o\'lim oldidan Bilbodan kechirim so\'raydi. Bilbo Uzuk bilan Shirga qaytadi.'}
+ ],
+ nodes:[['Gendalf',450,60],['Bilbo',450,250,1],['Torin',660,190],['Kili',830,110],['Tauriel',830,290],['Smaug',660,420],['Bard',470,470],['Trandual',250,450],['Legolas',110,360],['Gollum',190,200],['Uzuk',320,130,2],['Azog',840,450],['Nekromant (Sauron)',150,60,3]],
+ edges:[['Gendalf','Bilbo','tanladi'],['Gendalf','Torin','sayohatni tuzdi'],['Bilbo','Torin','do\'stlik'],['Torin','Kili','jiyani'],['Kili','Tauriel','sevgi (faqat filmda)'],['Torin','Smaug','xazina uchun',1],['Bard','Smaug','o\'ldirdi',1],['Trandual','Torin','eski kek',1,.25],['Trandual','Legolas','otasi'],['Bilbo','Gollum','topishmoqlar'],['Bilbo','Uzuk','topdi'],['Gollum','Uzuk','yo\'qotdi'],['Azog','Torin','qasos',1],['Gendalf','Nekromant (Sauron)','fosh qildi',1],['Bilbo','Bard','Arkenstoun']],
+ diffs:[
+  ['Tauriel va Kili sevgisi','Tauriel kitobda umuman yo\'q, filmlar uchun o\'ylab topilgan.'],
+  ['Legolas','Kitobda yo\'q. Faqat Trandual "elf qiroli" sifatida bor.'],
+  ['Azog','Kitobda Azog voqealardan ancha oldin o\'lgan. Besh qo\'shin jangida orklarni uning o\'g\'li Bolg boshqaradi.'],
+  ['Dol Guldur va Nekromant','Kitobda Gendalf "ish bilan" ketadi, xolos. Bu syujet "Uzuklar hukmdori" ilovalaridan olingan.'],
+  ['Smaug bilan jang','Mittilarning tog\' ichida ajdahoni oltin bilan cho\'ktirmoqchi bo\'lishi faqat filmda.']
+ ],
+ lessons:[
+  ['Kichkina, oddiy odam ham katta ishga yaraydi.','Bilbo, Gendalfning tanlovi'],
+  ['Boylik va g\'urur do\'stlikni yemiradi; vaqtida to\'xtash kerak.','Torin va "ajdaho kasali"'],
+  ['Halollik uchun ba\'zan o\'z tarafingga qarshi chiqish kerak.','Bilbo Arkenstounni berib yuboradi'],
+  ['Rahm qilish keyinchalik dunyoni qutqarishi mumkin.','Bilbo Gollumni o\'ldirmaydi']
+ ]},
+{id:'lotr',name:'Uzuklar hukmdori',kind:'Film trilogiyasi',years:'2001–2003',dir:'Piter Jekson',
+ src:{type:'Kitob',title:'"Uzuklar hukmdori" (The Lord of the Rings)',author:'J. R. R. Tolkien',year:'1954–1955',
+  note:'Bitta katta roman, nashriyot uni uch tomga bo\'lgan: "Uzuk birodarligi", "Ikki qal\'a", "Qirolning qaytishi". Oxirida tarix va tillar haqidagi ilovalar bor.'},
+ status:'Ko\'rildi, 2026-dekabr',
+ parts:[
+  {t:'Uzuk birodarligi',en:'The Fellowship of the Ring',y:2001,min:178,rate:null,
+   s:'Bilbo Uzukni Frodoga qoldiradi. Gendalf bu Sauronning Hukmdor Uzugi ekanini aniqlaydi. Frodo, Sem, Merri va Pippin qora chavandozlardan qochadi, Strayder (Aragorn) ularga qo\'shiladi. Rivendellda to\'qqiz kishilik Birodarlik tuziladi: Uzukni Mordordagi Halokat tog\'ida yo\'q qilish kerak. Moriyada Gendalf Balrog bilan qulaydi. Boromir Uzukni tortib olmoqchi bo\'ladi, keyin Merri va Pippinni himoya qilib halok bo\'ladi. Frodo va Sem yolg\'iz yo\'lga chiqadi.'},
+  {t:'Ikki qal\'a',en:'The Two Towers',y:2002,min:179,rate:null,
+   s:'Frodo va Sem Gollumni yo\'lboshchi qilib oladi. Aragorn, Legolas va Gimli orklar olib ketgan Merri bilan Pippinni quvadi va Oq Gendalfni uchratadi. Gendalf Teodenni Sarumanning sehridan ozod qiladi. Xelm jarligida katta jang. Merri va Pippin entlarni uyg\'otadi, ular Sarumanning Izengardini vayron qiladi. Faramir Frodoni avval ushlab, keyin qo\'yib yuboradi.'},
+  {t:'Qirolning qaytishi',en:'The Return of the King',y:2003,min:201,rate:null,
+   s:'Gondor himoyasi va Pelennor maydonidagi jang. Eovin Nazgul qirolini o\'ldiradi. Aragorn o\'liklar qo\'shinini chaqiradi va Sauronni chalg\'itish uchun Qora darvozaga yuradi. Gollum Frodo va Semni Shelobga tutib beradi. Halokat tog\'ida Frodo Uzukni bera olmaydi, Gollum uni tortib oladi va lavaga quladi. Aragorn qirol bo\'ladi, Frodo esa Bilbo va Gendalf bilan G\'arbga suzib ketadi. 11 ta Oskar olgan.'}
+ ],
+ nodes:[['Gendalf',450,60],['Saruman',140,60],['Sauron',120,470,3],['Uzuk',290,370,2],['Frodo',450,250,1],['Sem',460,420],['Gollum',290,500],['Merri',230,190],['Pippin',260,280],['Aragorn',650,160],['Arven',830,70],['Legolas',820,240],['Gimli',830,380],['Boromir',640,320],['Faramir',660,470]],
+ edges:[['Gendalf','Saruman','xiyonat',1],['Saruman','Sauron','ittifoq',1],['Sauron','Uzuk','yaratgan'],['Frodo','Uzuk','olib boradi'],['Gendalf','Frodo','ustoz'],['Frodo','Sem','sodiq do\'st'],['Gollum','Uzuk','qaram'],['Gollum','Frodo','yo\'lboshchi, xoin',1,.42],['Merri','Pippin','do\'st'],['Frodo','Merri','qarindosh'],['Aragorn','Arven','sevgi'],['Gendalf','Aragorn','maslahatchi'],['Aragorn','Frodo','himoyachi'],['Legolas','Gimli','raqibdan do\'stga'],['Aragorn','Legolas','safdosh'],['Boromir','Frodo','Uzukni olmoqchi',1],['Boromir','Aragorn','qirol deb tan oldi'],['Faramir','Boromir','ukasi'],['Faramir','Frodo','qo\'yib yubordi']],
+ diffs:[
+  ['Tom Bombadil','Kitobdagi sirli qahramon va uning bobi filmga kiritilmagan.'],
+  ['Frodo uydan qachon chiqadi','Kitobda Bilbo ketgandan keyin 17 yil o\'tadi; filmda bu tez bo\'ladi.'],
+  ['Ford va Arven','Kitobda Frodoni Glorfindel olib qochadi; filmda uning o\'rnini Arven egallagan.'],
+  ['Faramir','Kitobda u Uzukka umuman qiziqmaydi va darhol yordam beradi.'],
+  ['O\'liklar qo\'shini','Kitobda ular Pelargirda kemalarni egallaydi, Pelennor jangiga kelmaydi.'],
+  ['Shirning tozalanishi','Kitob oxirida hobbitlar Shirni Sarumandan ozod qiladi; bu bob filmda yo\'q.']
+ ],
+ lessons:[
+  ['"Bizga berilgan vaqt bilan nima qilishni hal qilishimiz kerak, xolos."','Gendalf, Uzuk birodarligi'],
+  ['Haqiqiy do\'st yukingni ko\'tara olmasa, seni ko\'taradi.','Sem, Halokat tog\'ida'],
+  ['Hokimiyat vasvasasi eng yaxshi niyatli odamni ham buzadi; tavba esa hech qachon kech emas.','Boromir'],
+  ['Qaramlik odamni o\'zidan o\'g\'irlaydi.','Smeagol va Gollum'],
+  ['Kamtar lider o\'z taqdirini qabul qilsa, odamlar uning ortidan boradi.','Aragorn']
+ ]}
+];
+
+const TL=[
+ ['II davr 1600','Sauron Hukmdor Uzukni Halokat tog\'ida yasaydi.','k'],
+ ['II davr 3441','So\'nggi ittifoq Sauronni yengadi, Isildur Uzukni barmog\'i bilan kesib oladi.','l'],
+ ['III davr 2','Isildur halok bo\'ladi, Uzuk Anduin daryosida yo\'qoladi.','k'],
+ ['III davr 2463','Deagol Uzukni topadi; Smeagol uni o\'ldirib, Uzukni oladi va Gollumga aylanadi.','l'],
+ ['III davr 2941','Bilbo Uzukni topadi. Smaug o\'ldiriladi, Besh qo\'shin jangi bo\'ladi.','h',1],
+ ['III davr 3001','Bilboning 111 yoshlik bayrami; Uzuk Frodoga o\'tadi.','l'],
+ ['III davr 3018','Frodo Shirdan chiqadi, Rivendellda Birodarlik tuziladi.','l',1],
+ ['III davr 3019','25-mart: Uzuk yo\'q qilinadi, Sauron quladi. Aragorn qirol bo\'ladi.','l',1],
+ ['III davr 3021','Frodo, Bilbo va Gendalf G\'arbga suzib ketadi.','l']
+];
+const TAGS={h:'Hobbit',l:'Uzuklar hukmdori',k:'Kitob, ilovalar'};
+
+const ARCH=[
+ ['Sem turi','Sodiq do\'st: shon-shuhrat istamaydi, lekin og\'ir paytda hech qachon tashlab ketmaydi.'],
+ ['Gendalf turi','Ustoz: hamma narsani hal qilib bermaydi, lekin to\'g\'ri paytda to\'g\'ri gapni aytadi.'],
+ ['Aragorn turi','Kamtar lider: o\'zini ko\'rsatmaydi, lekin mas\'uliyatdan qochmaydi.'],
+ ['Boromir turi','Yaxshi niyatli, lekin kuch va natijaga o\'ch; xato qiladi, keyin uni tan oladi.'],
+ ['Saruman turi','Aqlli va obro\'li, lekin hokimiyat uchun printsiplarini sotgan odam.'],
+ ['Gollum turi','Biror narsaga (pul, odat, odam) qaram bo\'lib, o\'zini yo\'qotgan; ichida hali yaxshi tomoni bor.'],
+ ['Torin turi','Mard va sodiq, lekin g\'ururi va boylikka hirsi uni ko\'r qiladi.'],
+ ['Bilbo turi','Qulaylikni yaxshi ko\'radi, lekin sinovda kutilmagan jasorat va aql ko\'rsatadi.'],
+ ['Legolas va Gimli','Avval raqib, keyin eng yaqin do\'st: farqlarni yengib o\'tgan juftlik.'],
+ ['Faramir turi','Akasining soyasida qolgan, lekin aslida donoroq va halolroq odam.']
+];
+
+const RECS=[
+ ['Uzuklar hukmdori: Qudrat uzuklari','Serial, 2022–','Tolkien, "Uzuklar hukmdori" ilovalari','Uzuklar qanday yasalgani: siz ko\'rgan voqealardan minglab yil oldin.'],
+ ['Uzuklar hukmdori: Rohirrimlar urushi','Anime film, 2024','Tolkien, ilovalar','Xelm jarligi nomi qayerdan kelganini ko\'rsatadi, Teodendan 200 yil oldin.'],
+ ['Frieren: sayohatdan keyin','Anime serial, 2023–','Manga, Kanehito Yamada va Tsukasa Abe','Qahramonlar Sauronga o\'xshash dushmanni yenggandan keyin nima bo\'ladi? Do\'stlik va vaqt haqida.'],
+ ['Vinland saga','Anime serial, 2019–2023','Manga, Makoto Yukimura','Qasosdan tinchlikka: Torin va Aragorn mavzulari vikinglar dunyosida.'],
+ ['Fullmetal Alchemist: Brotherhood','Anime serial, 2009–2010','Manga, Xiromu Arakava','Aka-uka, katta sayohat va hokimiyat narxi; eng yuqori baholangan animelardan.'],
+ ['Taxtlar o\'yini','Serial, 2011–2019','Kitob, Jorj R. R. Martin, "Muz va olov qo\'shig\'i"','Kattalar uchun fentezi: siyosat, xiyonat va obrazlar juda ko\'p.'],
+ ['Dyuna (1 va 2-qismlar)','Film, 2021 va 2024','Kitob, Frenk Gerbert, 1965','Ilmiy-fantastik "Uzuklar hukmdori": tanlangan qahramon va hokimiyat xavfi.'],
+ ['Vedmak (The Witcher)','Serial, 2019–','Kitob, Anjey Sapkovskiy','Yolg\'iz qahramon va axloqiy tanlovlar fentezisi.'],
+ ['Garri Potter','8 film, 2001–2011','Kitob, J. K. Rouling','Yovuzlikka qarshi do\'stlar; Dambldor va Gendalfni solishtirish qiziq.']
+];
+
+// ===== CHIZISH =====
+const allParts=FR.flatMap(f=>f.parts);
+const mins=allParts.reduce((a,p)=>a+p.min,0);
+document.getElementById('stats').innerHTML=[
+ [allParts.length,'film ko\'rilgan'],[FR.length,'franshiza'],[Math.round(mins/60),'soat ekranda'],[new Set(FR.map(f=>f.src.author)).size,'muallif (Tolkien)']
+].map(([n,l])=>`<div><b>${n}</b><span>${esc(l)}</span></div>`).join('');
+
+const COL=[['#8a5a1e','#1a0f06'],['#9a2c12','#160605'],['#4a5260','#0d0f13'],['#2b6243','#08120c'],['#3e5068','#0b0f16'],['#8a6a1c','#130d04'],
+ ['#5a3a7a','#0e0816'],['#2f5f8a','#081019'],['#3a7a7a','#071414'],['#7a2f2f','#140707'],['#6a6a2a','#11110a'],['#2a4a7a','#070c16'],['#8a4a2a','#160b06'],['#4a2a5a','#0c0610'],['#2a6a5a','#06120f']];
+const motif=i=>{const h=[50,40,60,35,55][i%5],x=[60,30,75,45,20][i%5];
+ return `<svg viewBox="0 0 200 300" preserveAspectRatio="none" aria-hidden="true"><circle cx="${150-x/2}" cy="70" r="${22+i%3*6}" fill="none" stroke="rgba(255,255,255,.28)" stroke-width="5"/><path d="M0 300 L0 ${200+h/3} L${x} ${180-h} L${x+50} ${215} L${x+90} ${170-h/2} L200 ${210} L200 300Z" fill="rgba(0,0,0,.45)"/></svg>`};
+const poster=({t,sub,y,href,badge,r,i,cap})=>`<a class="pst" href="${href||'#'}"><div class="art" style="--a:${COL[i%COL.length][0]};--b:${COL[i%COL.length][1]}">${motif(i)}<span class="badge${r?' r':''}">${esc(badge)}</span><b>${esc(t)}</b><small>${esc(y)}</small></div><div class="cap">${esc(cap||t)}<span>${esc(sub)}</span></div></a>`;
+let pi=0;
+const watchedP=FR.flatMap(f=>f.parts.map((p,k)=>poster({t:p.t,y:p.y+' · '+p.min+' daq',href:'#'+f.id,badge:p.rate==null?'Ko\'rildi':'★ '+p.rate+'/10',r:p.rate!=null,i:pi++,sub:f.name+', '+(k+1)+'-qism'}))).join('');
+document.getElementById('r1').innerHTML=watchedP;
+document.getElementById('libp').innerHTML=watchedP;
+const recP=RECS.map(([t,k,s,w],j)=>poster({t,y:k,href:'#tavsiyalar',badge:/manga/i.test(s)?'Manga':'Kitob',i:6+j,sub:s}));
+document.getElementById('r2').innerHTML=recP.join('');
+document.querySelectorAll('.rowh button').forEach(b=>b.addEventListener('click',()=>{const r=document.getElementById(b.dataset.r);r.scrollBy({left:+b.dataset.d*r.clientWidth*.8,behavior:'smooth'})}));
+
+const rate=r=>r==null?'<span class="rate no">baho yo\'q</span>':`<span class="rate">${esc(r)}/10</span>`;
+document.getElementById('lib').innerHTML=FR.map(f=>`<article class="card">
+ <h3>${esc(f.name)}</h3>
+ <div class="src">${esc(f.kind)}, ${esc(f.years)} · ${esc(f.status)}<br>Manba: <b>${esc(f.src.type)}</b>, ${esc(f.src.title)}, ${esc(f.src.author)} (${esc(f.src.year)})</div>
+ <ul class="films">${f.parts.map(p=>`<li><span>${esc(p.t)} (${p.y})</span>${rate(p.rate)}</li>`).join('')}</ul>
+ <a class="btn" href="#${f.id}">Batafsil</a>
+</article>`).join('');
+
+document.getElementById('tl').innerHTML=TL.map(([y,t,k,big])=>{const [era,...n]=y.split(' ');const yy=n.pop();return `<div class="row${big?' big':''}"><div class="yr">${esc(yy)}<small>${esc(y.replace(' '+yy,''))}</small></div><div>${esc(t)}<span class="tag ${k}">${esc(TAGS[k])}</span></div></div>`}).join('');
+
+const diagram=f=>{
+ const P=Object.fromEntries(f.nodes.map(n=>[n[0],n]));
+ const W=900,H=530;
+ const e=f.edges.map(([a,b,l,bad,t=.5])=>{const A=P[a],B=P[b];const mx=A[1]+(B[1]-A[1])*t,my=A[2]+(B[2]-A[2])*t;
+  const c=bad?'var(--fire)':'var(--mute)';
+  return `<line x1="${A[1]}" y1="${A[2]}" x2="${B[1]}" y2="${B[2]}" stroke="${c}" stroke-width="${bad?2.5:1.8}" ${bad?'stroke-dasharray="7 5"':''}/>
+  <text x="${mx}" y="${my+4}" text-anchor="middle" font-size="13" fill="${bad?'var(--fire)':'var(--ink)'}" stroke="var(--panel)" stroke-width="5" paint-order="stroke" font-weight="600">${esc(l)}</text>`}).join('');
+ const n=f.nodes.map(([name,x,y,k])=>{
+  const fill=k==1?'var(--fire)':k==2?'#d8b04a':k==3?'#2a2420':'var(--bg)';
+  const tc=k==1||k==3?'#fff':k==2?'#1d2a20':'var(--ink)';
+  const w=Math.max(70,name.length*9+24);
+  return `<rect x="${x-w/2}" y="${y-18}" width="${w}" height="36" rx="18" fill="${fill}" stroke="${k==3?'var(--fire)':'#4a505a'}" stroke-width="2"/>
+  <text x="${x}" y="${y+5}" text-anchor="middle" font-size="16" font-weight="700" fill="${tc}">${esc(name)}</text>`}).join('');
+ return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(f.name)}: obrazlar o'rtasidagi bog'lanishlar">${e}${n}</svg>`;
+};
+
+document.getElementById('franchises').innerHTML=FR.map(f=>`<section class="band fr view" id="${f.id}">
+ <div class="in">
+  <div class="crumb"><a href="#kutubxona">Kutubxona</a> / ${esc(f.name)}</div>
+  <div class="fhead"><div><h2>${esc(f.name)}</h2><p>${esc(f.kind)}, ${esc(f.years)}, rejissyor ${esc(f.dir)}. Manba: ${esc(f.src.title)}, ${esc(f.src.author)}, ${esc(f.src.year)}.</p><p class="note">${esc(f.src.note)}</p></div></div>
+  <div class="parts">${f.parts.map((p,i)=>`<div class="part"><h3>${i+1}. ${esc(p.t)}</h3><div class="meta">${esc(p.en)} · ${p.y} · ${p.min} daqiqa</div><p>${esc(p.s)}</p><div class="myr">Mening bahoim: ${rate(p.rate)}</div></div>`).join('')}</div>
+  <h3>Obrazlar xaritasi</h3>
+  <p class="note">Qizil uzuq chiziq: dushmanlik yoki xiyonat. Qizil: bosh qahramon. Oltin: Uzuk.</p>
+  <div class="dg scroll">${diagram(f)}</div>
+  <div class="two">
+   <div><h3>Kitob va film farqlari</h3><ul class="diff">${f.diffs.map(([a,b])=>`<li><b>${esc(a)}</b>${esc(b)}</li>`).join('')}</ul></div>
+   <div><h3>Hayotiy saboqlar</h3>${f.lessons.map(([a,b])=>`<div class="lesson"><q>${esc(a.replace(/^"|"$/g,''))}</q><span>${esc(b)}</span></div>`).join('')}</div>
+  </div>
+  <div class="pager">${FR.filter(g=>g!==f).map(g=>`<a href="#${g.id}">Keyingi: ${esc(g.name)}</a>`).join('')}<a href="#xronologiya">Xronologiya</a></div>
+ </div>
+</section>`).join('');
+
+document.getElementById('arch').innerHTML=ARCH.map(([a,b])=>`<div><b>${esc(a)}</b><p>${esc(b)}</p></div>`).join('');
+const route=()=>{let h=location.hash.slice(1);if(!document.querySelector('.view#'+CSS.escape(h||'x')))h='bosh';
+ document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id===h));
+ document.querySelectorAll('#menu a').forEach(a=>{const on=a.getAttribute('href')==='#'+h;a.classList.toggle('on',on);if(on){const n=a.parentElement;n.scrollLeft=a.offsetLeft-n.offsetLeft-16}});
+ window.scrollTo(0,0);requestAnimationFrame(()=>scrollTo(0,0))};
+addEventListener('hashchange',route);addEventListener('load',()=>setTimeout(()=>scrollTo(0,0),0));
+document.getElementById('recs').innerHTML=RECS.map(([t,k,s,w],j)=>`<div>${recP[j].replace('href="#tavsiyalar"','href="#tavsiyalar" tabindex="-1"')}<p class="why">${esc(w)}</p></div>`).join('');
+route();
+}
+</script>
+</body>
+</html>
