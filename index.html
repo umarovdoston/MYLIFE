@@ -124,6 +124,21 @@ nav.sub a:hover,nav.sub a:focus-visible{background:var(--fire);color:#fff;outlin
 .lk a{font-size:13px;font-weight:700;text-decoration:none;padding:6px 10px;border-radius:8px;background:var(--panel2);color:var(--ink);min-height:32px;display:inline-flex;align-items:center}
 .lk a:first-child{background:var(--fire);color:#fff}
 .lk a:hover,.lk a:focus-visible{outline:2px solid var(--fire)}
+.hubs{display:grid;gap:16px;margin-top:18px}
+.prog{display:flex;flex-wrap:wrap;gap:8px 18px;margin:10px 0 14px;font-size:14px;color:#d7dbe0}
+.prog span b{color:#fff}
+.prog i{display:block;height:6px;border-radius:3px;background:rgba(255,255,255,.18);margin-top:4px;width:120px;overflow:hidden}
+.prog i em{display:block;height:100%;background:var(--fire)}
+.srch{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.srch input{flex:1 1 260px;font:inherit;font-size:16px;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);min-height:48px}
+.srch input:focus-visible{outline:2px solid var(--fire)}
+.srch button{border:0;cursor:pointer;font:inherit;font-weight:700}
+.res{display:grid;gap:8px;margin-top:16px}
+.res a{display:block;text-decoration:none;background:var(--panel);border-radius:10px;padding:12px 14px}
+.res a:hover,.res a:focus-visible{outline:2px solid var(--fire)}
+.res small{color:var(--mute);margin-left:8px}
+h4.wo{margin:0 0 8px;font-size:17px;color:var(--fire)}
+.ord{margin:0;padding-left:22px}.ord li{padding:5px 0;border-bottom:1px solid var(--line)}
 /* hero */
 .hero{background:var(--forest);color:#eef3ee;padding-bottom:0;padding-top:clamp(20px,3vw,40px)}
 .hero .top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:end}
@@ -192,6 +207,7 @@ nav.sub a:hover,nav.sub a:focus-visible{background:var(--fire);color:#fff;outlin
  <nav aria-label="Sayt menyusi" id="menu">
   <a href="#kutubxona">Kinolar</a>
   <a href="#kitoblar">Kitoblar</a>
+  <a href="#qidiruv" aria-label="Qidiruv">Qidiruv</a>
  </nav>
 </header>
 <nav class="lnav sw" id="swnav" aria-label="Star Wars bo'limlari">
@@ -263,18 +279,19 @@ nav.sub a:hover,nav.sub a:focus-visible{background:var(--fire);color:#fff;outlin
 </section>
 <section class="band" style="padding-top:0">
  <div class="in">
-  <div class="rowh"><h2>Kitob va mangadan: keyingi nima?</h2><div class="nb"><button type="button" data-r="r2" data-d="-1" aria-label="Oldingi">‹</button><button type="button" data-r="r2" data-d="1" aria-label="Keyingi">›</button></div></div>
+  <div class="rowh"><h2>Keyingi ko'rish uchun</h2><div class="nb"><button type="button" data-r="r2" data-d="-1" aria-label="Oldingi">‹</button><button type="button" data-r="r2" data-d="1" aria-label="Keyingi">›</button></div></div>
   <div class="rail" id="r2"></div>
  </div>
 </section>
 <section class="band" style="padding-top:0">
  <div class="in">
-  <h2>Bo'limlar</h2>
+  <h2>Qidiruv</h2>
+  <form class="srch" id="hs" role="search"><input id="hq" type="search" placeholder="Film, serial, kitob, qahramon yoki joy nomi..." aria-label="Saytdan qidirish"><button class="btn" type="submit">Qidirish</button></form>
+  <h2 style="margin-top:34px">Franshizalar</h2>
   <div class="quick">
-   <a href="#kutubxona"><b>Kinolar</b><span>Ko'rilgan filmlar va franshizalar. Hozir ichida: Uzuklar hukmdori olami (LOTR)</span></a>
-   <a href="#kitoblar"><b>Kitoblar</b><span>O'qilgan kitoblar va ularning ekran versiyalari</span></a>
-   <a href="#lotr-olami"><b>LOTR olami</b><span>Hobbit, Uzuklar hukmdori, xronologiya, obrazlar va tavsiyalar</span></a>
-   <a href="#sw-olami"><b>Star Wars</b><span>12 film, seriallar, kitoblar va galaktika xronologiyasi</span></a>
+   <a href="#lotr-olami"><b>LOTR</b><span id="qp-lotr"></span></a>
+   <a href="#sw-olami"><b>Star Wars</b><span id="qp-sw"></span></a>
+   <a href="#kitoblar"><b>Kitoblar</b><span>Franshizalar bo'yicha kitoblar</span></a>
   </div>
  </div>
 </section>
@@ -284,16 +301,16 @@ nav.sub a:hover,nav.sub a:focus-visible{background:var(--fire);color:#fff;outlin
 <section class="band view" id="kutubxona">
  <div class="in">
   <h2>Kinolar</h2>
-  <p>Franshizalar bo'yicha: har biriga kirsangiz, o'z kinolari, seriallari va kitoblari bor. Baho bo'sh bo'lsa, menga yozing ("Uzuk birodarligi 9/10"), shu yerga qo'shaman.</p>
-  <a class="hub" href="#lotr-olami">
-   <div><span class="chip">Franshiza · 6 film</span><h3>Uzuklar hukmdori olami (LOTR)</h3><p>Hobbit va Uzuklar hukmdori trilogiyalari, O'rta Yer olami, xronologiya, obrazlar va tavsiyalar.</p><b class="btn">Ichiga kirish</b></div>
-  </a>
-  <a class="hub" href="#sw-olami" style="background:linear-gradient(110deg,#0c0d10 0%,rgba(12,13,16,.75) 45%,rgba(12,13,16,.15)),radial-gradient(circle at 80% 30%,#fff 0 1px,transparent 2px),linear-gradient(160deg,#0b1a3a,#05060a 55%,#7a1010)">
-   <div><span class="chip">Franshiza · 12 film · 9 serial</span><h3>Star Wars</h3><p>Skayuoker dostoni, Mandalorian, Andor, xronologiya, kitoblar va obrazlar.</p><b class="btn">Ichiga kirish</b></div>
-  </a>
-  <h3 style="margin-top:30px">LOTR filmlari</h3>
-  <div class="grid" id="libp" style="margin:14px 0 30px"></div>
-  <div class="lib" id="lib"></div>
+  <p>Har bir franshiza alohida bo'lim: ichida kinolari, seriallari, kitoblari, xronologiyasi va obrazlari bor.</p>
+  <div class="hubs">
+   <a class="hub" href="#lotr-olami">
+    <div><span class="chip">Franshiza</span><h3>Uzuklar hukmdori olami (LOTR)</h3><p>Hobbit, Uzuklar hukmdori, Qudrat uzuklari va Tolkien kitoblari.</p><div class="prog" id="pg-lotr"></div><b class="btn">Ichiga kirish</b></div>
+   </a>
+   <a class="hub" href="#sw-olami" style="background:linear-gradient(110deg,#0c0d10 0%,rgba(12,13,16,.75) 45%,rgba(12,13,16,.15)),linear-gradient(160deg,#0b1a3a,#05060a 55%,#7a1010)">
+    <div><span class="chip">Franshiza</span><h3>Star Wars</h3><p>Skayuoker dostoni, Mandalorian, Andor va galaktika kitoblari.</p><div class="prog" id="pg-sw"></div><b class="btn">Ichiga kirish</b></div>
+   </a>
+  </div>
+  <p class="note" style="margin-top:18px">Yangi franshiza qo'shish uchun menga yozing, masalan "Garri Potter bo'limini och".</p>
  </div>
 </section>
 
@@ -317,8 +334,16 @@ nav.sub a:hover,nav.sub a:focus-visible{background:var(--fire);color:#fff;outlin
    <div><b>~11 yil</b><span>Tolkien romanni yozgan vaqt (1937–1948)</span></div>
   </div>
   <nav class="sub scroll" aria-label="LOTR olami bo'limlari">
-   <a href="#o-muallif">Muallif</a><a href="#o-kitob">Kitoblar</a><a href="#o-joy">Joylar</a><a href="#o-xalq">Xalqlar</a><a href="#o-uzuk">Uzuklar</a><a href="#o-davr">Davrlar</a><a href="#o-film">Filmlar</a><a href="#o-yana">Boshqa ekranlashtirishlar</a><a href="#o-fakt">Faktlar</a><a href="#o-manba">Manbalar</a>
+   <a href="#o-tartib">Ko'rish tartibi</a><a href="#o-muallif">Muallif</a><a href="#o-kitob">Kitoblar</a><a href="#o-joy">Joylar</a><a href="#o-xalq">Xalqlar</a><a href="#o-uzuk">Uzuklar</a><a href="#o-davr">Davrlar</a><a href="#o-film">Filmlar</a><a href="#o-yana">Boshqa ekranlashtirishlar</a><a href="#o-fakt">Faktlar</a><a href="#o-manba">Manbalar</a>
   </nav>
+
+  <article class="sec" id="o-tartib">
+   <h3>Ko'rish tartibi</h3>
+   <div class="two">
+    <div><h4 class="wo">Chiqish tartibida (tavsiya)</h4><ol class="ord"><li>Uzuk birodarligi (2001)</li><li>Ikki qal'a (2002)</li><li>Qirolning qaytishi (2003)</li><li>Kutilmagan sayohat (2012)</li><li>Smaug vayronasi (2013)</li><li>Besh qo'shin jangi (2014)</li><li>Rohirrimlar urushi (2024)</li><li>Qudrat uzuklari (2022–)</li></ol></div>
+    <div><h4 class="wo">Voqealar tartibida</h4><ol class="ord"><li>Qudrat uzuklari (II davr)</li><li>Rohirrimlar urushi (III davr 2758)</li><li>Hobbit 1–3 (III davr 2941)</li><li>Uzuklar hukmdori 1–3 (III davr 3018–3019)</li></ol></div>
+   </div>
+  </article>
 
   <article class="sec" id="o-muallif">
    <h3>Muallif: J. R. R. Tolkien (1892–1973)</h3>
@@ -398,13 +423,12 @@ nav.sub a:hover,nav.sub a:focus-visible{background:var(--fire);color:#fff;outlin
 <section class="band view" id="kitoblar">
  <div class="in">
   <h2>Kitoblar</h2>
-  <p>O'qigan kitoblaringiz shu yerda turadi: muallif, qachon o'qilgani, bahoingiz va qaysi kino yoki serial shu kitobdan olingani.</p>
-  <div class="empty">
-   <b>Hozircha o'qilgan kitob qo'shilmagan</b>
-   <p>Menga kitob nomini va bahoingizni yozing, masalan "Hobbit kitobini o'qiganman, 9/10". Men uni shu yerga qo'shaman va unga bog'liq filmlar bilan ulayman.</p>
+  <p>Kitoblar franshizalar bo'yicha. O'qiganingizni yozsangiz, "o'qildi" deb belgilab, bahoingizni qo'yaman.</p>
+  <div class="hubs">
+   <a class="hub" href="#lotr-kitoblar"><div><span class="chip">Tolkien</span><h3>LOTR kitoblari</h3><p>Hobbit, Uzuklar hukmdori, Silmarillion va boshqalar, o'qish tartibida.</p><div class="prog" id="pg-lb"></div><b class="btn">Ochish</b></div></a>
+   <a class="hub" href="#sw-kitoblar" style="background:linear-gradient(110deg,#0c0d10 0%,rgba(12,13,16,.75) 45%,rgba(12,13,16,.15)),linear-gradient(160deg,#0b1a3a,#05060a 55%,#7a1010)"><div><span class="chip">Canon va Legends</span><h3>Star Wars kitoblari</h3><p>Traun trilogiyasi, Dart Plegeys, Yuksak Respublika.</p><div class="prog" id="pg-swb"></div><b class="btn">Ochish</b></div></a>
   </div>
-  <h3 style="margin-top:28px">Kinolaringizga bog'liq kitoblar</h3>
-  <div class="grid" id="bookp"></div>
+  <div class="empty" style="margin-top:22px"><b>Boshqa o'qigan kitoblaringiz</b><p>Franshizaga tegishli bo'lmagan kitoblarni ham yozing, ular uchun alohida bo'lim ochaman.</p></div>
  </div>
 </section>
 
@@ -501,6 +525,11 @@ nav.sub a:hover,nav.sub a:focus-visible{background:var(--fire);color:#fff;outlin
     </ul>
    </div>
   </div>
+  <h3 style="margin-top:30px">Ko'rish tartibi</h3>
+  <div class="two">
+   <div><h4 class="wo">Chiqish tartibida (yangi tomoshabinga tavsiya)</h4><ol class="ord"><li>IV Yangi umid</li><li>V Imperiya javob zarbasi</li><li>VI Jedayning qaytishi</li><li>I Xayoliy tahdid</li><li>II Klonlar hujumi</li><li>III Sitlar qasosi</li><li>Rog Uan</li><li>VII Kuch uyg'onadi</li><li>VIII So'nggi Jedaylar</li><li>IX Quyosh chiqishi</li><li>Mandalorian (serial), keyin Mandalorian va Grogu</li></ol></div>
+   <div><h4 class="wo">Voqealar tartibida</h4><ol class="ord"><li>I, II epizodlar</li><li>Klonlar urushi (serial)</li><li>III epizod</li><li>Xan Solo, Obi-Van Kenobi</li><li>Andor, Rog Uan</li><li>IV, V, VI epizodlar</li><li>Mandalorian, Boba Fett, Asoka</li><li>VII, VIII, IX epizodlar</li></ol><p class="note">Muhim: Veyder siri V epizodda ochiladi, shuning uchun birinchi marta chiqish tartibida ko'rish tavsiya qilinadi.</p></div>
+  </div>
   <div class="quick" style="margin-top:26px">
    <a href="#sw-kinolar"><b>Kinolar</b><span>12 film: Skayuoker dostoni va alohida hikoyalar</span></a>
    <a href="#sw-seriallar"><b>Seriallar</b><span>Mandalorian, Andor, Klonlar urushi va boshqalar</span></a>
@@ -564,6 +593,14 @@ nav.sub a:hover,nav.sub a:focus-visible{background:var(--fire);color:#fff;outlin
  </div>
 </section>
 
+<section class="band view" id="qidiruv">
+ <div class="in">
+  <h2>Qidiruv</h2>
+  <form class="srch" id="qs" role="search"><input id="qq" type="search" placeholder="Masalan: Gendalf, Mordor, Andor, Silmarillion..." aria-label="Saytdan qidirish"><button class="btn" type="submit">Qidirish</button></form>
+  <p class="note" id="qn">Filmlar, seriallar, kitoblar, qahramonlar, joylar va xalqlar bo'yicha qidiradi.</p>
+  <div class="res" id="qr"></div>
+ </div>
+</section>
 <div id="franchises"></div>
 
 <section class="band view" id="obrazlar">
@@ -586,7 +623,7 @@ nav.sub a:hover,nav.sub a:focus-visible{background:var(--fire);color:#fff;outlin
 <footer class="band">
  <div class="in">
   <p><b style="color:#fff">Yangi kino qo'shish yoki tuzatish.</b> Kinoni ko'rib bo'lgach, loyihada nomini va bahoingizni yozing, yoki sahifaning kerakli joyiga izoh (comment) qoldiring. Claude saytni o'sha yerda yangilaydi.</p>
-  <p>MYLIFE · Doston uchun shaxsiy kino kutubxonasi · Oxirgi yangilanish: 2026-12-19 (LOTR olami)</p>
+  <p>MYLIFE · Doston uchun shaxsiy kino kutubxonasi · Oxirgi yangilanish: 2026-12-19 (Kinolar, qidiruv)</p>
  </div>
 </footer>
 
@@ -708,18 +745,12 @@ const poster=({t,sub,y,href,badge,r,i,cap,q,kind})=>{const a=`<a class="pst" hre
 let pi=0;
 const watchedP=FR.flatMap(f=>f.parts.map((p,k)=>poster({q:(f.id==='lotr'?'The Lord of the Rings ':'The Hobbit ')+p.en,t:p.t,y:p.y+' · '+p.min+' daq',href:'#'+f.id,badge:p.rate==null?'Ko\'rildi':'★ '+p.rate+'/10',r:p.rate!=null,i:pi++,sub:f.name+', '+(k+1)+'-qism'}))).join('');
 document.getElementById('r1').innerHTML=watchedP;
-document.getElementById('libp').innerHTML=watchedP;
 const recP=RECS.map(([t,k,s,w],j)=>poster({t,y:k,href:'#tavsiyalar',badge:/manga/i.test(s)?'Manga':'Kitob',i:6+j,sub:s}));
 document.getElementById('r2').innerHTML=recP.join('');
 document.querySelectorAll('.rowh button').forEach(b=>b.addEventListener('click',()=>{const r=document.getElementById(b.dataset.r);r.scrollBy({left:+b.dataset.d*r.clientWidth*.8,behavior:'smooth'})}));
 
 const rate=r=>r==null?'<span class="rate no">baho yo\'q</span>':`<span class="rate">${esc(r)}/10</span>`;
-document.getElementById('lib').innerHTML=FR.map(f=>`<article class="card">
- <h3>${esc(f.name)}</h3>
- <div class="src">${esc(f.kind)}, ${esc(f.years)} · ${esc(f.status)}<br>Manba: <b>${esc(f.src.type)}</b>, ${esc(f.src.title)}, ${esc(f.src.author)} (${esc(f.src.year)})</div>
- <ul class="films">${f.parts.map(p=>`<li><span>${esc(p.t)} (${p.y})</span>${rate(p.rate)}</li>`).join('')}</ul>
- <a class="btn" href="#${f.id}">Batafsil</a>
-</article>`).join('');
+
 
 document.getElementById('tl').innerHTML=TL.map(([y,t,k,big])=>{const [era,...n]=y.split(' ');const yy=n.pop();return `<div class="row${big?' big':''}"><div class="yr">${esc(yy)}<small>${esc(y.replace(' '+yy,''))}</small></div><div>${esc(t)}<span class="tag ${k}">${esc(TAGS[k])}</span></div></div>`}).join('');
 
@@ -847,7 +878,6 @@ const mx=Math.max(...FILMS.map(f=>f[2]));
 document.getElementById('o-bars').innerHTML=FILMS.map(([t,y,b])=>`<div class="bar"><span>${esc(t)} (${y})</span><i style="width:${(b/mx*100).toFixed(1)}%"></i><em>$${b} mln</em></div>`).join('');
 document.getElementById('o-tbl').innerHTML='<tr><th>Film</th><th>Yil</th><th>Kassa</th><th>Byudjet</th><th>Oskar (nom. / g\'alaba)</th></tr>'+FILMS.map(([t,y,b,bu,o])=>`<tr><td>${esc(t)}</td><td>${y}</td><td>$${b} mln</td><td>${bu?'$'+bu+' mln':'—'}</td><td>${esc(o)}</td></tr>`).join('');
 document.getElementById('o-adapt').innerHTML=ADAPT.map(([y,t,d])=>`<div class="row"><div class="yr">${esc(y)}</div><div><b>${esc(t)}</b><br>${esc(d)}</div></div>`).join('');
-document.getElementById('bookp').innerHTML=BOOKS.slice(0,3).map(([y,t,d],j)=>poster({t,y:y,href:'#o-kitob',badge:'Kitob',i:3+j,sub:'J. R. R. Tolkien'})).join('')+RECS.filter(r=>/Kitob|Manga/.test(r[2])&&!/Tolkien/.test(r[2])).map(([t,k,s],j)=>poster({t:s.replace(/^(Kitob|Manga), /,''),y:'→ '+t,href:'#tavsiyalar',badge:/Manga/.test(s)?'Manga':'Kitob',i:8+j,sub:t})).join('');
 document.getElementById('serp').innerHTML=RECS.map((r,j)=>[r,j]).filter(([r])=>/Serial/.test(r[1])).map(([[t,k,s],j])=>poster({t,y:k,href:'#tavsiyalar',badge:/manga/i.test(s)?'Manga':'Kitob',i:6+j,sub:s})).join('');
 
 
@@ -920,6 +950,44 @@ document.getElementById('sw-arch').innerHTML=[
  ['Mandalorian turi','O\'z qoidalari bor, so\'zida turadi: "Bu yo\'l shunday".']
 ].map(([a,b])=>`<div><b>${esc(a)}</b><p>${esc(b)}</p></div>`).join('');
 
+// Keyingi ko'rish: franshizalardan navbatdagilar
+document.getElementById('r2').innerHTML=[
+ ['Rohirrimlar urushi','2024 · anime','#lotr-kinolar','LOTR','The Lord of the Rings The War of the Rohirrim'],
+ ['Qudrat uzuklari','2022– · serial','#lotr-seriallar','LOTR','The Rings of Power'],
+ ['Yangi umid','1977 · IV epizod','#sw-kinolar','Star Wars','Star Wars A New Hope'],
+ ['Imperiya javob zarbasi','1980 · V epizod','#sw-kinolar','Star Wars','Star Wars The Empire Strikes Back'],
+ ['Mandalorian','2019– · serial','#sw-seriallar','Star Wars','Star Wars The Mandalorian'],
+ ['Andor','2022– · serial','#sw-seriallar','Star Wars','Star Wars Andor']
+].map(([t,y,href,sub,q],j)=>poster({t,y,href,badge:'Navbatda',i:4+j,sub,q,kind:'film'})).join('');
+// Progress
+const PB=(n,m,l)=>`<span><b>${n}/${m}</b> ${esc(l)}<i><em style="width:${m?Math.round(n/m*100):0}%"></em></i></span>`;
+const lotrW=FR.reduce((a,f)=>a+f.parts.length,0),lotrT=lotrW+3;
+const PR={'pg-lotr':PB(lotrW,lotrT,'film')+PB(0,1,'serial')+PB(0,BOOKS.length,'kitob'),'pg-sw':PB(0,SWF.length,'film')+PB(0,SWS.length,'serial')+PB(0,SWB.length,'kitob'),'pg-lb':PB(0,BOOKS.length,'o\'qilgan'),'pg-swb':PB(0,SWB.length,'o\'qilgan')};
+Object.entries(PR).forEach(([k,v])=>{const e=document.getElementById(k);if(e)e.innerHTML=v});
+document.getElementById('qp-lotr').textContent=`${lotrW}/${lotrT} film ko'rilgan`;
+document.getElementById('qp-sw').textContent=`0/${SWF.length} film · boshlanmagan`;
+// Qidiruv
+const IDX=[];const ad=(t,k,h,d)=>IDX.push({t,k,h,d:d||''});
+FR.forEach(f=>{f.parts.forEach(p=>ad(p.t,'Film · '+f.name,'#'+f.id,p.en+' '+p.y));f.nodes.forEach(n=>ad(n[0],'Qahramon · '+f.name,'#'+f.id,''))});
+SWF.forEach(([,t,en,y,ep])=>ad(t,'Film · Star Wars','#sw-kinolar',en+' '+y+' '+ep));
+SWS.forEach(([t,y,d],j)=>ad(t,'Serial · Star Wars','#sw-seriallar',SWE[j]+' '+d));
+ad('Qudrat uzuklari','Serial · LOTR','#lotr-seriallar','The Rings of Power Galadriel Sauron');
+BOOKS.forEach(([y,t,d],j)=>ad(t,'Kitob · Tolkien','#lotr-kitoblar',BEN[j]+' '+d));
+SWB.forEach(([y,t,a,c,d],j)=>ad(t,'Kitob · Star Wars','#sw-kitoblar',a+' '+SWBE[j]+' '+d));
+PLACES.forEach(([t,d])=>ad(t,'Joy · O\'rta Yer','#o-joy',d));
+RACES.forEach(([t,d])=>ad(t,'Xalq · O\'rta Yer','#o-xalq',d));
+ARCH.forEach(([t,d])=>ad(t,'Obraz · LOTR','#obrazlar',d));
+document.querySelectorAll('#sw-arch b').forEach(b=>ad(b.textContent,'Obraz · Star Wars','#sw-obraz',b.nextElementSibling?b.nextElementSibling.textContent:''));
+const norm=s=>s.toLowerCase().replace(/[‘’ʻʼ`']/g,'');
+const qr=document.getElementById('qr'),qn=document.getElementById('qn'),qq=document.getElementById('qq');
+const search=q=>{q=q.trim();qr.textContent='';if(!q){qn.textContent='Filmlar, seriallar, kitoblar, qahramonlar, joylar va xalqlar bo\'yicha qidiradi.';return}
+ const w=norm(q).split(/\s+/),seen=new Set();
+ const r=IDX.map(x=>{const a=norm(x.t),b=norm(x.d);if(!w.every(v=>a.includes(v)||b.includes(v)))return null;return[x,w.every(v=>a.includes(v))?0:1]}).filter(Boolean).sort((a,b)=>a[1]-b[1]).map(a=>a[0]).filter(x=>{const k=x.t+x.k;if(seen.has(k))return false;seen.add(k);return true}).slice(0,40);
+ qn.textContent=r.length?`"${q}" bo'yicha ${r.length} ta natija`:`"${q}" bo'yicha hech narsa topilmadi. Boshqa so'z bilan urinib ko'ring.`;
+ r.forEach(x=>{const a=document.createElement('a');a.href=x.h;const b=document.createElement('b');b.textContent=x.t;const s=document.createElement('small');s.textContent=x.k;a.append(b,s);qr.append(a)})};
+qq.addEventListener('input',()=>search(qq.value));
+document.getElementById('qs').addEventListener('submit',e=>{e.preventDefault();search(qq.value)});
+document.getElementById('hs').addEventListener('submit',e=>{e.preventDefault();qq.value=document.getElementById('hq').value;location.hash='qidiruv';search(qq.value)});
 route();
 }
 </script>
