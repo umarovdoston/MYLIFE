@@ -111,6 +111,7 @@ nav.sub a:hover,nav.sub a:focus-visible{background:var(--fire);color:#fff;outlin
 .empty b{font-size:19px}
 .lnav{display:none;position:sticky;top:61px;z-index:8;background:#14161b;border-bottom:1px solid var(--line);padding:4px max(5vw,16px);gap:2px;overflow-x:auto;scrollbar-width:none;align-items:center}
 .lnav.on{display:flex}
+.lnav.sw span{color:#7fb8ff}.lnav.sw a.on{box-shadow:inset 0 -3px 0 #7fb8ff}
 .lnav span{flex:none;font:700 14px Cinzel,serif;color:#d8b04a;margin-right:10px}
 .lnav a{flex:none;color:#c9ced6;text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:600;font-size:15px}
 .lnav a:hover,.lnav a:focus-visible{background:rgba(255,255,255,.08);outline:none}
@@ -189,6 +190,15 @@ nav.sub a:hover,nav.sub a:focus-visible{background:var(--fire);color:#fff;outlin
   <a href="#kitoblar">Kitoblar</a>
  </nav>
 </header>
+<nav class="lnav sw" id="swnav" aria-label="Star Wars bo'limlari">
+ <span>Star Wars</span>
+ <a href="#sw-olami">Umumiy</a>
+ <a href="#sw-kinolar">Kinolar</a>
+ <a href="#sw-seriallar">Seriallar</a>
+ <a href="#sw-kitoblar">Kitoblar</a>
+ <a href="#sw-xron">Xronologiya</a>
+ <a href="#sw-obraz">Obrazlar</a>
+</nav>
 <nav class="lnav" id="lnav" aria-label="LOTR bo'limlari">
  <span>Uzuklar hukmdori olami</span>
  <a href="#lotr-olami">Umumiy</a>
@@ -260,6 +270,7 @@ nav.sub a:hover,nav.sub a:focus-visible{background:var(--fire);color:#fff;outlin
    <a href="#kutubxona"><b>Kinolar</b><span>Ko'rilgan filmlar va franshizalar. Hozir ichida: Uzuklar hukmdori olami (LOTR)</span></a>
    <a href="#kitoblar"><b>Kitoblar</b><span>O'qilgan kitoblar va ularning ekran versiyalari</span></a>
    <a href="#lotr-olami"><b>LOTR olami</b><span>Hobbit, Uzuklar hukmdori, xronologiya, obrazlar va tavsiyalar</span></a>
+   <a href="#sw-olami"><b>Star Wars</b><span>12 film, seriallar, kitoblar va galaktika xronologiyasi</span></a>
   </div>
  </div>
 </section>
@@ -269,9 +280,12 @@ nav.sub a:hover,nav.sub a:focus-visible{background:var(--fire);color:#fff;outlin
 <section class="band view" id="kutubxona">
  <div class="in">
   <h2>Kinolar</h2>
-  <p>Ko'rgan filmlaringiz franshizalar bo'yicha. Baho bo'sh bo'lsa, menga yozing ("Uzuk birodarligi 9/10"), shu yerga qo'shaman.</p>
+  <p>Franshizalar bo'yicha: har biriga kirsangiz, o'z kinolari, seriallari va kitoblari bor. Baho bo'sh bo'lsa, menga yozing ("Uzuk birodarligi 9/10"), shu yerga qo'shaman.</p>
   <a class="hub" href="#lotr-olami">
    <div><span class="chip">Franshiza · 6 film</span><h3>Uzuklar hukmdori olami (LOTR)</h3><p>Hobbit va Uzuklar hukmdori trilogiyalari, O'rta Yer olami, xronologiya, obrazlar va tavsiyalar.</p><b class="btn">Ichiga kirish</b></div>
+  </a>
+  <a class="hub" href="#sw-olami" style="background:linear-gradient(110deg,#0c0d10 0%,rgba(12,13,16,.75) 45%,rgba(12,13,16,.15)),radial-gradient(circle at 80% 30%,#fff 0 1px,transparent 2px),linear-gradient(160deg,#0b1a3a,#05060a 55%,#7a1010)">
+   <div><span class="chip">Franshiza · 12 film · 9 serial</span><h3>Star Wars</h3><p>Skayuoker dostoni, Mandalorian, Andor, xronologiya, kitoblar va obrazlar.</p><b class="btn">Ichiga kirish</b></div>
   </a>
   <h3 style="margin-top:30px">LOTR filmlari</h3>
   <div class="grid" id="libp" style="margin:14px 0 30px"></div>
@@ -454,6 +468,95 @@ nav.sub a:hover,nav.sub a:focus-visible{background:var(--fire);color:#fff;outlin
   <div class="grid" id="lb-p" style="margin:18px 0 26px"></div>
   <div class="tl" id="lb-tl"></div>
   <p class="note">Rasmiy nashrlarni kitob do'konlarida, Amazon Kindle yoki Google Play Kitoblar orqali olish mumkin.</p>
+ </div>
+</section>
+
+<section class="band view" id="sw-olami">
+ <div class="in">
+  <div class="crumb"><a href="#kutubxona">Kinolar</a> / Star Wars</div>
+  <h2>Star Wars: Yulduzlar jangi</h2>
+  <p>"Uzoq-uzoq galaktikada, juda qadimda..." Jorj Lukas 1977-yilda boshlagan kosmik doston: Skayuokerlar oilasi, Jedaylar va Sitlar, Imperiya va Isyonchilar. Ochiq manbalar asosida o'zbek tilida jamlangan.</p>
+  <div class="kpis">
+   <div><b>12</b><span>kinoteatr filmi (1977–2026)</span></div>
+   <div><b>$2,06 mlrd</b><span>eng ko'p ishlagani: "Kuch uyg'onadi" (2015)</span></div>
+   <div><b>~$10,7 mlrd</b><span>12 filmning jami kassasi (taxminan)</span></div>
+   <div><b>$4,05 mlrd</b><span>Disney Lucasfilm'ni sotib olgan narx (2012)</span></div>
+  </div>
+  <div class="two">
+   <div>
+    <h3>Yaratuvchi: Jorj Lukas</h3>
+    <p>Star Wars kitobdan emas, Jorj Lukasning o'z ssenariysidan tug'ilgan. U 1977-yilgi birinchi filmni yozgan va suratga olgan, keyin "Lucasfilm" kompaniyasi orqali butun olamni boshqargan. 2012-yilda kompaniyani Disney sotib oldi.</p>
+    <p><b>Nimadan ilhomlangan:</b> Jozef Kempbellning "Ming qiyofali qahramon" kitobi (qahramon sayohati), Akira Kurosavaning "Yashirin qal'a" (1958) filmi, eski "Flesh Gordon" seriallari va Frenk Gerbertning "Dyuna" romani.</p>
+   </div>
+   <div>
+    <h3>Asosiy g'oyalar</h3>
+    <ul class="diff">
+     <li><b>Kuch (The Force)</b>Hamma narsani bog'laydigan energiya. Yorug' tomoni Jedaylarniki, qorong'i tomoni Sitlarniki.</li>
+     <li><b>Qulash va qutulish</b>Anakin Skayuoker qahramondan Dart Veyderga aylanadi, oxirida o'g'li tufayli qaytadi.</li>
+     <li><b>Kichiklarning kuchi</b>Kichik isyonchilar guruhi ulkan Imperiyani yengadi.</li>
+    </ul>
+   </div>
+  </div>
+  <div class="quick" style="margin-top:26px">
+   <a href="#sw-kinolar"><b>Kinolar</b><span>12 film: Skayuoker dostoni va alohida hikoyalar</span></a>
+   <a href="#sw-seriallar"><b>Seriallar</b><span>Mandalorian, Andor, Klonlar urushi va boshqalar</span></a>
+   <a href="#sw-kitoblar"><b>Kitoblar</b><span>Eng mashhur romanlar va "Legends" farqi</span></a>
+   <a href="#sw-xron"><b>Xronologiya</b><span>Hammasini voqealar tartibida ko'rish</span></a>
+   <a href="#sw-obraz"><b>Obrazlar</b><span>Odamlarni Star Wars qahramonlariga qiyoslash</span></a>
+  </div>
+  <p class="note" style="margin-top:20px">Manbalar: <a style="color:var(--fire)" href="https://www.the-numbers.com/movies/franchise/Star-Wars">The Numbers (kassa)</a>, <a style="color:var(--fire)" href="https://en.wikipedia.org/wiki/List_of_Star_Wars_films">Vikipediya: Star Wars filmlari</a>. Ma'lumotlar 2026-yil dekabr holatiga.</p>
+ </div>
+</section>
+
+<section class="band view" id="sw-kinolar">
+ <div class="in">
+  <div class="crumb"><a href="#kutubxona">Kinolar</a> / <a href="#sw-olami">Star Wars</a> / Kinolar</div>
+  <h2>Star Wars kinolari</h2>
+  <p>Hozircha hammasi "ko'rilmagan" deb belgilangan. Qaysilarini ko'rganingizni yozing, belgilab, bahoingizni qo'yaman.</p>
+  <h3 style="margin-top:22px">Original trilogiya (1977–1983)</h3><div class="grid" id="swk1" style="margin:14px 0 26px"></div>
+  <h3>Prikvellar (1999–2005)</h3><div class="grid" id="swk2" style="margin:14px 0 26px"></div>
+  <h3>Sikvellar (2015–2019)</h3><div class="grid" id="swk3" style="margin:14px 0 26px"></div>
+  <h3>Alohida filmlar</h3><div class="grid" id="swk4" style="margin:14px 0 26px"></div>
+  <h3>Kassa, million dollar</h3>
+  <div class="bars" id="sw-bars"></div>
+  <p class="note">Manba: The Numbers. "Mandalorian va Grogu" kassasi 2026-yil dekabr holatiga.</p>
+ </div>
+</section>
+
+<section class="band view" id="sw-seriallar">
+ <div class="in">
+  <div class="crumb"><a href="#kutubxona">Kinolar</a> / <a href="#sw-olami">Star Wars</a> / Seriallar</div>
+  <h2>Star Wars seriallari</h2>
+  <p>Eng muhim seriallar. Tavsiya: avval "Mandalorian" (oson kirish), keyin "Andor" (eng jiddiy va kattalar uchun).</p>
+  <div class="grid" id="sws-p" style="margin:18px 0 26px"></div>
+  <div class="tl" id="sws-tl"></div>
+ </div>
+</section>
+
+<section class="band view" id="sw-kitoblar">
+ <div class="in">
+  <div class="crumb"><a href="#kutubxona">Kinolar</a> / <a href="#sw-olami">Star Wars</a> / Kitoblar</div>
+  <h2>Star Wars kitoblari</h2>
+  <div class="empty" style="margin-bottom:22px"><b>Muhim: Canon va Legends</b><p>Disney 2014-yilda 1977–2014 yillardagi barcha kitob va komikslarni "Legends" (afsonalar) deb e'lon qildi: ular rasmiy tarixga kirmaydi. Shundan keyin chiqqanlari "Canon", ya'ni filmlar bilan bir tarix.</p></div>
+  <div class="grid" id="swb-p" style="margin:0 0 26px"></div>
+  <div class="tl" id="swb-tl"></div>
+ </div>
+</section>
+
+<section class="band view" id="sw-xron">
+ <div class="in">
+  <div class="crumb"><a href="#kutubxona">Kinolar</a> / <a href="#sw-olami">Star Wars</a> / Xronologiya</div>
+  <h2>Galaktika xronologiyasi</h2>
+  <p>Yillar "Yavin jangi"dan oldin (YJO) va keyin (YJK) hisoblanadi: bu birinchi filmdagi O'lim yulduzi portlagan jang.</p>
+  <div class="tl" id="sw-tl"></div>
+ </div>
+</section>
+
+<section class="band view" id="sw-obraz">
+ <div class="in">
+  <div class="crumb"><a href="#kutubxona">Kinolar</a> / <a href="#sw-olami">Star Wars</a> / Obrazlar</div>
+  <h2>Star Wars obrazlari: odamlarni kimga qiyoslash mumkin</h2>
+  <div class="arch" id="sw-arch"></div>
  </div>
 </section>
 
@@ -652,7 +755,9 @@ const route=()=>{let h=location.hash.slice(1),t=null;const el=h&&document.getEle
  if(el&&!el.classList.contains('view')){const v=el.closest('.view');if(v){t=el;h=v.id}}
  if(!document.querySelector('.view#'+CSS.escape(h||'x')))h='bosh';
  document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id===h));
- const LV=['lotr-olami','lotr-kinolar','lotr-seriallar','lotr-kitoblar','hobbit','lotr','xronologiya','obrazlar','tavsiyalar'],inL=LV.includes(h),top=inL?'kutubxona':h;document.getElementById('lnav').classList.toggle('on',inL);const lh=(h==='hobbit'||h==='lotr')?'lotr-kinolar':h;document.querySelectorAll('#lnav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+lh));
+ const LV=['lotr-olami','lotr-kinolar','lotr-seriallar','lotr-kitoblar','hobbit','lotr','xronologiya','obrazlar','tavsiyalar'],SV=['sw-olami','sw-kinolar','sw-seriallar','sw-kitoblar','sw-xron','sw-obraz'],inL=LV.includes(h),inS=SV.includes(h),top=(inL||inS)?'kutubxona':h;
+ document.getElementById('lnav').classList.toggle('on',inL);document.getElementById('swnav').classList.toggle('on',inS);
+ const lh=(h==='hobbit'||h==='lotr')?'lotr-kinolar':h;document.querySelectorAll('.lnav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+lh));
  document.querySelectorAll('#menu a').forEach(a=>{const on=a.getAttribute('href')==='#'+top;a.classList.toggle('on',on);if(on){const n=a.parentElement;n.scrollLeft=a.offsetLeft-n.offsetLeft-16}});
  const go=()=>t?t.scrollIntoView():scrollTo(0,0);go();requestAnimationFrame(go)};
 addEventListener('hashchange',route);addEventListener('load',()=>setTimeout(route,0));
@@ -755,6 +860,57 @@ document.getElementById('ls-seasons').innerHTML=SEAS.map(([a,b,c],i)=>`<div clas
 document.getElementById('ls-cast').innerHTML=[['Galadriel','Morfid Klark: yosh, jangovar Galadriel'],['Elrond','Robert Aramayo'],['Sauron (Halbrand / Annatar)','Charli Vikers'],['Kelebrimbor','Charlz Edvards: uzuklarni yasagan elf ustasi'],['Isildur','Maksim Boldri'],['Gil-galad','Benjamin Uoker: elflar oliy qiroli']].map(([a,b])=>`<li><b>${esc(a)}</b>${esc(b)}</li>`).join('');
 document.getElementById('lb-p').innerHTML=BOOKS.map(([y,t,d,n],j)=>posterOf(t,y,3+j,'O\'qilmagan',n,'#lotr-kitoblar')).join('');
 document.getElementById('lb-tl').innerHTML=BOOKS.map(([y,t,d,n])=>`<div class="row"><div class="yr">${esc(y)}</div><div><b>${esc(t)}</b><span class="tag k">${esc(n)}</span><br>${esc(d)}</div></div>`).join('');
+
+const SWF=[
+ [1,'Yangi umid','A New Hope',1977,'IV epizod',775],[1,'Imperiya javob zarbasi','The Empire Strikes Back',1980,'V epizod',549],[1,'Jedayning qaytishi','Return of the Jedi',1983,'VI epizod',482],
+ [2,'Xayoliy tahdid','The Phantom Menace',1999,'I epizod',1047],[2,'Klonlar hujumi','Attack of the Clones',2002,'II epizod',657],[2,'Sitlar qasosi','Revenge of the Sith',2005,'III epizod',903],
+ [3,'Kuch uyg\'onadi','The Force Awakens',2015,'VII epizod',2056],[3,'So\'nggi Jedaylar','The Last Jedi',2017,'VIII epizod',1323],[3,'Skayuoker: Quyosh chiqishi','The Rise of Skywalker',2019,'IX epizod',1070],
+ [4,'Rog Uan','Rogue One',2016,'Alohida hikoya',1055],[4,'Xan Solo','Solo',2018,'Alohida hikoya',393],[4,'Mandalorian va Grogu','The Mandalorian and Grogu',2026,'Alohida film',346]
+];
+[1,2,3,4].forEach(g=>{document.getElementById('swk'+g).innerHTML=SWF.filter(f=>f[0]===g).map(([,t,en,y,ep],j)=>poster({t,y:y+' · '+ep,href:'#sw-kinolar',badge:'Ko\'rilmagan',i:7+g*3+j,sub:en})).join('')+(g===4?poster({t:'Yulduzli qiruvchi',y:'2027-may',href:'#sw-kinolar',badge:'Kutilmoqda',i:14,sub:'Starfighter'}):'')});
+const swmx=Math.max(...SWF.map(f=>f[5]));
+document.getElementById('sw-bars').innerHTML=[...SWF].sort((a,b)=>b[5]-a[5]).map(([,t,,y,,b])=>`<div class="bar"><span>${esc(t)} (${y})</span><i style="width:${(b/swmx*100).toFixed(1)}%"></i><em>$${b} mln</em></div>`).join('');
+const SWS=[
+ ['Mandalorian','2019–2023 · 3 mavsum','Imperiya qulagandan keyin yolg\'iz ovchi Din Jarin va sirli bola Grogu (Kichik Yoda). Eng oson kirish nuqtasi.'],
+ ['Andor','2022–2025 · 2 mavsum','"Rog Uan"dan oldin: Kassian Andor qanday isyonchiga aylangani. Jiddiy siyosiy drama, tanqidchilar eng yaxshisi deb biladi.'],
+ ['Klonlar urushi','2008–2020 · 7 mavsum, animatsiya','II va III epizodlar orasidagi urush. Anakin, Obi-Van va Asoka Tano.'],
+ ['Boba Fett kitobi','2021–2022 · 1 mavsum','Mashhur ovchi Boba Fett Tatuinda hokimiyatni egallaydi.'],
+ ['Obi-Van Kenobi','2022 · 1 mavsum','III va IV epizodlar orasida Obi-Van va Dart Veyder qayta to\'qnashadi.'],
+ ['Asoka','2023– · 1 mavsum','Anakinning shogirdi Asoka Tano Imperiyaning qaytishiga qarshi.'],
+ ['Isyonchilar (Rebels)','2014–2018 · 4 mavsum, animatsiya','"Yangi umid"dan oldin kichik isyonchilar guruhi.'],
+ ['Akolit','2024 · 1 mavsum','Skayuokerlardan 100 yil oldin, Jedaylar oltin davrida. Bir mavsumdan keyin yopilgan.'],
+ ['Skelet ekipaji','2024–2025 · 1 mavsum','Bolalar galaktikada adashib qoladi; oilaviy sarguzasht.']
+];
+document.getElementById('sws-p').innerHTML=SWS.map(([t,y],j)=>poster({t,y,href:'#sw-seriallar',badge:'Ko\'rilmagan',i:2+j,sub:y.split(' · ')[0]})).join('');
+document.getElementById('sws-tl').innerHTML=SWS.map(([t,y,d])=>`<div class="row"><div class="yr">${esc(y.split(' · ')[0])}</div><div><b>${esc(t)}</b><span class="tag k">${esc(y.split(' · ').slice(1).join(' · '))}</span><br>${esc(d)}</div></div>`).join('');
+const SWB=[
+ ['1991–1993','Traun trilogiyasi','Timoti Zan','Legends','"Jedayning qaytishi"dan 5 yil keyin; Imperiya admirali Traun. Star Wars kitoblarini qayta tiriltirgan eng mashhur seriya.'],
+ ['2012','Dart Plegeys','Jeyms Luseno','Legends','Palpatinning ustozi va Sitlar sirlari.'],
+ ['2017','Traun','Timoti Zan','Canon','Traun yangi rasmiy tarixda: qanday qilib Imperiyaga kelgani.'],
+ ['2014','Yangi tong (A New Dawn)','Jon Jekson Miller','Canon','Disney davridagi birinchi rasmiy roman, "Isyonchilar" seriali qahramonlari.'],
+ ['2021–','Yuksak Respublika (The High Republic)','turli mualliflar','Canon','Filmlardan 200 yil oldin, Jedaylar eng kuchli bo\'lgan davr haqida katta kitoblar seriyasi.']
+];
+document.getElementById('swb-p').innerHTML=SWB.map(([y,t,a,c],j)=>poster({t,y,href:'#sw-kitoblar',badge:c,i:9+j,sub:a})).join('');
+document.getElementById('swb-tl').innerHTML=SWB.map(([y,t,a,c,d])=>`<div class="row"><div class="yr">${esc(y)}</div><div><b>${esc(t)}</b> · ${esc(a)}<span class="tag k">${esc(c)}</span><br>${esc(d)}</div></div>`).join('');
+const SWT=[
+ ['32 YJO','Xayoliy tahdid: bola Anakin topiladi.'],['22 YJO','Klonlar hujumi: Klonlar urushi boshlanadi.'],['22–19 YJO','Klonlar urushi (animatsion serial).'],
+ ['19 YJO','Sitlar qasosi: Jedaylar qirg\'ini, Anakin Dart Veyderga aylanadi, Imperiya tug\'iladi.',1],['~10 YJO','Xan Solo.'],['9 YJO','Obi-Van Kenobi (serial).'],['5–0 YJO','Andor (serial), Isyonchilar.'],
+ ['0 YJO','Rog Uan va Yangi umid: O\'lim yulduzi yo\'q qilinadi.',1],['3 YJK','Imperiya javob zarbasi.'],['4 YJK','Jedayning qaytishi: Imperator va Veyder halok bo\'ladi.',1],
+ ['9 YJK','Mandalorian, Boba Fett kitobi, Mandalorian va Grogu.'],['~11 YJK','Asoka.'],['34–35 YJK','Sikvellar: Kuch uyg\'onadi, So\'nggi Jedaylar, Quyosh chiqishi.']
+];
+document.getElementById('sw-tl').innerHTML=SWT.map(([y,t,b])=>`<div class="row${b?' big':''}"><div class="yr">${esc(y)}</div><div>${esc(t)}</div></div>`).join('');
+document.getElementById('sw-arch').innerHTML=[
+ ['Dart Veyder turi','Kuchli va qo\'rqinchli, ichida yo\'qotilgan yaxshilik bor; oxirida qaytishi mumkin bo\'lgan odam.'],
+ ['Xan Solo turi','Tashqaridan beparvo va o\'zini o\'ylaydigan, lekin hal qiluvchi paytda doim qaytib keladigan do\'st.'],
+ ['Yoda turi','Kichik va oddiy ko\'rinadi, lekin eng dono maslahatchi.'],
+ ['Obi-Van turi','Sabrli ustoz; shogirdining xatosini umr bo\'yi yelkasida ko\'taradi.'],
+ ['Luk turi','Oddiy joydan chiqqan idealist, hammada yaxshilik ko\'radi.'],
+ ['Leya turi','Qat\'iyatli lider, his-tuyg\'ularini ishdan ustun qo\'ymaydi.'],
+ ['Palpatin turi','Do\'stona ko\'rinib, hammani o\'z o\'yiniga qo\'shadigan manipulyator.'],
+ ['Chubakka turi','Kam gapiradi, lekin sadoqati cheksiz.'],
+ ['Kaylo Ren turi','Ikki tomon orasida qolgan, g\'azabini boshqara olmaydigan odam.'],
+ ['Mandalorian turi','O\'z qoidalari bor, so\'zida turadi: "Bu yo\'l shunday".']
+].map(([a,b])=>`<div><b>${esc(a)}</b><p>${esc(b)}</p></div>`).join('');
 
 route();
 }
