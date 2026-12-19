@@ -69,7 +69,7 @@ footer p{color:var(--mute)}
 .rowh button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:20px;cursor:pointer}
 .rowh button:hover,.rowh button:focus-visible{border-color:var(--fire);outline:none}
 .rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
-.rail>.pst{flex:0 0 clamp(140px,17vw,200px);scroll-snap-align:start}
+.rail>.pst,.rail>.pw{flex:0 0 clamp(140px,17vw,200px);scroll-snap-align:start}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px}
 .pst{text-decoration:none;display:block}
 .art{position:relative;aspect-ratio:2/3;border-radius:10px;overflow:hidden;background:linear-gradient(165deg,var(--a),var(--b));box-shadow:0 6px 18px rgba(0,0,0,.4);transition:transform .2s}
@@ -120,6 +120,10 @@ nav.sub a:hover,nav.sub a:focus-visible{background:var(--fire);color:#fff;outlin
 .hub div{max-width:560px}.hub h3{font-size:clamp(26px,4vw,38px);margin:8px 0 8px;color:#fff}.hub p{color:#d7dbe0}
 .hub:hover,.hub:focus-visible{outline:2px solid var(--fire)}
 @media(max-width:600px){.lnav span{display:none}}
+.lk{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.lk a{font-size:13px;font-weight:700;text-decoration:none;padding:6px 10px;border-radius:8px;background:var(--panel2);color:var(--ink);min-height:32px;display:inline-flex;align-items:center}
+.lk a:first-child{background:var(--fire);color:#fff}
+.lk a:hover,.lk a:focus-visible{outline:2px solid var(--fire)}
 /* hero */
 .hero{background:var(--forest);color:#eef3ee;padding-bottom:0;padding-top:clamp(20px,3vw,40px)}
 .hero .top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:end}
@@ -437,7 +441,7 @@ nav.sub a:hover,nav.sub a:focus-visible{background:var(--fire);color:#fff;outlin
   <div class="crumb"><a href="#kutubxona">Kinolar</a> / <a href="#lotr-olami">LOTR</a> / Seriallar</div>
   <h2>LOTR seriallari</h2>
   <div class="hub" style="background:linear-gradient(110deg,#0c0d10 0%,rgba(12,13,16,.7) 50%,rgba(12,13,16,.15)),linear-gradient(160deg,#2f5f8a,#1a2a3a 55%,#8a6a1c)">
-   <div><span class="chip">Serial · 2022– · Ko'rilmagan</span><h3>Qudrat uzuklari</h3><p>The Lord of the Rings: The Rings of Power. Amazon Prime Video. Siz ko'rgan voqealardan minglab yil oldin, Ikkinchi davrda: uzuklar qanday yasalgani, Sauronning qaytishi va Numenor.</p></div>
+   <div><span class="chip">Serial · 2022– · Ko'rilmagan</span><h3>Qudrat uzuklari</h3><p>The Lord of the Rings: The Rings of Power. Amazon Prime Video. Siz ko'rgan voqealardan minglab yil oldin, Ikkinchi davrda: uzuklar qanday yasalgani, Sauronning qaytishi va Numenor.</p><div class="lk"><a href="https://www.youtube.com/results?search_query=The+Rings+of+Power+official+trailer" target="_blank" rel="noopener">▶ Treyler</a><a href="https://www.primevideo.com/" target="_blank" rel="noopener">Prime Video'da ko'rish</a></div></div>
   </div>
   <div class="kpis">
    <div><b>3</b><span>mavsum (2022, 2024, 2026)</span></div>
@@ -699,9 +703,10 @@ const COL=[['#8a5a1e','#1a0f06'],['#9a2c12','#160605'],['#4a5260','#0d0f13'],['#
  ['#5a3a7a','#0e0816'],['#2f5f8a','#081019'],['#3a7a7a','#071414'],['#7a2f2f','#140707'],['#6a6a2a','#11110a'],['#2a4a7a','#070c16'],['#8a4a2a','#160b06'],['#4a2a5a','#0c0610'],['#2a6a5a','#06120f']];
 const motif=i=>{const h=[50,40,60,35,55][i%5],x=[60,30,75,45,20][i%5];
  return `<svg viewBox="0 0 200 300" preserveAspectRatio="none" aria-hidden="true"><circle cx="${150-x/2}" cy="70" r="${22+i%3*6}" fill="none" stroke="rgba(255,255,255,.28)" stroke-width="5"/><path d="M0 300 L0 ${200+h/3} L${x} ${180-h} L${x+50} ${215} L${x+90} ${170-h/2} L200 ${210} L200 300Z" fill="rgba(0,0,0,.45)"/></svg>`};
-const poster=({t,sub,y,href,badge,r,i,cap})=>`<a class="pst" href="${href||'#'}"><div class="art" style="--a:${COL[i%COL.length][0]};--b:${COL[i%COL.length][1]}">${motif(i)}<span class="badge${r?' r':''}">${esc(badge)}</span><b>${esc(t)}</b><small>${esc(y)}</small></div><div class="cap">${esc(cap||t)}<span>${esc(sub)}</span></div></a>`;
+const LK=(q,kind)=>{const e=encodeURIComponent;return kind==='book'?`<a href="https://www.google.com/search?tbm=bks&q=${e(q)}" target="_blank" rel="noopener">Qayerda o'qish</a>`:`<a href="https://www.youtube.com/results?search_query=${e(q+' official trailer')}" target="_blank" rel="noopener">▶ Treyler</a><a href="https://www.justwatch.com/uz/search?q=${e(q)}" target="_blank" rel="noopener">Qayerda ko'rish</a>`};
+const poster=({t,sub,y,href,badge,r,i,cap,q,kind})=>{const a=`<a class="pst" href="${href||'#'}"><div class="art" style="--a:${COL[i%COL.length][0]};--b:${COL[i%COL.length][1]}">${motif(i)}<span class="badge${r?' r':''}">${esc(badge)}</span><b>${esc(t)}</b><small>${esc(y)}</small></div><div class="cap">${esc(cap||t)}<span>${esc(sub)}</span></div></a>`;return q?`<div class="pw">${a}<div class="lk">${LK(q,kind)}</div></div>`:a};
 let pi=0;
-const watchedP=FR.flatMap(f=>f.parts.map((p,k)=>poster({t:p.t,y:p.y+' · '+p.min+' daq',href:'#'+f.id,badge:p.rate==null?'Ko\'rildi':'★ '+p.rate+'/10',r:p.rate!=null,i:pi++,sub:f.name+', '+(k+1)+'-qism'}))).join('');
+const watchedP=FR.flatMap(f=>f.parts.map((p,k)=>poster({q:(f.id==='lotr'?'The Lord of the Rings ':'The Hobbit ')+p.en,t:p.t,y:p.y+' · '+p.min+' daq',href:'#'+f.id,badge:p.rate==null?'Ko\'rildi':'★ '+p.rate+'/10',r:p.rate!=null,i:pi++,sub:f.name+', '+(k+1)+'-qism'}))).join('');
 document.getElementById('r1').innerHTML=watchedP;
 document.getElementById('libp').innerHTML=watchedP;
 const recP=RECS.map(([t,k,s,w],j)=>poster({t,y:k,href:'#tavsiyalar',badge:/manga/i.test(s)?'Manga':'Kitob',i:6+j,sub:s}));
@@ -738,7 +743,7 @@ document.getElementById('franchises').innerHTML=FR.map(f=>`<section class="band 
  <div class="in">
   <div class="crumb"><a href="#kutubxona">Kinolar</a> / <a href="#lotr-olami">LOTR</a> / <a href="#lotr-kinolar">Kinolar</a> / ${esc(f.name)}</div>
   <div class="fhead"><div><h2>${esc(f.name)}</h2><p>${esc(f.kind)}, ${esc(f.years)}, rejissyor ${esc(f.dir)}. Manba: ${esc(f.src.title)}, ${esc(f.src.author)}, ${esc(f.src.year)}.</p><p class="note">${esc(f.src.note)}</p></div></div>
-  <div class="parts">${f.parts.map((p,i)=>`<div class="part"><h3>${i+1}. ${esc(p.t)}</h3><div class="meta">${esc(p.en)} · ${p.y} · ${p.min} daqiqa</div><p>${esc(p.s)}</p><div class="myr">Mening bahoim: ${rate(p.rate)}</div></div>`).join('')}</div>
+  <div class="parts">${f.parts.map((p,i)=>`<div class="part"><h3>${i+1}. ${esc(p.t)}</h3><div class="meta">${esc(p.en)} · ${p.y} · ${p.min} daqiqa</div><p>${esc(p.s)}</p><div class="myr">Mening bahoim: ${rate(p.rate)}</div><div class="lk">${LK((f.id==='lotr'?'The Lord of the Rings ':'The Hobbit ')+p.en,'film')}</div></div>`).join('')}</div>
   <h3>Obrazlar xaritasi</h3>
   <p class="note">Qizil uzuq chiziq: dushmanlik yoki xiyonat. Qizil: bosh qahramon. Oltin: Uzuk.</p>
   <div class="dg scroll">${diagram(f)}</div>
@@ -846,19 +851,20 @@ document.getElementById('bookp').innerHTML=BOOKS.slice(0,3).map(([y,t,d],j)=>pos
 document.getElementById('serp').innerHTML=RECS.map((r,j)=>[r,j]).filter(([r])=>/Serial/.test(r[1])).map(([[t,k,s],j])=>poster({t,y:k,href:'#tavsiyalar',badge:/manga/i.test(s)?'Manga':'Kitob',i:6+j,sub:s})).join('');
 
 
-const posterOf=(t,y,i,badge,sub,href,r)=>poster({t,y,href,badge,r,i,sub});
-let li=0;const FP=f=>f.parts.map((p,k)=>posterOf(p.t,p.y+' · '+p.min+' daq',li++,p.rate==null?'Ko\'rildi':'★ '+p.rate+'/10',p.en,'#'+f.id,p.rate!=null)).join('');
+const posterOf=(t,y,i,badge,sub,href,r,q,kind)=>poster({t,y,href,badge,r,i,sub,q,kind});
+let li=0;const FP=f=>f.parts.map((p,k)=>posterOf(p.t,p.y+' · '+p.min+' daq',li++,p.rate==null?'Ko\'rildi':'★ '+p.rate+'/10',p.en,'#'+f.id,p.rate!=null,(f.id==='lotr'?'The Lord of the Rings ':'The Hobbit ')+p.en,'film')).join('');
 document.getElementById('lk1').innerHTML=FP(FR.find(f=>f.id==='lotr'));
 document.getElementById('lk2').innerHTML=FP(FR.find(f=>f.id==='hobbit'));
 document.getElementById('lk3').innerHTML=[
- ['Rohirrimlar urushi','2024 · anime','Ko\'rilmagan','Rohan qiroli Helm haqida'],
- ['Gollum ovi','2027-dekabr','Kutilmoqda','Endi Serkis rejissyorligida'],
- ['Uzuklar hukmdori (Bakshi)','1978 · animatsiya','Ko\'rilmagan','Klassik animatsion versiya']
-].map(([t,y,b,sub],j)=>posterOf(t,y,9+j,b,sub,'#o-yana')).join('');
+ ['Rohirrimlar urushi','2024 · anime','Ko\'rilmagan','Rohan qiroli Helm haqida','The Lord of the Rings The War of the Rohirrim'],
+ ['Gollum ovi','2027-dekabr','Kutilmoqda','Endi Serkis rejissyorligida','The Lord of the Rings The Hunt for Gollum'],
+ ['Uzuklar hukmdori (Bakshi)','1978 · animatsiya','Ko\'rilmagan','Klassik animatsion versiya','The Lord of the Rings 1978 Ralph Bakshi']
+].map(([t,y,b,sub,q],j)=>posterOf(t,y,9+j,b,sub,'#o-yana',false,q,'film')).join('');
 const SEAS=[['1-mavsum','2022-yil 1-sentyabr','8 qism. Galadriel Sauronni qidiradi, Numenor va janubiy yerlar; oxirida Halbrand aslida kim ekani ochiladi.'],['2-mavsum','2024-yil 29-avgust','8 qism. Sauron "Annatar" qiyofasida Kelebrimborni aldaydi, mittilar va odamlar uchun uzuklar yasaladi.'],['3-mavsum','2026-yil 11-noyabr','8 qism. Yangi mavsum, hozir efirda.']];
 document.getElementById('ls-seasons').innerHTML=SEAS.map(([a,b,c],i)=>`<div class="row${i==2?' big':''}"><div class="yr">${esc(a)}<small>${esc(b)}</small></div><div>${esc(c)}</div></div>`).join('');
 document.getElementById('ls-cast').innerHTML=[['Galadriel','Morfid Klark: yosh, jangovar Galadriel'],['Elrond','Robert Aramayo'],['Sauron (Halbrand / Annatar)','Charli Vikers'],['Kelebrimbor','Charlz Edvards: uzuklarni yasagan elf ustasi'],['Isildur','Maksim Boldri'],['Gil-galad','Benjamin Uoker: elflar oliy qiroli']].map(([a,b])=>`<li><b>${esc(a)}</b>${esc(b)}</li>`).join('');
-document.getElementById('lb-p').innerHTML=BOOKS.map(([y,t,d,n],j)=>posterOf(t,y,3+j,'O\'qilmagan',n,'#lotr-kitoblar')).join('');
+const BEN=['The Hobbit','The Lord of the Rings','The Silmarillion','Unfinished Tales','The Children of Hurin','The History of Middle-earth'];
+document.getElementById('lb-p').innerHTML=BOOKS.map(([y,t,d,n],j)=>posterOf(t,y,3+j,'O\'qilmagan',n,'#lotr-kitoblar',false,'Tolkien '+BEN[j],'book')).join('');
 document.getElementById('lb-tl').innerHTML=BOOKS.map(([y,t,d,n])=>`<div class="row"><div class="yr">${esc(y)}</div><div><b>${esc(t)}</b><span class="tag k">${esc(n)}</span><br>${esc(d)}</div></div>`).join('');
 
 const SWF=[
@@ -867,7 +873,7 @@ const SWF=[
  [3,'Kuch uyg\'onadi','The Force Awakens',2015,'VII epizod',2056],[3,'So\'nggi Jedaylar','The Last Jedi',2017,'VIII epizod',1323],[3,'Skayuoker: Quyosh chiqishi','The Rise of Skywalker',2019,'IX epizod',1070],
  [4,'Rog Uan','Rogue One',2016,'Alohida hikoya',1055],[4,'Xan Solo','Solo',2018,'Alohida hikoya',393],[4,'Mandalorian va Grogu','The Mandalorian and Grogu',2026,'Alohida film',346]
 ];
-[1,2,3,4].forEach(g=>{document.getElementById('swk'+g).innerHTML=SWF.filter(f=>f[0]===g).map(([,t,en,y,ep],j)=>poster({t,y:y+' · '+ep,href:'#sw-kinolar',badge:'Ko\'rilmagan',i:7+g*3+j,sub:en})).join('')+(g===4?poster({t:'Yulduzli qiruvchi',y:'2027-may',href:'#sw-kinolar',badge:'Kutilmoqda',i:14,sub:'Starfighter'}):'')});
+[1,2,3,4].forEach(g=>{document.getElementById('swk'+g).innerHTML=SWF.filter(f=>f[0]===g).map(([,t,en,y,ep],j)=>poster({t,y:y+' · '+ep,href:'#sw-kinolar',badge:'Ko\'rilmagan',i:7+g*3+j,sub:en,q:'Star Wars '+en,kind:'film'})).join('')+(g===4?poster({t:'Yulduzli qiruvchi',y:'2027-may',href:'#sw-kinolar',badge:'Kutilmoqda',i:14,sub:'Starfighter',q:'Star Wars Starfighter',kind:'film'}):'')});
 const swmx=Math.max(...SWF.map(f=>f[5]));
 document.getElementById('sw-bars').innerHTML=[...SWF].sort((a,b)=>b[5]-a[5]).map(([,t,,y,,b])=>`<div class="bar"><span>${esc(t)} (${y})</span><i style="width:${(b/swmx*100).toFixed(1)}%"></i><em>$${b} mln</em></div>`).join('');
 const SWS=[
@@ -881,7 +887,8 @@ const SWS=[
  ['Akolit','2024 · 1 mavsum','Skayuokerlardan 100 yil oldin, Jedaylar oltin davrida. Bir mavsumdan keyin yopilgan.'],
  ['Skelet ekipaji','2024–2025 · 1 mavsum','Bolalar galaktikada adashib qoladi; oilaviy sarguzasht.']
 ];
-document.getElementById('sws-p').innerHTML=SWS.map(([t,y],j)=>poster({t,y,href:'#sw-seriallar',badge:'Ko\'rilmagan',i:2+j,sub:y.split(' · ')[0]})).join('');
+const SWE=['The Mandalorian','Andor','The Clone Wars','The Book of Boba Fett','Obi-Wan Kenobi','Ahsoka','Star Wars Rebels','The Acolyte','Skeleton Crew'];
+document.getElementById('sws-p').innerHTML=SWS.map(([t,y],j)=>poster({t,y,href:'#sw-seriallar',badge:'Ko\'rilmagan',i:2+j,sub:y.split(' · ')[0],q:'Star Wars '+SWE[j],kind:'film'})).join('');
 document.getElementById('sws-tl').innerHTML=SWS.map(([t,y,d])=>`<div class="row"><div class="yr">${esc(y.split(' · ')[0])}</div><div><b>${esc(t)}</b><span class="tag k">${esc(y.split(' · ').slice(1).join(' · '))}</span><br>${esc(d)}</div></div>`).join('');
 const SWB=[
  ['1991–1993','Traun trilogiyasi','Timoti Zan','Legends','"Jedayning qaytishi"dan 5 yil keyin; Imperiya admirali Traun. Star Wars kitoblarini qayta tiriltirgan eng mashhur seriya.'],
@@ -890,7 +897,8 @@ const SWB=[
  ['2014','Yangi tong (A New Dawn)','Jon Jekson Miller','Canon','Disney davridagi birinchi rasmiy roman, "Isyonchilar" seriali qahramonlari.'],
  ['2021–','Yuksak Respublika (The High Republic)','turli mualliflar','Canon','Filmlardan 200 yil oldin, Jedaylar eng kuchli bo\'lgan davr haqida katta kitoblar seriyasi.']
 ];
-document.getElementById('swb-p').innerHTML=SWB.map(([y,t,a,c],j)=>poster({t,y,href:'#sw-kitoblar',badge:c,i:9+j,sub:a})).join('');
+const SWBE=['Heir to the Empire Timothy Zahn','Darth Plagueis James Luceno','Thrawn Timothy Zahn 2017','A New Dawn John Jackson Miller','Star Wars The High Republic'];
+document.getElementById('swb-p').innerHTML=SWB.map(([y,t,a,c],j)=>poster({t,y,href:'#sw-kitoblar',badge:c,i:9+j,sub:a,q:SWBE[j],kind:'book'})).join('');
 document.getElementById('swb-tl').innerHTML=SWB.map(([y,t,a,c,d])=>`<div class="row"><div class="yr">${esc(y)}</div><div><b>${esc(t)}</b> · ${esc(a)}<span class="tag k">${esc(c)}</span><br>${esc(d)}</div></div>`).join('');
 const SWT=[
  ['32 YJO','Xayoliy tahdid: bola Anakin topiladi.'],['22 YJO','Klonlar hujumi: Klonlar urushi boshlanadi.'],['22–19 YJO','Klonlar urushi (animatsion serial).'],
