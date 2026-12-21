@@ -856,7 +856,7 @@ const RATS=[["Fellowship of the Ring", "tt0120737", 8.9, "91%", "92"], ["Two Tow
 const ratOf=q=>q?RATS.find(r=>q.includes(r[0])):null;
 const MYR=(()=>{try{return JSON.parse(localStorage.getItem('mylife-ratings')||'{}')}catch(e){return {}}})();
 const ratHTML=(q,fixed)=>{const r=ratOf(q);let h='';
- if(r){const e=encodeURIComponent;h+=`<div class="r3"><a href="https://www.imdb.com/title/${r[1]}/" target="_blank" rel="noopener" title="IMDb"><b class="im">IMDb</b>${r[2]!=null?esc(String(r[2])):'–'}</a><a href="https://www.rottentomatoes.com/search?search=${e(q)}" target="_blank" rel="noopener" title="Rotten Tomatoes (tanqidchilar)"><b class="tm">RT</b>${r[3]?esc(r[3]):'–'}</a><a href="https://www.metacritic.com/search/${e(q)}/" target="_blank" rel="noopener" title="Metacritic"><b class="mc">MC</b>${r[4]?esc(r[4]):'–'}</a></div>`}
+ if(r){const e=encodeURIComponent;h+=`<div class="r3"><a href="https://www.imdb.com/title/${r[1]}/" target="_blank" rel="noopener" title="IMDb"><b class="im">IMDb</b>${r[2]!=null?Number(r[2]).toFixed(1):'–'}</a><a href="https://www.rottentomatoes.com/search?search=${e(q)}" target="_blank" rel="noopener" title="Rotten Tomatoes (tanqidchilar)"><b class="tm">RT</b>${r[3]?esc(r[3]):'–'}</a><a href="https://www.metacritic.com/search/${e(q)}/" target="_blank" rel="noopener" title="Metacritic"><b class="mc">MC</b>${r[4]?esc(r[4]):'–'}</a></div>`}
  const key=q||'';const v=fixed!=null?fixed:(MYR[key]||0);
  h+=`<div class="my" data-q="${esc(key)}"><span>Mening bahoim</span><span class="st">${Array.from({length:10},(_,k)=>`<button type="button" data-v="${k+1}" class="${k<v?'on':''}" aria-label="${k+1}/10"${fixed!=null?' disabled':''}>★</button>`).join('')}</span><em>${v?v+'/10':'–'}</em></div>`;
  return h};
