@@ -234,6 +234,11 @@ h4.wo{margin:0 0 8px;font-size:17px;color:var(--fire)}
 .bbody th,.bbody td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
 .bbody blockquote{border-left:3px solid #e8c66a;margin:10px 0;padding:4px 12px;opacity:.85}
 .bbody hr{border:0;border-top:1px solid var(--line);margin:18px 0}
+.wtabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 16px}
+.wtabs button{background:var(--panel);color:inherit;border:1px solid var(--line);border-radius:999px;padding:9px 16px;font:inherit;font-size:14px;cursor:pointer}
+.wtabs button.on{background:var(--fire);border-color:var(--fire);color:#fff;font-weight:600}
+.wsep{grid-column:1/-1;font-weight:600;opacity:.8;margin-top:6px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.wnote{font-size:13px;opacity:.65;margin-top:6px}
 </style>
 </head>
 <body>
@@ -381,10 +386,7 @@ h4.wo{margin:0 0 8px;font-size:17px;color:var(--fire)}
 
   <article class="sec" id="o-tartib">
    <h3>Ko'rish tartibi</h3>
-   <div class="two">
-    <div><h4 class="wo">Chiqish tartibida (tavsiya)</h4><ol class="ord"><li>Uzuk birodarligi (2001)</li><li>Ikki qal'a (2002)</li><li>Qirolning qaytishi (2003)</li><li>Kutilmagan sayohat (2012)</li><li>Smaug vayronasi (2013)</li><li>Besh qo'shin jangi (2014)</li><li>Rohirrimlar urushi (2024)</li><li>Qudrat uzuklari (2022–)</li></ol></div>
-    <div><h4 class="wo">Voqealar tartibida</h4><ol class="ord"><li>Qudrat uzuklari (II davr)</li><li>Rohirrimlar urushi (III davr 2758)</li><li>Hobbit 1–3 (III davr 2941)</li><li>Uzuklar hukmdori 1–3 (III davr 3018–3019)</li></ol></div>
-   </div>
+   <div class="wbox" data-w="lotr"></div>
   </article>
 
   <article class="sec" id="o-muallif">
@@ -576,8 +578,10 @@ h4.wo{margin:0 0 8px;font-size:17px;color:var(--fire)}
    <div><b>$2,80 mlrd</b><span>eng ko'p ishlagani: "Qasoskorlar: Intiho" (2019)</span></div>
    <div><b>2027-dekabr</b><span>keyingi: "Qasoskorlar: Maxfiy urushlar"</span></div>
   </div>
+  <h3 style="margin-top:30px">Ko'rish tartibi</h3>
+  <div class="wbox" data-w="mcu"></div>
   <div class="two">
-   <div><h3>Ko'rish tartibi</h3><ol class="ord"><li>Chiqish tartibida ko'rish eng yaxshisi: har bir film oldingisiga ishora qiladi.</li><li>Faqat asosiy chiziq: Temir odam → Qasoskorlar → Qish askari → Fuqarolar urushi → Cheksizlik urushi → Intiho → Uyga yo'l yo'q → Qiyomat kuni.</li><li>Seriallardan eng muhimi: VandaVijn va Loki (multiolamni tushunish uchun).</li></ol></div>
+   <div><h3>Maslahatlar</h3><ol class="ord"><li>Chiqish tartibida ko'rish eng yaxshisi: har bir film oldingisiga ishora qiladi.</li><li>Faqat asosiy chiziq: Temir odam → Qasoskorlar → Qish askari → Fuqarolar urushi → Cheksizlik urushi → Intiho → Uyga yo'l yo'q → Qiyomat kuni.</li><li>Seriallardan eng muhimi: VandaVijn va Loki (multiolamni tushunish uchun).</li></ol></div>
    <div><h3>Asosiy g'oyalar</h3><ul class="diff"><li><b>Jamoa kuchi</b>Har xil, bir-birini yoqtirmaydigan qahramonlar birga bo'lgandagina yengadi.</li><li><b>Mas'uliyat</b>Kuch berilgan odam uning oqibatiga javob beradi.</li><li><b>Qurbonlik</b>Eng katta g'alabalar shaxsiy qurbonlik evaziga keladi.</li></ul></div>
   </div>
   <div class="quick" style="margin-top:26px">
@@ -640,6 +644,8 @@ h4.wo{margin:0 0 8px;font-size:17px;color:var(--fire)}
    <div><b>1180</b><span>anime qismi (2026-sentyabr; davomi 2027-yilda)</span></div>
    <div><b>2</b><span>Netflix jonli serial mavsumi (2023, 2026)</span></div>
   </div>
+  <h3 style="margin-top:30px">Ko'rish tartibi</h3>
+  <div class="wbox" data-w="op"></div>
   <div class="two">
    <div><h3>Qayerdan boshlash</h3><ol class="ord"><li>Eng tezi: Netflix seriali (1–2-mavsum), keyin animeni Alabastadan davom ettirish.</li><li>Eng to'liqi: mangani 1-bobdan o'qish (rasmiy va bepul: Manga Plus).</li><li>Anime juda uzun: "filler" qismlarni o'tkazib yuborish mumkin.</li></ol></div>
    <div><h3>Asosiy g'oyalar</h3><ul class="diff"><li><b>Erkinlik</b>Luffi uchun Qaroqchilar qiroli: dunyodagi eng erkin odam.</li><li><b>Do'stlik</b>Har bir a'zo o'z orzusi bilan keladi, jamoa uni ro'yobga chiqarishga yordam beradi.</li><li><b>Meros qilingan iroda</b>Orzular avloddan avlodga o'tadi va hech qachon o'lmaydi.</li></ul></div>
@@ -714,11 +720,8 @@ h4.wo{margin:0 0 8px;font-size:17px;color:var(--fire)}
     </ul>
    </div>
   </div>
-  <h3 style="margin-top:30px">Ko'rish va o'ynash tartibi</h3>
-  <div class="two">
-   <div><h4 class="wo">Faqat filmlar ko'rsangiz</h4><ol class="ord"><li>Resident Evil (2026), yangi boshlovchilarga eng yaxshi kirish</li><li>Rakkun-sitiga xush kelibsiz (2021)</li><li>CG filmlar: Degeneratsiya, La'nat, Qasd, O'lim oroli</li><li>Anderson seriyasi (2002–2016), alohida olam sifatida</li></ol></div>
-   <div><h4 class="wo">Voqealar tartibida (o'yinlar olami)</h4><ol class="ord"><li>RE0, RE1 (1998-iyul)</li><li>RE2, RE3 (Rakkun-siti)</li><li>Code: Veronica</li><li>RE4, Degeneratsiya, Cheksiz zulmat</li><li>RE5, La'nat, RE6</li><li>Qasd, O'lim oroli</li><li>RE7, Village</li><li>Requiem</li></ol></div>
-  </div>
+  <h3 style="margin-top:30px">Ko'rish tartibi (kino va seriallar)</h3>
+  <div class="wbox" data-w="re"></div>
   <div class="quick" style="margin-top:26px">
    <a href="#re-kinolar"><b>Kinolar</b><span>8 jonli film: Anderson seriyasi va yangi talqinlar</span></a>
    <a href="#re-seriallar"><b>Animatsiya va seriallar</b><span>CG filmlar va Netflix seriallari</span></a>
@@ -810,10 +813,7 @@ h4.wo{margin:0 0 8px;font-size:17px;color:var(--fire)}
    </div>
   </div>
   <h3 style="margin-top:30px">Ko'rish tartibi</h3>
-  <div class="two">
-   <div><h4 class="wo">Chiqish tartibida (yangi tomoshabinga tavsiya)</h4><ol class="ord"><li>IV Yangi umid</li><li>V Imperiya javob zarbasi</li><li>VI Jedayning qaytishi</li><li>I Xayoliy tahdid</li><li>II Klonlar hujumi</li><li>III Sitlar qasosi</li><li>Rog Uan</li><li>VII Kuch uyg'onadi</li><li>VIII So'nggi Jedaylar</li><li>IX Quyosh chiqishi</li><li>Mandalorian (serial), keyin Mandalorian va Grogu</li></ol></div>
-   <div><h4 class="wo">Voqealar tartibida</h4><ol class="ord"><li>I, II epizodlar</li><li>Klonlar urushi (serial)</li><li>III epizod</li><li>Xan Solo, Obi-Van Kenobi</li><li>Andor, Rog Uan</li><li>IV, V, VI epizodlar</li><li>Mandalorian, Boba Fett, Asoka</li><li>VII, VIII, IX epizodlar</li></ol><p class="note">Muhim: Veyder siri V epizodda ochiladi, shuning uchun birinchi marta chiqish tartibida ko'rish tavsiya qilinadi.</p></div>
-  </div>
+  <div class="wbox" data-w="sw"></div>
   <div class="quick" style="margin-top:26px">
    <a href="#sw-kinolar"><b>Kinolar</b><span>12 film: Skayuoker dostoni va alohida hikoyalar</span></a>
    <a href="#sw-seriallar"><b>Seriallar</b><span>Mandalorian, Andor, Klonlar urushi va boshqalar</span></a>
@@ -1034,7 +1034,7 @@ const ratHTML=(q,fixed)=>{const r=ratOf(q);let h='';
  return h};
 document.addEventListener('click',e=>{const b=e.target.closest('.my button');if(!b||b.disabled)return;e.preventDefault();const box=b.closest('.my'),q=box.dataset.q,v=+b.dataset.v;MYR[q]=MYR[q]===v?0:v;try{localStorage.setItem('mylife-ratings',JSON.stringify(MYR))}catch(_){}
  document.querySelectorAll('.my').forEach(m=>{if(m.dataset.q!==q)return;m.querySelectorAll('button').forEach((x,k)=>x.classList.toggle('on',k<MYR[q]));m.querySelector('em').textContent=MYR[q]?MYR[q]+'/10':'–'})});
-const IMGS=[['Tolkien The Hobbit','en/4/4a/TheHobbit_FirstEdition.jpg'],['Tolkien The Lord of the Rings','en/e/e9/First_Single_Volume_Edition_of_The_Lord_of_the_Rings.gif'],['Silmarillion','en/d/db/Silmarillion.png'],['Unfinished Tales','en/3/3d/UnfinishedTales.JPG'],['Children of Hurin','en/8/85/The_Children_of_Hurin_cover.jpg'],['History of Middle-earth','en/c/c6/Sauron_Defeated_Cover_1992.jpg'],['Heir to the Empire','en/d/d6/Thrawn_trilogy_covers_2.jpeg'],['Darth Plagueis','en/6/60/Darth_Plagueis_infobox.jpg'],['Thrawn Timothy Zahn 2017','en/d/d0/Star_Wars_Thrawn-Timothy_Zahn.png'],['A New Dawn','en/f/fd/A_New_Dawn.jpeg'],['Fellowship of the Ring','en/f/fb/Lord_Rings_Fellowship_Ring.jpg'],['Two Towers','en/a/a1/Lord_Rings_Two_Towers.jpg'],['Return of the King','en/4/48/Lord_Rings_Return_King.jpg'],['An Unexpected Journey','en/b/b3/The_Hobbit-_An_Unexpected_Journey.jpeg'],['Desolation of Smaug','en/4/4f/The_Hobbit_-_The_Desolation_of_Smaug_theatrical_poster.jpg'],['Five Armies','en/e/e7/The_Hobbit_-_The_Battle_of_the_Five_Armies.png'],['War of the Rohirrim','en/5/5d/LOTR_The_War_of_the_Rohirrim_poster.jpg'],['1978','en/4/40/The_Lord_of_the_Rings_%281978%29.jpg'],['Rings of Power','en/1/1d/LOTR_The_Rings_of_Power_logo.jpg'],['A New Hope','en/8/87/StarWarsMoviePoster1977.jpg'],['Empire Strikes Back','en/3/3f/The_Empire_Strikes_Back_%281980_film%29.jpg'],['Return of the Jedi','en/b/b2/ReturnOfTheJediPoster1983.jpg'],['Phantom Menace','en/4/40/Star_Wars_Phantom_Menace_poster.jpg'],['Attack of the Clones','en/3/32/Star_Wars_-_Episode_II_Attack_of_the_Clones_%28movie_poster%29.jpg'],['Revenge of the Sith','en/9/93/Star_Wars_Episode_III_Revenge_of_the_Sith_poster.jpg'],['Force Awakens','en/a/a2/Star_Wars_The_Force_Awakens_Theatrical_Poster.jpg'],['Last Jedi','en/7/7f/Star_Wars_The_Last_Jedi.jpg'],['Rise of Skywalker','en/a/af/Star_Wars_The_Rise_of_Skywalker_poster.jpg'],['Rogue One','en/d/d4/Rogue_One%2C_A_Star_Wars_Story_poster.png'],['Star Wars Solo','en/5/54/Solo_A_Star_Wars_Story_poster.jpg'],['Starfighter','en/1/1e/Star_Wars%2C_Starfighter_poster.jpg'],['Mandalorian and Grogu','en/4/4c/The_Mandalorian_and_Grogu_poster.jpg'],['Clone Wars','commons/thumb/2/2a/Star_Wars_The_Clone_Wars.svg/500px-Star_Wars_The_Clone_Wars.svg.png'],['Andor','commons/thumb/e/e8/Andor.svg/500px-Andor.svg.png'],['Boba Fett','commons/thumb/d/d2/The_Book_of_Boba_Fett.svg/500px-The_Book_of_Boba_Fett.svg.png'],['Obi-Wan','commons/thumb/c/c9/Obi_Wan_Kenobi_series_logo_simplified.svg/500px-Obi_Wan_Kenobi_series_logo_simplified.svg.png'],['Acolyte','commons/thumb/6/6e/The_Acolyte_Logo.jpg/500px-The_Acolyte_Logo.jpg'],['Skeleton Crew','commons/thumb/9/92/Skeleton_Crew.svg/500px-Skeleton_Crew.svg.png'],['Rebels','en/1/16/Star_Wars_Rebels_logo.png']];
+const IMGS=[['Tolkien The Hobbit','en/4/4a/TheHobbit_FirstEdition.jpg'],['Tolkien The Lord of the Rings','en/e/e9/First_Single_Volume_Edition_of_The_Lord_of_the_Rings.gif'],['Silmarillion','en/d/db/Silmarillion.png'],['Unfinished Tales','en/3/3d/UnfinishedTales.JPG'],['Children of Hurin','en/8/85/The_Children_of_Hurin_cover.jpg'],['History of Middle-earth','en/c/c6/Sauron_Defeated_Cover_1992.jpg'],['Heir to the Empire','en/d/d6/Thrawn_trilogy_covers_2.jpeg'],['Darth Plagueis','en/6/60/Darth_Plagueis_infobox.jpg'],['Thrawn Timothy Zahn 2017','en/d/d0/Star_Wars_Thrawn-Timothy_Zahn.png'],['A New Dawn','en/f/fd/A_New_Dawn.jpeg'],['Fellowship of the Ring','en/f/fb/Lord_Rings_Fellowship_Ring.jpg'],['Two Towers','en/a/a1/Lord_Rings_Two_Towers.jpg'],['Return of the King','en/4/48/Lord_Rings_Return_King.jpg'],['An Unexpected Journey','en/b/b3/The_Hobbit-_An_Unexpected_Journey.jpeg'],['Desolation of Smaug','en/4/4f/The_Hobbit_-_The_Desolation_of_Smaug_theatrical_poster.jpg'],['Five Armies','en/e/e7/The_Hobbit_-_The_Battle_of_the_Five_Armies.png'],['War of the Rohirrim','en/5/5d/LOTR_The_War_of_the_Rohirrim_poster.jpg'],['1978','en/4/40/The_Lord_of_the_Rings_%281978%29.jpg'],['Rings of Power','en/1/1d/LOTR_The_Rings_of_Power_logo.jpg'],['A New Hope','en/8/87/StarWarsMoviePoster1977.jpg'],['Empire Strikes Back','en/3/3f/The_Empire_Strikes_Back_%281980_film%29.jpg'],['Return of the Jedi','en/b/b2/ReturnOfTheJediPoster1983.jpg'],['Phantom Menace','en/4/40/Star_Wars_Phantom_Menace_poster.jpg'],['Attack of the Clones','en/3/32/Star_Wars_-_Episode_II_Attack_of_the_Clones_%28movie_poster%29.jpg'],['Revenge of the Sith','en/9/93/Star_Wars_Episode_III_Revenge_of_the_Sith_poster.jpg'],['Force Awakens','en/a/a2/Star_Wars_The_Force_Awakens_Theatrical_Poster.jpg'],['Last Jedi','en/7/7f/Star_Wars_The_Last_Jedi.jpg'],['Rise of Skywalker','en/a/af/Star_Wars_The_Rise_of_Skywalker_poster.jpg'],['Rogue One','en/d/d4/Rogue_One%2C_A_Star_Wars_Story_poster.png'],['Star Wars Solo','en/5/54/Solo_A_Star_Wars_Story_poster.jpg'],['Starfighter','en/1/1e/Star_Wars%2C_Starfighter_poster.jpg'],['Mandalorian and Grogu','en/4/4c/The_Mandalorian_and_Grogu_poster.jpg'],['Clone Wars','commons/thumb/2/2a/Star_Wars_The_Clone_Wars.svg/500px-Star_Wars_The_Clone_Wars.svg.png'],['Andor','commons/thumb/e/e8/Andor.svg/500px-Andor.svg.png'],['Boba Fett','commons/thumb/d/d2/The_Book_of_Boba_Fett.svg/500px-The_Book_of_Boba_Fett.svg.png'],['Obi-Wan','commons/thumb/c/c9/Obi_Wan_Kenobi_series_logo_simplified.svg/500px-Obi_Wan_Kenobi_series_logo_simplified.svg.png'],['Acolyte','commons/thumb/6/6e/The_Acolyte_Logo.jpg/500px-The_Acolyte_Logo.jpg'],['Skeleton Crew','commons/thumb/9/92/Skeleton_Crew.svg/500px-Skeleton_Crew.svg.png'],['Rebels','en/1/16/Star_Wars_Rebels_logo.png'],['Ahsoka','en/8/8a/Ahsoka_season_1_poster.jpeg'],['Mandalorian','en/0/04/The_Mandalorian_season_1_poster.jpg']];
 const imgOf=q=>{if(!q)return '';const m=IMGS.find(([k])=>q.includes(k));return m?'https://upload.wikimedia.org/wikipedia/'+m[1]:''};
 const poster=({t,sub,y,href,badge,r,i,cap,q,kind,img})=>{const im=img||imgOf(q);const yr=String(y||'').split(' · ')[0];const a=`<a class="pst" href="${href||'#'}"><div class="art${im?' im':''}" style="--a:${COL[i%COL.length][0]};--b:${COL[i%COL.length][1]}">${motif(i)}${im?`<img src="${im}"${/logo|svg|Logo/.test(im)?' class="lg"':''} alt="" loading="lazy" referrerpolicy="no-referrer">`:''}<span class="badge${r?' r':''}">${esc(badge)}</span><b>${esc(t)}</b><small>${esc(y)}</small></div><div class="cap">${esc(cap||t)}<span>${esc(sub)}</span>${yr?`<span class="py">${esc(yr)}</span>`:''}</div></a>`;return q?`<div class="pw">${a}${ratHTML(q,r?null:null)}<div class="lk">${LK(q,kind)}</div></div>`:a};
 let pi=0;
@@ -1349,6 +1349,43 @@ HB.OSG.forEach(s=>ad(s[1],'Saga · One Piece','#op-manga',s[2]));HB.OF.concat().
 {const e=document.getElementById('pg-op');if(e)e.innerHTML=PB(0,1,'manga')+PB(0,HB.OS.length,'serial/anime')+PB(0,HB.OF.length,'film')}
 }
 document.addEventListener('error',e=>{const g=e.target;if(g.tagName==='IMG'&&g.parentElement&&g.parentElement.classList.contains('art')){g.parentElement.classList.remove('im');g.remove()}},true);
+
+/* Ko'rish tartibi: chiqish va voqealar tartibida, kino+serial posterlar bilan */
+const Q2I={};[[RE.F,3,7],[RE.A,2,5],[HB.MF,3,7],[HB.MS,2,5],[HB.OF,2,4],[HB.OS,2,5]].forEach(([a,qi,ii])=>a.forEach(x=>{if(x[ii])Q2I[x[qi]]=x[ii]}));
+Q2I['Resident Evil Infinite Darkness']='https://upload.wikimedia.org/wikipedia/en/9/90/Resident_Evil_Infinite_Darkness_Title.png';Q2I['One Piece Netflix 2023']=Q2I['One Piece Netflix 2023']||'https://upload.wikimedia.org/wikipedia/en/e/e3/One_Piece_Live_Action_logo.png';
+const wImg=q=>Q2I[q]||imgOf(q);
+const F='Film',S='Serial',A='Animatsiya';
+const W={
+lotr:{h:'#lotr-kinolar',hs:'#lotr-seriallar',seen:['Fellowship','Two Towers','Return of the King','Unexpected','Desolation','Five Armies','Rings of Power'],
+ rel:[['Uzuk birodarligi',2001,F,'Fellowship of the Ring'],['Ikki qal\'a',2002,F,'Two Towers'],['Qirolning qaytishi',2003,F,'Return of the King'],['Kutilmagan sayohat',2012,F,'An Unexpected Journey'],['Smaug vayronasi',2013,F,'Desolation of Smaug'],['Besh qo\'shin jangi',2014,F,'Five Armies'],['Qudrat uzuklari','2022–',S,'Rings of Power'],['Rohirrimlar urushi',2024,A,'War of the Rohirrim']],
+ chr:[['-','Ikkinchi davr'],['Qudrat uzuklari','2022–',S,'Rings of Power'],['-','Uchinchi davr'],['Rohirrimlar urushi',2024,A,'War of the Rohirrim','III davr 2758'],['Kutilmagan sayohat',2012,F,'An Unexpected Journey','III davr 2941'],['Smaug vayronasi',2013,F,'Desolation of Smaug'],['Besh qo\'shin jangi',2014,F,'Five Armies'],['Uzuk birodarligi',2001,F,'Fellowship of the Ring','III davr 3018'],['Ikki qal\'a',2002,F,'Two Towers'],['Qirolning qaytishi',2003,F,'Return of the King','III davr 3019']],
+ note:'Birinchi marta ko\'rayotgan bo\'lsangiz, chiqish tartibi tavsiya qilinadi: Hobbit filmlari LOTRdan keyin suratga olingan va unga ko\'p ishora qiladi.'},
+sw:{h:'#sw-kinolar',hs:'#sw-seriallar',seen:[],
+ rel:[['IV Yangi umid',1977,F,'A New Hope'],['V Imperiya javob zarbasi',1980,F,'Empire Strikes Back'],['VI Jedayning qaytishi',1983,F,'Return of the Jedi'],['I Xayoliy tahdid',1999,F,'Phantom Menace'],['II Klonlar hujumi',2002,F,'Attack of the Clones'],['III Sitlar qasosi',2005,F,'Revenge of the Sith'],['Klonlar urushi','2008–2020',S,'Clone Wars'],['Isyonchilar','2014–2018',S,'Rebels'],['VII Kuch uyg\'onadi',2015,F,'Force Awakens'],['Rog Uan',2016,F,'Rogue One'],['VIII So\'nggi Jedaylar',2017,F,'Last Jedi'],['Xan Solo',2018,F,'Star Wars Solo'],['Mandalorian','2019–2023',S,'Mandalorian','',1],['IX Quyosh chiqishi',2019,F,'Rise of Skywalker'],['Boba Fett kitobi','2021–2022',S,'Boba Fett'],['Obi-Van Kenobi',2022,S,'Obi-Wan'],['Andor','2022–2025',S,'Andor'],['Asoka','2023–',S,'Ahsoka'],['Akolit',2024,S,'Acolyte'],['Skelet ekipaji','2024–2025',S,'Skeleton Crew'],['Mandalorian va Grogu',2026,F,'Mandalorian and Grogu']],
+ chr:[['-','Respublikaning oltin davri'],['Akolit',2024,S,'Acolyte','I epizoddan 100 yil oldin'],['-','Respublikaning qulashi'],['I Xayoliy tahdid',1999,F,'Phantom Menace'],['II Klonlar hujumi',2002,F,'Attack of the Clones'],['Klonlar urushi','2008–2020',S,'Clone Wars'],['III Sitlar qasosi',2005,F,'Revenge of the Sith'],['-','Imperiya hukmronligi'],['Xan Solo',2018,F,'Star Wars Solo'],['Obi-Van Kenobi',2022,S,'Obi-Wan'],['Andor','2022–2025',S,'Andor'],['Isyonchilar','2014–2018',S,'Rebels'],['Rog Uan',2016,F,'Rogue One'],['IV Yangi umid',1977,F,'A New Hope'],['V Imperiya javob zarbasi',1980,F,'Empire Strikes Back'],['VI Jedayning qaytishi',1983,F,'Return of the Jedi'],['-','Yangi Respublika'],['Mandalorian','2019–2023',S,'Mandalorian','',1],['Boba Fett kitobi','2021–2022',S,'Boba Fett'],['Skelet ekipaji','2024–2025',S,'Skeleton Crew'],['Asoka','2023–',S,'Ahsoka'],['Mandalorian va Grogu',2026,F,'Mandalorian and Grogu'],['-','Birinchi Tartib'],['VII Kuch uyg\'onadi',2015,F,'Force Awakens'],['VIII So\'nggi Jedaylar',2017,F,'Last Jedi'],['IX Quyosh chiqishi',2019,F,'Rise of Skywalker']],
+ note:'Muhim: Veyder siri V epizodda ochiladi, shuning uchun birinchi marta chiqish tartibida ko\'rish tavsiya qilinadi.'},
+re:{h:'#re-kinolar',hs:'#re-seriallar',seen:[],
+ rel:[['Resident Evil',2002,F,'Resident Evil 2002 film'],['Apokalipsis',2004,F,'Resident Evil Apocalypse'],['Yo\'q bo\'lish',2007,F,'Resident Evil Extinction'],['Degeneratsiya',2008,A,'Resident Evil Degeneration'],['Narigi hayot',2010,F,'Resident Evil Afterlife'],['Qasos',2012,F,'Resident Evil Retribution'],['La\'nat',2012,A,'Resident Evil Damnation'],['Yakuniy bob',2016,F,'Resident Evil The Final Chapter'],['Qasd',2017,A,'Resident Evil Vendetta'],['Cheksiz zulmat',2021,S,'Resident Evil Infinite Darkness'],['Rakkun-sitiga xush kelibsiz',2021,F,'Resident Evil Welcome to Raccoon City'],['Resident Evil (serial)',2022,S,'Resident Evil 2022 Netflix series'],['O\'lim oroli',2023,A,'Resident Evil Death Island'],['Resident Evil (2026)',2026,F,'Resident Evil 2026 film']],
+ chr:[['-','O\'yinlar olami (asosiy tarix)'],['Rakkun-sitiga xush kelibsiz',2021,F,'Resident Evil Welcome to Raccoon City','1998, RE1 va RE2'],['Resident Evil (2026)',2026,F,'Resident Evil 2026 film','1998, Rakkun-siti'],['Degeneratsiya',2008,A,'Resident Evil Degeneration','2005'],['Cheksiz zulmat',2021,S,'Resident Evil Infinite Darkness','2006'],['La\'nat',2012,A,'Resident Evil Damnation','2011'],['Qasd',2017,A,'Resident Evil Vendetta','2014'],['O\'lim oroli',2023,A,'Resident Evil Death Island','2015'],['-','Alohida olam: Elis filmlari (Anderson)'],['Resident Evil',2002,F,'Resident Evil 2002 film'],['Apokalipsis',2004,F,'Resident Evil Apocalypse'],['Yo\'q bo\'lish',2007,F,'Resident Evil Extinction'],['Narigi hayot',2010,F,'Resident Evil Afterlife'],['Qasos',2012,F,'Resident Evil Retribution'],['Yakuniy bob',2016,F,'Resident Evil The Final Chapter'],['-','Alohida olam: Netflix seriali'],['Resident Evil (serial)',2022,S,'Resident Evil 2022 Netflix series','2022 va 2036']],
+ note:'Rakkun-siti filmlari va CG animatsiyalar o\'yinlar tarixiga bog\'langan. Elis filmlari va Netflix seriali alohida olamda, ularni istalgan paytda ko\'rish mumkin.'},
+mcu:{h:'#mcu-kinolar',hs:'#mcu-seriallar',seen:[],rel:[],chr:[],note:'Voqealar tartibi Disney+ rasmiy xronologiyasiga asoslangan (taxminiy). Fantastik to\'rtlik boshqa olamda bo\'lib o\'tadi.'},
+op:{h:'#op-anime',hs:'#op-anime',seen:[],
+ rel:[['One Piece (anime)','1999–',S,'One Piece anime 1999'],['Kuchli dunyo',2009,F,'One Piece Film Strong World 2009'],['Z',2012,F,'One Piece Film Z 2012'],['Oltin',2016,F,'One Piece Film Gold 2016'],['Stampede',2019,F,'One Piece Stampede 2019'],['Film Red',2022,F,'One Piece Film Red 2022'],['One Piece (Netflix)','2023–',S,'One Piece Netflix 2023']],
+ chr:[['-','Anime bilan birga: film qaysi qismdan keyin'],['Anime 1–381',1999,S,'One Piece anime 1999','East Blue → Thriller Bark'],['Kuchli dunyo',2009,F,'One Piece Film Strong World 2009','Thriller Barkdan keyin'],['Anime 382–628',2009,S,'One Piece anime 1999','Sabaody → Punk Hazard'],['Z',2012,F,'One Piece Film Z 2012','Punk Hazarddan keyin'],['Anime 629–782',2013,S,'One Piece anime 1999','Dressrosa, Zou'],['Oltin',2016,F,'One Piece Film Gold 2016','Dressrosadan keyin'],['Anime 783–889',2017,S,'One Piece anime 1999','Whole Cake'],['Stampede',2019,F,'One Piece Stampede 2019','Whole Cakedan keyin'],['Anime 890–1085',2019,S,'One Piece anime 1999','Vano'],['Film Red',2022,F,'One Piece Film Red 2022','Vano oxirida'],['Anime 1086–',2023,S,'One Piece anime 1999','Egghead, Elbaf'],['-','Jonli talqin'],['One Piece (Netflix)','2023–',S,'One Piece Netflix 2023','East Blue qayta hikoyasi']],
+ note:'Filmlar asosiy hikoyani o\'zgartirmaydi, ularni o\'tkazib yuborsa ham bo\'ladi. Netflix seriali anime boshlanishining jonli talqini.'}
+};
+/* MCU: chiqish tartibi ma'lumotdan avtomatik, voqealar tartibi rasmiy ro'yxatdan */
+(()=>{const it=[...HB.MF.map(x=>[x[2],x[1],F,x[3],'',0,x[1]+.0]),...HB.MS.map(x=>[x[1],x[0],x[3].includes('animatsiya')?A:S,x[2],'',0,parseInt(x[0])+.5])];W.mcu.rel=it.sort((a,b)=>a[6]-b[6]);
+ const by=e=>it.find(x=>x[3].startsWith(e));
+ const order=['Captain America The First','Captain Marvel','Iron Man 2008','Iron Man 2 ','The Incredible Hulk','Thor 2011','The Avengers','Thor The Dark','Iron Man 3','Captain America The Winter','Guardians of the Galaxy 2014','Guardians of the Galaxy Vol. 2','Avengers Age','Ant-Man 2015','Captain America Civil','Black Widow','Black Panther 2018','Spider-Man Homecoming','Doctor Strange 2016','Thor Ragnarok','Ant-Man and the Wasp 2018','Avengers Infinity','Avengers Endgame','Loki','What If','WandaVision','Shang-Chi','The Falcon','Spider-Man Far','Eternals','Spider-Man No Way','Doctor Strange in','Hawkeye','Moon Knight','Black Panther Wakanda','Echo','She-Hulk','Ms. Marvel','Thor Love','Secret Invasion','Ant-Man and the Wasp Quantumania','Guardians of the Galaxy Vol. 3','The Marvels','Agatha','Daredevil','Captain America Brave','Thunderbolts','Ironheart','Deadpool','Spider-Man Brand','Avengers Doomsday','-Boshqa olam','The Fantastic Four'];
+ W.mcu.chr=order.map(k=>k[0]==='-'?['-',k.slice(1)]:by(k)).filter(Boolean)})();
+const wRender=(el,k,m)=>{const d=W[k],L=d[m];let n=0;
+ el.querySelector('.wgrid').innerHTML=L.map((x,i)=>{if(x[0]==='-')return `<div class="wsep">${esc(x[1])}</div>`;n++;const [t,y,ty,q,note]=x;const seen=d.seen.some(s=>q.includes(s));
+  return poster({t,y:String(y),img:wImg(q),href:ty===F?d.h:d.hs,badge:n+'. '+ty,i:i,sub:(note?note+' · ':'')+(seen?'✓ Ko\'rilgan':ty)})}).join('');
+ el.querySelectorAll('.wtabs button').forEach(b=>b.classList.toggle('on',b.dataset.m===m))};
+document.querySelectorAll('.wbox').forEach(el=>{const k=el.dataset.w;
+ el.innerHTML=`<div class="wtabs"><button type="button" data-m="rel">Chiqish tartibida</button><button type="button" data-m="chr">Voqealar tartibida</button></div><div class="grid wgrid"></div><p class="wnote">${esc(W[k].note)}</p>`;
+ el.querySelector('.wtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)wRender(el,k,b.dataset.m)});wRender(el,k,'rel')});
 route();
 }
 </script>
