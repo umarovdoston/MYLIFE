@@ -220,6 +220,20 @@ h4.wo{margin:0 0 8px;font-size:17px;color:var(--fire)}
 .how p{color:#d3e0d6}
 .note{font-size:14px;color:var(--mute)}
 @media(max-width:600px){.tl .row{grid-template-columns:86px minmax(0,1fr)}}
+.bchips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.bchips button{background:var(--panel);color:inherit;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font:inherit;font-size:14px;cursor:pointer}
+.bchips button.on{background:#e8c66a;color:#111;border-color:#e8c66a;font-weight:600}
+.bsearch{width:100%;max-width:420px;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:inherit;font:inherit;margin-top:8px}
+.bart{background:var(--panel);border-radius:12px;margin-top:10px;border:1px solid var(--line)}
+.bart summary{cursor:pointer;padding:14px 16px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.bart summary::-webkit-details-marker{display:none}
+.bart summary:after{content:'+';opacity:.6}.bart[open] summary:after{content:'–'}
+.bart .q{font-weight:400;opacity:.55;font-size:13px}
+.bbody{padding:0 18px 18px;line-height:1.65;overflow-x:auto}
+.bbody h4{margin:20px 0 8px;color:#e8c66a}.bbody table{border-collapse:collapse;margin:10px 0;font-size:14px}
+.bbody th,.bbody td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+.bbody blockquote{border-left:3px solid #e8c66a;margin:10px 0;padding:4px 12px;opacity:.85}
+.bbody hr{border:0;border-top:1px solid var(--line);margin:18px 0}
 </style>
 </head>
 <body>
@@ -274,6 +288,7 @@ h4.wo{margin:0 0 8px;font-size:17px;color:var(--fire)}
  <a href="#lotr-seriallar">Seriallar</a>
  <a href="#lotr-kitoblar">Kitoblar</a>
  <a href="#lotr-xarita">Xaritalar</a>
+ <a href="#lotr-bilim">Bilimlar</a>
  <a href="#xronologiya">Xronologiya</a>
  <a href="#obrazlar">Obrazlar</a>
  <a href="#tavsiyalar">Tavsiyalar</a>
@@ -359,6 +374,7 @@ h4.wo{margin:0 0 8px;font-size:17px;color:var(--fire)}
    <div><b>$5,8 mlrd</b><span>6 ta filmning butun dunyo kassasi (taxminan)</span></div>
    <div><b>~11 yil</b><span>Tolkien romanni yozgan vaqt (1937–1948)</span></div>
   </div>
+  <a class="btn" style="margin:6px 0 4px;display:inline-block" href="#lotr-bilim">📚 Bilimlar kutubxonasi: Arda tarixi, nasab daraxti, Qudrat uzuklari qismma-qism (85 maqola)</a>
   <nav class="sub scroll" aria-label="LOTR olami bo'limlari">
    <a href="#o-tartib">Ko'rish tartibi</a><a href="#o-muallif">Muallif</a><a href="#o-kitob">Kitoblar</a><a href="#o-joy">Joylar</a><a href="#o-xalq">Xalqlar</a><a href="#o-uzuk">Uzuklar</a><a href="#o-davr">Davrlar</a><a href="#o-film">Filmlar</a><a href="#o-yana">Boshqa ekranlashtirishlar</a><a href="#o-fakt">Faktlar</a><a href="#o-manba">Manbalar</a>
   </nav>
@@ -475,6 +491,18 @@ h4.wo{margin:0 0 8px;font-size:17px;color:var(--fire)}
  </div>
 </section>
 
+<section class="band view" id="lotr-bilim">
+ <div class="in">
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#lotr-olami">LOTR</a> / Bilimlar</div>
+  <h2>Tolkien olami: bilimlar kutubxonasi</h2>
+  <p>Arda tarixi, nasab daraxtlari, Qudrat uzuklarining har bir qismi, Hobbit va Uzuklar hukmdori voqealari, to'liq xronologiya. Bo'limni tanlang yoki qidiring, sarlavhani bosib o'qing.</p>
+  <input class="bsearch" id="bq" type="search" placeholder="Qidirish: Sauron, Gondolin, Arkenstone...">
+  <div class="bchips" id="bch"></div>
+  <p class="note" id="bdesc"></p>
+  <div id="barts"><p class="note">Yuklanmoqda...</p></div>
+  <p class="note" style="margin-top:22px">Manba: Dostonning ChatGPT bilan suhbati (2026-yil dekabr), saytga moslab joylandi. Ayrim tafsilotlar kitobdan, ayrimlari seriallardan; ziddiyat bo'lsa kitob asosiy hisoblanadi.</p>
+ </div>
+</section>
 <section class="band view" id="lotr-xarita">
  <div class="in">
   <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#lotr-olami">LOTR</a> / Xaritalar</div>
@@ -1057,11 +1085,22 @@ const route=()=>{let h=location.hash.slice(1),t=null;const el=h&&document.getEle
  if(el&&!el.classList.contains('view')){const v=el.closest('.view');if(v){t=el;h=v.id}}
  if(!document.querySelector('.view#'+CSS.escape(h||'x')))h='bosh';
  document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id===h));
- const LV=['lotr-olami','lotr-xarita','lotr-kinolar','lotr-seriallar','lotr-kitoblar','hobbit','lotr','xronologiya','obrazlar','tavsiyalar'],SV=['sw-olami','sw-kinolar','sw-seriallar','sw-kitoblar','sw-xron','sw-obraz'],inL=LV.includes(h),inS=SV.includes(h),RV=['re-olami','re-kinolar','re-seriallar','re-oyinlar','re-xron','re-obraz'],inR=RV.includes(h),MV=['mcu-olami','mcu-kinolar','mcu-seriallar','mcu-xron','mcu-obraz'],OV=['op-olami','op-manga','op-anime','op-xron','op-obraz'],inM=MV.includes(h),inO=OV.includes(h),top=inL?'lotr-olami':inS?'sw-olami':inR?'re-olami':inM?'mcu-olami':inO?'op-olami':h;
+ const LV=['lotr-olami','lotr-xarita','lotr-bilim','lotr-kinolar','lotr-seriallar','lotr-kitoblar','hobbit','lotr','xronologiya','obrazlar','tavsiyalar'],SV=['sw-olami','sw-kinolar','sw-seriallar','sw-kitoblar','sw-xron','sw-obraz'],inL=LV.includes(h),inS=SV.includes(h),RV=['re-olami','re-kinolar','re-seriallar','re-oyinlar','re-xron','re-obraz'],inR=RV.includes(h),MV=['mcu-olami','mcu-kinolar','mcu-seriallar','mcu-xron','mcu-obraz'],OV=['op-olami','op-manga','op-anime','op-xron','op-obraz'],inM=MV.includes(h),inO=OV.includes(h),top=inL?'lotr-olami':inS?'sw-olami':inR?'re-olami':inM?'mcu-olami':inO?'op-olami':h;
  document.getElementById('lnav').classList.toggle('on',inL);document.getElementById('swnav').classList.toggle('on',inS);document.getElementById('renav').classList.toggle('on',inR);document.getElementById('mcunav').classList.toggle('on',inM);document.getElementById('opnav').classList.toggle('on',inO);
  const lh=(h==='hobbit'||h==='lotr')?'lotr-kinolar':h;document.querySelectorAll('.lnav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+lh));
  document.querySelectorAll('#menu a').forEach(a=>{const on=a.getAttribute('href')==='#'+top;a.classList.toggle('on',on);if(on){const n=a.parentElement;n.scrollLeft=a.offsetLeft-n.offsetLeft-16}});
  const go=()=>t?t.scrollIntoView():scrollTo(0,0);go();requestAnimationFrame(go)};
+
+let BIL=null,bCur='arda';
+const bRender=()=>{const q=document.getElementById('bq').value.trim().toLowerCase(),box=document.getElementById('barts');if(!BIL)return;
+ document.querySelectorAll('#bch button').forEach(b=>b.classList.toggle('on',!q&&b.dataset.id===bCur));
+ let list=[];if(q){BIL.forEach(c=>c.a.forEach(a=>{if((a.t+' '+a.h).toLowerCase().includes(q))list.push([c,a])}));document.getElementById('bdesc').textContent=list.length+' ta natija';}
+ else{const c=BIL.find(c=>c.id===bCur);list=c.a.map(a=>[c,a]);document.getElementById('bdesc').textContent=c.d+' · '+c.a.length+' ta maqola';}
+ box.innerHTML=list.map(([c,a],i)=>`<details class="bart"${!q&&i===0?' open':''}><summary><span>${q?esc(c.t)+': ':''}${esc(a.t)}</span></summary><div class="bbody">${a.h}</div></details>`).join('')||'<p class="note">Hech narsa topilmadi.</p>'};
+const bLoad=()=>{if(BIL)return;BIL=[];fetch('lotr-bilim.json').then(r=>r.json()).then(d=>{BIL=d;document.getElementById('bch').innerHTML=d.map(c=>`<button type="button" data-id="${c.id}">${esc(c.t)} <small>(${c.a.length})</small></button>`).join('');bRender()}).catch(()=>{BIL=null;document.getElementById('barts').innerHTML='<p class="note">Yuklab bo\'lmadi, sahifani yangilang.</p>'})};
+document.getElementById('bch').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;bCur=b.dataset.id;document.getElementById('bq').value='';bRender()});
+document.getElementById('bq').addEventListener('input',bRender);
+addEventListener('hashchange',()=>{if(location.hash==='#lotr-bilim')bLoad()});if(location.hash==='#lotr-bilim')bLoad();
 addEventListener('hashchange',route);addEventListener('load',()=>setTimeout(route,0));
 document.getElementById('recs').innerHTML=RECS.map(([t,k,s,w],j)=>`<div>${recP[j].replace('href="#tavsiyalar"','href="#tavsiyalar" tabindex="-1"')}<p class="why">${esc(w)}</p></div>`).join('');
 const BOOKS=[
@@ -1239,6 +1278,7 @@ FR.forEach(f=>{f.parts.forEach(p=>ad(p.t,'Film · '+f.name,'#'+f.id,p.en+' '+p.y
 SWF.forEach(([,t,en,y,ep])=>ad(t,'Film · Star Wars','#sw-kinolar',en+' '+y+' '+ep));
 SWS.forEach(([t,y,d],j)=>ad(t,'Serial · Star Wars','#sw-seriallar',SWE[j]+' '+d));
 ad('Qudrat uzuklari','Serial · LOTR','#lotr-seriallar','The Rings of Power Galadriel Sauron');
+[['Arda tarixi (Silmarillion)','Eru Iluvatar Valar Morgot Silmaril Gondolin Beren Lutien Turin Earendil Numenor'],['Nasab daraxti va kuchlar','Finwe Feanor Elrond Aragorn Istari Gandalf Saruman Tom Bombadil mittilar orklar'],['Qudrat uzuklari: har bir qism','1-fasl 2-fasl 3-fasl Galadriel Sauron Annatar Celebrimbor Miriel Durin'],['Hobbit voqealari','Arkenstone Thranduil Dain Ironfoot Gundabad Moria Smaug'],['To\'liq xronologiya','Birinchi asr Ikkinchi asr Uchinchi asr timeline']].forEach(([t,d])=>ad(t,'Bilimlar · LOTR','#lotr-bilim',d));
 BOOKS.forEach(([y,t,d],j)=>ad(t,'Kitob · Tolkien','#lotr-kitoblar',BEN[j]+' '+d));
 SWB.forEach(([y,t,a,c,d],j)=>ad(t,'Kitob · Star Wars','#sw-kitoblar',a+' '+SWBE[j]+' '+d));
 PLACES.forEach(([t,d])=>ad(t,'Joy · O\'rta Yer','#o-joy',d));
