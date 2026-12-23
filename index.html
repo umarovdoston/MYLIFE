@@ -1417,12 +1417,14 @@ function filmShow(id){const fr=FRZ(id),box=document.getElementById('film-body');
   box.innerHTML=`<div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="${hh}">${esc(hn)}</a> / ${esc(f.t)}</div>
   <div class="fhero">${pim?`<img src="${pim}" alt="" referrerpolicy="no-referrer">`:''}<div><h2 style="margin-top:0">${esc(f.t)}</h2><div class="fmeta">${esc(f.en)} · ${f.y}${f.c?' · '+esc(f.c):''}</div>${ratHTML(f.q)}
   <h3>Film ma'nosi</h3>${f.m.map(p=>`<p>${esc(p)}</p>`).join('')}</div></div>
+  ${f.k?`<h3 style="margin-top:30px">Asosiy qahramonlar</h3><div class="arch">${f.k.map(([n,a,d])=>`<div><b>${esc(n)}</b>${a?`<span class="fmeta" style="display:block">${esc(a)}</span>`:''}<p>${esc(d)}</p></div>`).join('')}</div>`:''}
   <h3 style="margin-top:34px">Voqealar rivoji</h3><p class="note">${f.s.length} bosqich. Spoyler bor.</p>
-  <div class="fsteps">${f.s.map((s,j)=>`<div class="fstep"><div class="fimg${s.i?'':' np'}">${s.i?`<img src="${s.i}" alt="" loading="lazy" referrerpolicy="no-referrer">`:'🎬'}</div><div><h4><i>${j+1}</i>${esc(s.h)}</h4><p>${esc(s.x)}</p></div></div>`).join('')}</div>
+  <div class="fsteps">${f.s.map((s,j)=>`<div class="fstep"><div class="fimg${s.i?'':' np'}">${s.i?`<img src="${s.i}" alt="" loading="lazy" referrerpolicy="no-referrer">`:'🎬'}</div><div><h4><i>${j+1}</i>${esc(s.h)}</h4>${(Array.isArray(s.x)?s.x:[s.x]).map(t=>`<p>${esc(t)}</p>`).join('')}</div></div>`).join('')}</div>
   <h3 style="margin-top:30px">Yakun</h3><p>${esc(f.e)}</p>
+  ${f.f?`<h3>Qiziqarli faktlar</h3><ul class="diff">${f.f.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
   <h3>Hayotiy saboqlar</h3><ul class="diff">${f.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
   <div class="fnav">${pv?`<a class="fbtn" href="#film/${pv.id}">← ${esc(pv.t)}</a>`:'<span></span>'}${nx?`<a class="fbtn" href="#film/${nx.id}">${esc(nx.t)} →</a>`:''}</div>
-  <p class="fsrc">Rasmlar: Vikipediya va Wikimedia Commons (film kadrlari, Tolkien va boshqa rassomlar chizgan rasmlar, suratga olingan joylar). Matn: MYLIFE.</p>`};
+  <p class="fsrc">${esc(f.src||'Rasmlar: Vikipediya va Wikimedia Commons (film kadrlari, Tolkien va boshqa rassomlar chizgan rasmlar, suratga olingan joylar).')} Matn: MYLIFE.</p>`};
  if(FCACHE[fr])return draw(FCACHE[fr]);box.innerHTML='<p class="note">Yuklanmoqda...</p>';
  fetch('films-'+fr+'.json').then(r=>r.json()).then(L=>{FCACHE[fr]=L;if(location.hash==='#film/'+id)draw(L)}).catch(()=>{box.innerHTML='<p class="note">Yuklab bo\'lmadi, sahifani yangilang.</p>'})}
 route();
