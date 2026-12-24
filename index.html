@@ -1537,7 +1537,9 @@ function picLoad(h){const ids=PICV[h];if(!ids)return;(PICS||(PICS=fetch('rasmlar
 let OPD=null;
 /* Fandom rasmining kichraytirilgan nusxasi: sahifa yengil ochilishi uchun */
 const wkS=(u,w=640)=>u&&u.includes('static.wikia.nocookie.net')&&!u.includes('/revision')&&!/\.gif$/i.test(u)?`${u}/revision/latest/scale-to-width-down/${w}`:u;
-const opImg=(u,t)=>u?`<img class="opi" src="${u}" alt="${esc(t).replaceAll('"','&quot;')}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:'';
+/* Kichik nusxasi berilmasa, asl rasm sinab ko'riladi */
+const opErr=i=>{const u=i.src.split('/revision/')[0];if(u!==i.src)i.src=u;else i.remove()};
+const opImg=(u,t)=>u?`<img class="opi" src="${u}" alt="${esc(t).replaceAll('"','&quot;')}" loading="lazy" referrerpolicy="no-referrer" onerror="opErr(this)">`:'';
 const opImgs=(us,t)=>!us||!us.length?'':us.length===1?opImg(us[0],t):`<span class="opis">${us.map(u=>opImg(u,t)).join("")}</span>`;
 const opCards=(a,p)=>a.map(([x,y],i)=>`<div>${opImg(p&&p[i],x)}<b>${esc(x)}</b><p>${esc(y)}</p></div>`).join('');
 function opObr(){opLoad().then(D=>{document.getElementById('op-chars').innerHTML=opCards(HB.OC,D.oc);document.getElementById('op-arch').innerHTML=opCards(HB.OA,D.oa)}).catch(()=>{})}
