@@ -350,7 +350,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
  <a href="#sw-kitoblar">Kitoblar</a>
  <a href="#sw-bilim">Bilimlar</a>
  <a href="#sw-xron">Xronologiya</a>
- <a href="#sw-obraz">Obrazlar</a>
+ <a href="#sw-obraz">Qahramonlar</a>
 </nav>
 <nav class="lnav" id="lnav" aria-label="LOTR bo'limlari">
  <span>Uzuklar hukmdori olami</span>
@@ -957,7 +957,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
    <a href="#sw-kitoblar"><b>Kitoblar</b><span>Eng mashhur romanlar va "Legends" farqi</span></a>
    <a href="#sw-bilim"><b>Bilimlar</b><span>Kuch, Jedaylar, Sitlar, Imperiya va qahramonlar hayoti</span></a>
    <a href="#sw-xron"><b>Xronologiya</b><span>Hammasini voqealar tartibida ko'rish</span></a>
-   <a href="#sw-obraz"><b>Obrazlar</b><span>Odamlarni Star Wars qahramonlariga qiyoslash</span></a>
+   <a href="#sw-obraz"><b>Qahramonlar</b><span>591 qahramon va ularning aloqalari, film va seriallar bo'yicha</span></a>
   </div>
   <p class="note" style="margin-top:20px">Manbalar: <a style="color:var(--fire)" href="https://www.the-numbers.com/movies/franchise/Star-Wars">The Numbers (kassa)</a>, <a style="color:var(--fire)" href="https://en.wikipedia.org/wiki/List_of_Star_Wars_films">Vikipediya: Star Wars filmlari</a>. Ma'lumotlar 2026-yil dekabr holatiga.</p>
  </div>
@@ -1009,8 +1009,11 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 
 <section class="band view" id="sw-obraz">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#sw-olami">Star Wars</a> / Obrazlar</div>
-  <h2>Star Wars obrazlari: odamlarni kimga qiyoslash mumkin</h2>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#sw-olami">Star Wars</a> / Qahramonlar</div>
+  <h2>Qahramonlar</h2>
+  <p class="note">Star Wars filmlari va seriallarining 591 qahramoni: 11 film va 9 serialda ko'ringan nomi borlari orasidan muhimlari. Har birini bossangiz, oilasi, do'stlari va raqiblari bilan bog'langan sahifasi ochiladi. Spoyler bor.</p>
+  <div data-q="sw"></div>
+  <h3 style="margin-top:34px">Odamlarni qahramonlarga qiyoslash</h3>
   <div class="arch" id="sw-arch"></div>
  </div>
 </section>
@@ -1581,7 +1584,8 @@ function opLoad(){return OPD||(OPD=fetch('op-arcs.json').then(r=>{if(!r.ok)throw
 /* Har bo'limning o'z xaritasi va ro'yxati bor: QK joriy bo'lim, XM uning xaritasi, QHF ro'yxat filtri; blok [data-q] ichiga chiziladi */
 const QC={op:{v:'op-obraz',hub:'op-olami',t:'One Piece',l:'Qahramonlar',go:'luffi',gn:'Luffi',ex:'Zoro, Lou',ex2:'Luffi, Zoro, Doflamingo',fa:'Barcha arclar',fl:'Ilk chiqqan arc'},
  lotr:{v:'obrazlar',hub:'lotr-olami',t:'LOTR',l:'Qahramonlar',go:'c',gn:'Uzuk birodarligi',ex:'Gendalf, Sauron',ex2:'Frodo, Galadriel, Torin'},
- re:{v:'re-obraz',hub:'re-olami',t:'Resident Evil',go:'elis',gn:'Elis',ex:'Elis, Leon',ex2:'Elis, Leon, Vesker'}};
+ re:{v:'re-obraz',hub:'re-olami',t:'Resident Evil',go:'elis',gn:'Elis',ex:'Elis, Leon',ex2:'Elis, Leon, Vesker'},
+ sw:{v:'sw-obraz',hub:'sw-olami',t:'Star Wars',go:'j',gn:'Luk Skayuoker',ex:'Luk, Veyder',ex2:'Luk, Asoka, Grogu'}};
 const qNew=()=>({x:{s:.8,x:0,y:0,pl:0,pb:0,sel:-1,l:{},want:''},f:{g:'',a:'',n:48}}),QS=Object.fromEntries(Object.keys(QC).map(k=>[k,qNew()]));
 let QK='op',XM=QS.op.x,QHF=QS.op.f;
 const qe=id=>document.getElementById(id+'-'+QK),qKey=v=>Object.keys(QC).find(k=>QC[k].v===v),qHref=e=>'#qah/'+(e.z==='op'?'':e.z+'/')+e.s;
