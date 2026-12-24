@@ -1645,10 +1645,10 @@ function xmDraw(){if(XM.raf)return;const M=XM;XM.raf=requestAnimationFrame(()=>{
 /* Tanlangan qahramon: xarita ustida kartasi, pastda aloqalari. pl, pb: karta egallagan joy (chapdan, pastdan) */
 const qCard=(Q,e,x)=>`<div class="xh"><b>${esc(e.n)}</b>${x?'<button type="button" data-x="cls" aria-label="Kartani yopish">✕</button>':''}</div><div class="xb2">${qImg(e,320)}<div><p>${esc(e.x)}</p></div></div>${qFacts(Q,e)}`;
 /* hov: sichqoncha ism ustida turibdi, xarita joyidan siljimaydi, karta esa ismni yopmaydigan tomonga o'tadi */
-function xmSel(i,fly,hov){XM.sel=i;XM.hov=!!hov&&i>=0;const box=qe('xm-i'),K=qe('xm-k');qe('xm').classList.toggle('sel',i>=0);K.hidden=i<0;XM.pl=XM.pb=0;xmSize();if(i<0){box.innerHTML=K.innerHTML='';xmDraw();return}const e=XM.Q.q[i],R=xmRel(i),p=XM.D.p;
+function xmSel(i,fly,hov){XM.sel=i;XM.hov=!!hov&&i>=0;const box=qe('xm-i'),K=qe('xm-k');qe('xm').classList.toggle('sel',i>=0);K.hidden=i<0;XM.pl=XM.pb=0;xmSize();if(i<0){K.innerHTML='';/* karta o'zi yopilsa, aloqalar ro'yxati o'qish uchun qoladi */if(!hov)box.innerHTML='';xmDraw();return}const e=XM.Q.q[i],R=xmRel(i),p=XM.D.p;
  K.innerHTML=`${qCard(XM.Q,e,1)}<a class="btn gh" href="${qHref(e)}">To'liq sahifasi</a>`;K.scrollTop=0;
- if(hov){if(box.firstChild)box.innerHTML='';xmSide(K,i);xmDraw();return}
  box.innerHTML=R.length?`<p><b>${esc(e.n)}</b> <small>${R.length} ta aloqa</small></p><div class="xr">${R.map(([j,k,t])=>`<button type="button" data-i="${j}"${k===2?' class="e"':''}>${esc(XM.Q.q[j].n)} <small>${esc(t)}</small></button>`).join('')}</div>`:'';
+ if(hov){xmSide(K,i);xmDraw();return}
  K.classList.remove('alt');
  if(XM.w<680)XM.pb=K.offsetHeight+8;else XM.pl=K.offsetWidth+10;
  if(fly){const d=a=>Math.hypot(p[a][0]-p[i][0],p[a][1]-p[i][1]),L=R.length?R.map(x=>x[0]):p.map((_,j)=>j).filter(j=>j!==i&&XM.g[j]===XM.g[i]);xmFit([i,...L.sort((a,b)=>d(a)-d(b)).slice(0,8)]);if(XM.s<.45){XM.s=.45;XM.x=p[i][0]-XM.pl/2/XM.s;XM.y=p[i][1]+XM.pb/2/XM.s}}
@@ -1665,8 +1665,8 @@ function xmInit(){const c=XM.c=qe('xm-c'),Q=XM.Q,P=XM.D.p,K=QK,$=i=>document.get
  /* n nuqtadagi ism; px: ism atrofida kamida shuncha joy ham hisobga olinadi */
  const hitAt=(n,px)=>{const x=(n[0]-XM.w/2)/XM.s+XM.x,y=(n[1]-XM.h/2)/XM.s+XM.y,pad=Math.max(0,(px-21*XM.s)/XM.s);let b=-1,bd=1e9;P.forEach((p,i)=>{const dx=Math.abs(p[0]-x)-XM.W[i]/2-pad,dy=Math.abs(p[1]-y)-21-pad;if(dx<0&&dy<0){const d=Math.hypot(p[0]-x,p[1]-y);if(d<bd){bd=d;b=i}}});return b};
  /* sichqoncha ism ustiga borsa, bosmasdan karta ochiladi; qisqa kutish yo'l-yo'lakay o'tilgan ismlarni o'tkazib yuboradi */
- let hv=-1,ht=0,hc=0;const shut=ms=>{clearTimeout(hc);hc=setTimeout(()=>{if(XM.c===c&&XM.hov)xmSel(-1)},ms)};
- c.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;if(!e.buttons)T.delete(e.pointerId);if(e.buttons||T.size)return;const b=hitAt(at(e),4);if(b===hv)return;hv=b;c.style.cursor=b<0?'':'pointer';clearTimeout(ht);clearTimeout(hc);if(b<0)shut(900);else if(b!==XM.sel)ht=setTimeout(()=>{if(!T.size&&XM.c===c)xmSel(b,0,1)},90)});
+ let hv=-1,ht=0,hc=0;const shut=ms=>{clearTimeout(hc);hc=setTimeout(()=>{if(XM.c===c&&XM.hov)xmSel(-1,0,1)},ms)};
+ c.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;if(!e.buttons)T.delete(e.pointerId);if(e.buttons||T.size)return;const b=hitAt(at(e),4);if(b===hv)return;hv=b;c.style.cursor=b<0?'':'pointer';clearTimeout(ht);clearTimeout(hc);if(b<0)shut(900);else if(b!==XM.sel)ht=setTimeout(()=>{if(!T.size&&XM.c===c)xmSel(b,0,1)},XM.sel>=0&&!XM.hov?400:90)});
  /* sichqoncha xaritadan chiqsa karta yopiladi, kartaning o'ziga o'tsa ochiq turadi */
  c.addEventListener('pointerleave',()=>{hv=-1;clearTimeout(ht);shut(400)});$('xm-k').addEventListener('pointerenter',()=>clearTimeout(hc));$('xm-k').addEventListener('pointerleave',()=>shut(400));
  c.addEventListener('pointerdown',e=>{if(e.button)return;clearTimeout(ht);clearTimeout(hc);c.setPointerCapture(e.pointerId);T.set(e.pointerId,at(e));if(T.size===1)mv=0;XM.act=1});
