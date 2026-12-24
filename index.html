@@ -387,9 +387,13 @@ h4.wo{margin:0 0 8px;font-size:17px;color:var(--fire)}
 
 <section class="band view" id="xronologiya">
  <div class="in">
-  <h2>O'rta Yer xronologiyasi</h2>
-  <p>Ikkala trilogiya bitta tarixning qismlari: Hobbit 2941-yilda, Uzuklar hukmdori 3018–3019-yillarda bo'ladi. Ikkalasini bog'laydigan ip — Uzuk.</p>
-  <div class="tl" id="tl"></div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#lotr-olami">LOTR</a> / Xronologiya</div>
+  <h2>LOTR olami xronologiyasi</h2>
+  <p>Dunyo yaratilishidan To'rtinchi davrgacha: har bir muhim yilda nima bo'lgani. Davrni tanlang yoki yil, ism, joy bo'yicha qidiring. Spoyler bor.</p>
+  <input class="bsearch" id="xq" type="search" aria-label="Xronologiyadan qidirish" placeholder="Qidirish: 2941, Galadriel, Gondolin...">
+  <div class="bchips" id="xch"></div>
+  <div id="xbox"><p class="note">Yuklanmoqda...</p></div>
+  <p class="note" style="margin-top:22px">Sanalar kitoblar bo'yicha: film va seriallarda ayrim voqealar qisqartirilgan yoki o'rni almashgan. Birinchi davr sanalari Tolkien qoralamalarida bir necha yilga farq qiladi. Manbalar: saytdagi <a href="#lotr-bilim">Bilimlar</a> bo'limi, <a href="https://tolkiengateway.net/wiki/Portal:Timeline" target="_blank" rel="noopener">Tolkien Gateway</a>, <a href="https://www.encyclopedia-of-arda.com/" target="_blank" rel="noopener">Encyclopedia of Arda</a>, <a href="https://valarguild.org/tolkien/encyc/events/timeline/Third_Age.htm" target="_blank" rel="noopener">Valar Guild</a>. Rasmlar: film va serial kadrlari.</p>
  </div>
 </section>
 
@@ -922,7 +926,11 @@ h4.wo{margin:0 0 8px;font-size:17px;color:var(--fire)}
 
 <section class="band view" id="obrazlar">
  <div class="in">
-  <h2>Obrazlar lug'ati: odamlarni kimga qiyoslash mumkin</h2>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#lotr-olami">LOTR</a> / Obrazlar</div>
+  <h2>LOTR obrazlari</h2>
+  <p>Hobbit, Uzuklar hukmdori va Qudrat uzuklari qahramonlari: kim ekani va yashagan yillari.</p>
+  <div id="xchars"><p class="note">Yuklanmoqda...</p></div>
+  <h2 style="margin-top:40px">Odamlarni kimga qiyoslash mumkin</h2>
   <p>Hayotdagi odamlarni kino obrazlariga qiyoslash uchun tayyor turlar. Har bir tur qaysi obrazdan olingani bilan.</p>
   <div class="arch" id="arch"></div>
  </div>
@@ -1010,19 +1018,6 @@ const FR=[
  ]}
 ];
 
-const TL=[
- ['II davr 1600','Sauron Hukmdor Uzukni Halokat tog\'ida yasaydi.','k'],
- ['II davr 3441','So\'nggi ittifoq Sauronni yengadi, Isildur Uzukni barmog\'i bilan kesib oladi.','l'],
- ['III davr 2','Isildur halok bo\'ladi, Uzuk Anduin daryosida yo\'qoladi.','k'],
- ['III davr 2463','Deagol Uzukni topadi; Smeagol uni o\'ldirib, Uzukni oladi va Gollumga aylanadi.','l'],
- ['III davr 2941','Bilbo Uzukni topadi. Smaug o\'ldiriladi, Besh qo\'shin jangi bo\'ladi.','h',1],
- ['III davr 3001','Bilboning 111 yoshlik bayrami; Uzuk Frodoga o\'tadi.','l'],
- ['III davr 3018','Frodo Shirdan chiqadi, Rivendellda Birodarlik tuziladi.','l',1],
- ['III davr 3019','25-mart: Uzuk yo\'q qilinadi, Sauron quladi. Aragorn qirol bo\'ladi.','l',1],
- ['III davr 3021','Frodo, Bilbo va Gendalf G\'arbga suzib ketadi.','l']
-];
-const TAGS={h:'Hobbit',l:'Uzuklar hukmdori',k:'Kitob, ilovalar'};
-
 const ARCH=[
  ['Sem','Sodiq do\'st: shon-shuhrat istamaydi, lekin og\'ir paytda hech qachon tashlab ketmaydi.'],
  ['Gendalf','Ustoz: hamma narsani hal qilib bermaydi, lekin to\'g\'ri paytda to\'g\'ri gapni aytadi.'],
@@ -1081,7 +1076,6 @@ document.querySelectorAll('.rowh button').forEach(b=>b.addEventListener('click',
 const rate=r=>r==null?'<span class="rate no">baho yo\'q</span>':`<span class="rate">${esc(r)}/10</span>`;
 
 
-document.getElementById('tl').innerHTML=TL.map(([y,t,k,big])=>{const [era,...n]=y.split(' ');const yy=n.pop();return `<div class="row${big?' big':''}"><div class="yr">${esc(yy)}<small>${esc(y.replace(' '+yy,''))}</small></div><div>${esc(t)}<span class="tag ${k}">${esc(TAGS[k])}</span></div></div>`}).join('');
 
 const diagram=f=>{
  const P=Object.fromEntries(f.nodes.map(n=>[n[0],n]));
@@ -1116,7 +1110,7 @@ document.getElementById('franchises').innerHTML=FR.map(f=>`<section class="band 
 </section>`).join('');
 
 document.getElementById('arch').innerHTML=ARCH.map(([a,b])=>`<div><b>${esc(a)}</b><p>${esc(b)}</p></div>`).join('');
-const route=()=>{let h=location.hash.slice(1),t=null,fid=null;if(h.startsWith('film/')){fid=h.slice(5);h='film';filmShow(fid)}else if(h.startsWith('arc/')){arcShow(h.slice(4));h='arc'}else if(h==='op-xron')opTl();const el=h&&document.getElementById(h);
+const route=()=>{let h=location.hash.slice(1),t=null,fid=null;if(h.startsWith('film/')){fid=h.slice(5);h='film';filmShow(fid)}else if(h.startsWith('arc/')){arcShow(h.slice(4));h='arc'}else if(h==='op-xron')opTl();else if(h==='xronologiya'||h==='obrazlar')xLoad();picLoad(h);const el=h&&document.getElementById(h);
  if(el&&!el.classList.contains('view')){const v=el.closest('.view');if(v){t=el;h=v.id}}
  if(!document.querySelector('.view#'+CSS.escape(h||'x')))h='bosh';
  document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id===h));
@@ -1125,6 +1119,22 @@ const route=()=>{let h=location.hash.slice(1),t=null,fid=null;if(h.startsWith('f
  const lh=(h==='hobbit'||h==='lotr'||h==='film')?'lotr-kinolar':h==='arc'?'op-manga':h;document.querySelectorAll('.lnav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+lh));
  document.querySelectorAll('#menu a').forEach(a=>{const on=a.getAttribute('href')==='#'+top;a.classList.toggle('on',on);if(on){const n=a.parentElement;n.scrollLeft=a.offsetLeft-n.offsetLeft-16}});
  const go=()=>t?t.scrollIntoView():scrollTo(0,0);go();requestAnimationFrame(go)};
+
+/* LOTR olami xronologiyasi va obrazlari, ma'lumot lotr-xron.json faylida */
+let XR=null,xCur=0;
+const xRows=a=>a.map(([y,t,d,im,b])=>`<div class="row${b?' big':''}${im?' pic':''}"><div class="yr">${esc(y)}</div><div><b>${esc(t)}</b>${esc(d)}</div>${opImg(im,t)}</div>`).join('');
+const xRender=()=>{if(!XR)return;const q=norm(document.getElementById('xq').value.trim()),box=document.getElementById('xbox');
+ document.querySelectorAll('#xch button').forEach((b,i)=>b.classList.toggle('on',!q&&i===xCur));
+ if(q){const w=q.split(/\s+/),L=XR.eras.flatMap(e=>e.a.filter(r=>{const s=norm(r[0]+' '+r[1]+' '+r[2]);return w.every(x=>s.includes(x))}));
+  box.innerHTML=`<p class="note">${L.length?L.length+' ta voqea topildi':'Hech narsa topilmadi.'}</p><div class="tl arct">${xRows(L)}</div>`;return}
+ const e=XR.eras[xCur],pv=XR.eras[xCur-1],nx=XR.eras[xCur+1];
+ box.innerHTML=`<h3 style="margin-top:22px">${esc(e.t)}</h3><p>${esc(e.d)}</p><p class="note">${e.a.length} ta voqea</p><div class="tl arct">${xRows(e.a)}</div><div class="fnav">${pv?`<button type="button" class="fbtn" data-x="${xCur-1}">← ${esc(pv.t)}</button>`:'<span></span>'}${nx?`<button type="button" class="fbtn" data-x="${xCur+1}">${esc(nx.t)} →</button>`:''}</div>`};
+const xLoad=()=>{if(XR)return;fetch('lotr-xron.json').then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{if(XR)return;XR=d;
+ document.getElementById('xch').innerHTML=d.eras.map((e,i)=>`<button type="button" data-x="${i}">${esc(e.t)} <small>(${e.a.length})</small></button>`).join('');xRender();
+ document.getElementById('xchars').innerHTML=d.chars.map(([g,L])=>`<h3 style="margin-top:26px">${esc(g)}</h3><div class="arch">${L.map(([n,t,y,im])=>`<div>${opImg(im,n)}<b>${esc(n)}</b><span class="fmeta" style="display:block">${esc(y)}</span><p>${esc(t)}</p></div>`).join('')}</div>`).join('')
+}).catch(()=>{['xbox','xchars'].forEach(i=>document.getElementById(i).innerHTML='<p class="note">Yuklab bo\'lmadi, sahifani yangilang.</p>')})};
+document.getElementById('xronologiya').addEventListener('click',e=>{const b=e.target.closest('button[data-x]');if(!b)return;xCur=+b.dataset.x;document.getElementById('xq').value='';xRender();if(b.classList.contains('fbtn'))document.getElementById('xch').scrollIntoView()});
+document.getElementById('xq').addEventListener('input',xRender);
 
 let BIL=null,bCur='arda';
 const bRender=()=>{const q=document.getElementById('bq').value.trim().toLowerCase(),box=document.getElementById('barts');if(!BIL)return;
@@ -1320,6 +1330,7 @@ SWB.forEach(([y,t,a,c,d],j)=>ad(t,'Kitob · Star Wars','#sw-kitoblar',a+' '+SWBE
 PLACES.forEach(([t,d])=>ad(t,'Joy · O\'rta Yer','#o-joy',d));
 RACES.forEach(([t,d])=>ad(t,'Xalq · O\'rta Yer','#o-xalq',d));
 ARCH.forEach(([t,d])=>ad(t,'Obraz · LOTR','#obrazlar',d));
+ad('LOTR olami xronologiyasi','Xronologiya · LOTR','#xronologiya','Birinchi davr Ikkinchi davr Uchinchi davr Numenor Gondolin Silmaril Beren Lutien Isildur yillar timeline');
 document.querySelectorAll('#sw-arch b').forEach(b=>ad(b.textContent,'Obraz · Star Wars','#sw-obraz',b.nextElementSibling?b.nextElementSibling.textContent:''));
 const norm=s=>s.toLowerCase().replace(/[‘’ʻʼ`']/g,'');
 const qr=document.getElementById('qr'),qn=document.getElementById('qn'),qq=document.getElementById('qq');
@@ -1423,6 +1434,10 @@ document.querySelectorAll('.wbox').forEach(el=>{const k=el.dataset.w;
  el.innerHTML=`<div class="wtabs"><button type="button" data-m="rel">Chiqish tartibida</button><button type="button" data-m="chr">Voqealar tartibida</button></div><div class="grid wgrid"></div><p class="wnote">${esc(W[k].note)}</p>`;
  el.querySelector('.wtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)wRender(el,k,b.dataset.m)});wRender(el,k,'rel')});
 
+/* Xronologiya va obrazlar rasmlari: rasmlar.json = {konteyner id: [[matndagi kalit so'z, rasm], ...]} */
+let PICS=null;const PICV={'sw-xron':['sw-tl'],'sw-obraz':['sw-arch'],'re-xron':['re-tl'],'re-obraz':['re-chars','re-arch'],'mcu-xron':['mcu-tl'],'mcu-obraz':['mcu-chars','mcu-arch'],obrazlar:['arch']};
+function picLoad(h){const ids=PICV[h];if(!ids)return;(PICS||(PICS=fetch('rasmlar.json').then(r=>{if(!r.ok)throw r.status;return r.json()}))).then(P=>ids.forEach(id=>{const box=document.getElementById(id),L=P[id];if(!box||!L||box.dataset.pic)return;box.dataset.pic=1;const tl=box.classList.contains('tl');if(tl)box.classList.add('arct');
+ [...box.children].forEach(c=>{if(c.querySelector('img'))return;const b=c.querySelector('b'),s=tl?c.textContent:b?b.textContent:'',m=L.find(([k])=>s.includes(k));if(!m)return;if(tl)c.classList.add('pic');c.insertAdjacentHTML(tl?'beforeend':'afterbegin',opImg(m[1],b?b.textContent:m[0]))})})).catch(()=>{PICS=null})}
 /* One Piece arclari: #arc/<id> va dunyo xronologiyasi, ma'lumot op-arcs.json faylida */
 let OPD=null;
 const opImg=(u,t)=>u?`<img class="opi" src="${u}" alt="${esc(t).replaceAll('"','&quot;')}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:'';
