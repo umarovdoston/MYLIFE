@@ -714,7 +714,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
    <a href="#mcu-seriallar"><b>Seriallar</b><span>Disney+ seriallari</span></a>
    <a href="#mcu-bilim"><b>Bilimlar</b><span>Studiya tarixi va rasmiy xronologiya</span></a>
    <a href="#mcu-xron"><b>Xronologiya</b><span>1943-yildan multiolamgacha</span></a>
-   <a href="#mcu-obraz"><b>Qahramonlar</b><span>Bog'lanishlar sxemasi va obrazlar</span></a>
+   <a href="#mcu-obraz"><b>Qahramonlar</b><span>Hamma qahramonlar bitta xaritada: ismni bossangiz, rasmi va hikoyasi chiqadi</span></a>
   </div>
   <p class="note" style="margin-top:20px">Manbalar: Vikipediya, Vikidata, IMDb, The Numbers. Ma'lumotlar 2026-yil 21-dekabr holatiga; "Qiyomat kuni" kassasi hali o'smoqda.</p>
  </div>
@@ -752,8 +752,9 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
  <div class="in">
   <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#mcu-olami">Marvel</a> / Qahramonlar</div>
   <h2>Qahramonlar</h2>
-  <div class="dg scroll" id="mcu-map"></div>
-  <p class="note">Qizil: bosh qahramonlar. Qora: yovuzlar. Uzuq qizil chiziq: dushmanlik.</p>
+  <p class="note">Kino va seriallardagi 635 qahramon: kim, kimga kim bo'ladi, qaysi filmda bor. Har birini bossangiz, oilasi, do'stlari va raqiblari bilan bog'langan sahifasi ochiladi. Spoyler bor.</p>
+  <div data-q="mcu"></div>
+  <h3 style="margin-top:34px">Asosiy qahramonlar</h3>
   <div class="arch" id="mcu-chars"></div>
   <h3 style="margin-top:30px">Odamlarni qahramonlarga qiyoslash</h3>
   <div class="arch" id="mcu-arch"></div>
@@ -1510,7 +1511,6 @@ document.getElementById('mcus-tl').innerHTML=HB.MS.map(s=>`<div class="row"><div
 const tl=a=>a.map(([y,t,b])=>`<div class="row${b?' big':''}"><div class="yr">${esc(y)}</div><div>${esc(t)}</div></div>`).join('');
 const cards=a=>a.map(([x,y])=>`<div><b>${esc(x)}</b><p>${esc(y)}</p></div>`).join('');
 document.getElementById('mcu-tl').innerHTML=tl(HB.MX);
-document.getElementById('mcu-map').innerHTML=diagram({name:'Marvel',nodes:HB.MN,edges:HB.ME});
 document.getElementById('mcu-chars').innerHTML=cards(HB.MC);document.getElementById('mcu-arch').innerHTML=cards(HB.MA);
 document.getElementById('opm-p').innerHTML=poster({t:'One Piece (manga)',y:'1997 · Eyitiro Oda',href:'#op-manga',badge:'O\'qilmagan',i:5,sub:'Weekly Shonen Jump',q:'One Piece manga Eiichiro Oda',kind:'book',img:HB.opimg});
 const ARCS=[["romance-dawn","Romance Dawn: sarguzasht tongi","Romance Dawn","1–7","East Blue"],["orange-town","Oranj-Taun: masxaraboz Baggi","Orange Town","8–21","East Blue"],["syrup-village","Sirop qishlog'i: yolg'onchi Usopp","Syrup Village","22–41","East Blue"],["baratie","Baratie: dengizdagi oshxona","Baratie","42–68","East Blue"],["arlong-park","Arlong bog'i: Namining ozodligi","Arlong Park","69–95","East Blue"],["loguetown","Logtaun: boshlanish va oxir shahri","Loguetown","96–100","East Blue"],["reverse-mountain","Teskari tog': kit Labun","Reverse Mountain","101–105","Alabasta"],["whisky-peak","Viski-Pik: soxta mehmondo'stlik","Whisky Peak","106–114","Alabasta"],["little-garden","Little Garden: yuz yillik duel","Little Garden","115–129","Alabasta"],["drum-island","Dram oroli: tabib Chopper","Drum Island","130–154","Alabasta"],["alabasta","Alabasta: qum ostidagi qirollik","Arabasta","155–217","Alabasta"],["jaya","Jaya: masxara qilingan orzu","Jaya","218–236","Osmon oroli"],["skypiea","Skypiea: xudo Enel va oltin qo'ng'iroq","Skypiea","237–302","Osmon oroli"],["long-ring","Long Ring Long Land: o'yin va muz","Long Ring Long Land","303–321","Water 7"],["water-7","Water 7: parchalangan jamoa","Water 7","322–374","Water 7"],["enies-lobby","Enies Lobby: \"Yashashni xohlayman!\"","Enies Lobby","375–430","Water 7"],["post-enies","Enies Lobbydan keyin: Ming quyosh","Post-Enies Lobby","431–441","Water 7"],["thriller-bark","Trillerbark: soyalar oroli","Thriller Bark","442–489","Thriller Bark"],["sabaody","Sabaody: jamoaning qulashi","Sabaody Archipelago","490–513","Cho'qqi urushi"],["amazon-lily","Amazon Lili: ilon malika","Amazon Lily","514–524","Cho'qqi urushi"],["impel-down","Impel Down: do'zaxning olti qavati","Impel Down","525–549","Cho'qqi urushi"],["marineford","Marinford: Cho'qqi urushi","Marineford","550–580","Cho'qqi urushi"],["post-war","Urushdan keyin: 3D2Y","Post-War","581–597","Cho'qqi urushi"],["return-sabaody","Sabaodyga qaytish","Return to Sabaody","598–602","Baliq-odamlar oroli"],["fishman-island","Baliq-odamlar oroli: nafrat merosi","Fish-Man Island","603–653","Baliq-odamlar oroli"],["punk-hazard","Punk Hazard: olov va muz","Punk Hazard","654–699","Dressrosa"],["dressrosa","Dressrosa: iplardagi qirollik","Dressrosa","700–801","Dressrosa"],["zou","Zou: fil ustidagi mamlakat","Zou","802–824","To'rt imperator"],["whole-cake","Whole Cake: shirin qafas","Whole Cake Island","825–902","To'rt imperator"],["levely","Levely: qirollar kengashi","Levely","903–908","Vano"],["wano","Vano: yopiq mamlakat","Wano Country","909–1057","Vano"],["egghead","Egghead: kelajak oroli","Egghead","1058–1125","Final saga"],["elbaph","Elbaf: gigantlar yurti (davom etmoqda)","Elbaph","1126–1202…","Final saga"]];
@@ -1585,7 +1585,8 @@ function opLoad(){return OPD||(OPD=fetch('op-arcs.json').then(r=>{if(!r.ok)throw
 const QC={op:{v:'op-obraz',hub:'op-olami',t:'One Piece',l:'Qahramonlar',go:'luffi',gn:'Luffi',ex:'Zoro, Lou',ex2:'Luffi, Zoro, Doflamingo',fa:'Barcha arclar',fl:'Ilk chiqqan arc'},
  lotr:{v:'obrazlar',hub:'lotr-olami',t:'LOTR',l:'Qahramonlar',go:'c',gn:'Uzuk birodarligi',ex:'Gendalf, Sauron',ex2:'Frodo, Galadriel, Torin'},
  re:{v:'re-obraz',hub:'re-olami',t:'Resident Evil',go:'elis',gn:'Elis',ex:'Elis, Leon',ex2:'Elis, Leon, Vesker'},
- sw:{v:'sw-obraz',hub:'sw-olami',t:'Star Wars',go:'j',gn:'Luk Skayuoker',ex:'Luk, Veyder',ex2:'Luk, Asoka, Grogu'}};
+ sw:{v:'sw-obraz',hub:'sw-olami',t:'Star Wars',go:'j',gn:'Luk Skayuoker',ex:'Luk, Veyder',ex2:'Luk, Asoka, Grogu'},
+ mcu:{v:'mcu-obraz',hub:'mcu-olami',t:'Marvel',go:'q',gn:'Qasoskorlar',ex:'Toni, Tanos',ex2:'Toni Stark, Loki, Vanda'}};
 const qNew=()=>({x:{s:.8,x:0,y:0,pl:0,pb:0,sel:-1,l:{},want:''},f:{g:'',a:'',n:48}}),QS=Object.fromEntries(Object.keys(QC).map(k=>[k,qNew()]));
 let QK='op',XM=QS.op.x,QHF=QS.op.f;
 const qe=id=>document.getElementById(id+'-'+QK),qKey=v=>Object.keys(QC).find(k=>QC[k].v===v),qHref=e=>'#qah/'+(e.z==='op'?'':e.z+'/')+e.s;
