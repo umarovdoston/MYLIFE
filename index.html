@@ -273,10 +273,10 @@ h4.wo{margin:0 0 8px;font-size:17px;color:var(--fire)}
 .xb{display:flex;flex-wrap:wrap;gap:6px}.xb button,.xz button,.xi button{background:var(--bg);color:inherit;border:1px solid var(--line);border-radius:10px;padding:8px 13px;font:inherit;font-size:15px;min-height:44px;cursor:pointer}.xb button[aria-pressed=true]{background:#ffc93c;border-color:#ffc93c;color:#111;font-weight:600}.xb button:focus-visible,.xz button:focus-visible,.xs input:focus-visible,.xi button:focus-visible{outline:2px solid var(--fire)}
 .xc{position:relative;height:min(72vh,680px);border-radius:10px;overflow:hidden;background:#16181d}.xc canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}.xz{position:absolute;right:10px;bottom:10px;display:flex;flex-direction:column;gap:6px}.xz button{width:44px;padding:0;font-size:20px}
 .xm.full{position:fixed;inset:0;z-index:50;margin:0;border-radius:0}.xm.full .xc{flex:1;height:auto}
-.xk.qp{position:absolute;z-index:2;left:10px;top:10px;width:330px;max-width:calc(100% - 76px);max-height:calc(100% - 20px);overflow:auto;overscroll-behavior:contain;margin:0;display:block;background:#0c0d10;border:1px solid #4b5058;border-radius:14px;padding:14px;font-size:16px}.xk.qp[hidden]{display:none}
+.xk.qp{position:absolute;z-index:2;left:10px;top:10px;width:330px;max-width:calc(100% - 76px);max-height:calc(100% - 20px);overflow:auto;overscroll-behavior:contain;margin:0;display:block;background:#0c0d10;border:1px solid #4b5058;border-radius:14px;padding:14px;font-size:16px}.xk.qp[hidden]{display:none}.xk.qp.alt{left:auto;right:64px}.xk.qp.fl{position:fixed;z-index:60;right:auto;bottom:auto;width:330px;max-width:calc(100vw - 16px);max-height:calc(100vh - 16px);pointer-events:none}
 .xk .xh{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:10px}.xk .xh b{font:700 22px/1.2 Cinzel,serif;overflow-wrap:anywhere}.xk .xh button{flex:none;width:44px;height:44px;margin:-6px -6px 0 0;border:0;border-radius:10px;background:none;color:inherit;font-size:20px;cursor:pointer}.xk .xh button:hover{background:var(--panel2)}.xk .xh button:focus-visible{outline:2px solid var(--fire)}
 .xk.qp .qi{height:220px;min-height:0;border-radius:10px}.xk .qi img{height:220px;max-height:none;object-fit:contain}.xk p{margin:10px 0}.xk dl{font-size:15px;margin:10px 0;gap:5px 14px}.xk .ql a{font-size:14px}.xk .btn{margin-top:12px}
-@media(max-width:700px){.xk.qp{left:8px;right:8px;top:auto;bottom:8px;width:auto;max-width:none;max-height:62%;padding:12px}.xm.sel:not(.full) .xc{height:72vh}.xk p,.xk dl{font-size:15px;line-height:1.4}.xk .xb2{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px}.xk.qp .qi,.xk.qp .qi img{height:104px;min-height:0}.xk p{margin:0}.xk .xh{margin-bottom:4px}.xk .xh b{font-size:19px}.xm.sel .xz{bottom:auto;top:10px;flex-direction:row}}
+@media(max-width:700px){.xk.qp{left:8px;right:8px;top:auto;bottom:8px;width:auto;max-width:none;max-height:62%;padding:12px}.xk p,.xk dl{font-size:15px;line-height:1.4}.xk .xb2{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px}.xk.qp .qi,.xk.qp .qi img{height:104px;min-height:0}.xk p{margin:0}.xk .xh{margin-bottom:4px}.xk .xh b{font-size:19px}.xm.sel .xz{bottom:auto;top:10px;flex-direction:row}.xk.qp.alt{left:8px;right:8px;top:64px;bottom:auto}}@media(max-width:700px) and (hover:none){.xm.sel:not(.full) .xc{height:72vh}}
 .xi:empty{display:none}.xi p{margin:4px 0 8px}.xi .xr{display:flex;flex-wrap:wrap;gap:6px;max-height:150px;overflow:auto}.xi button{font-size:14px;padding:5px 11px;min-height:36px}.xi button.e{border-color:#e5402a;color:#ff8a78}.xi small{color:var(--mute)}
 @media(max-width:700px){.xc{height:60vh}}
 .qf{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 6px}
@@ -717,7 +717,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
    <a href="#mcu-seriallar"><b>Seriallar</b><span>Disney+ seriallari</span></a>
    <a href="#mcu-bilim"><b>Bilimlar</b><span>Studiya tarixi va rasmiy xronologiya</span></a>
    <a href="#mcu-xron"><b>Xronologiya</b><span>1943-yildan multiolamgacha</span></a>
-   <a href="#mcu-obraz"><b>Qahramonlar</b><span>Hamma qahramonlar bitta xaritada: ismni bossangiz, rasmi va hikoyasi chiqadi</span></a>
+   <a href="#mcu-obraz"><b>Qahramonlar</b><span>Hamma qahramonlar bitta xaritada: ism ustiga borsangiz, rasmi va hikoyasi chiqadi</span></a>
   </div>
   <p class="note" style="margin-top:20px">Manbalar: Vikipediya, Vikidata, IMDb, The Numbers. Ma'lumotlar 2026-yil 21-dekabr holatiga; "Qiyomat kuni" kassasi hali o'smoqda.</p>
  </div>
@@ -1599,7 +1599,7 @@ let QK='op',XM=QS.op.x,QHF=QS.op.f;
 const qe=id=>document.getElementById(id+'-'+QK),qKey=v=>Object.keys(QC).find(k=>QC[k].v===v),qHref=e=>'#qah/'+(e.z==='op'?'':e.z+'/')+e.s;
 function qSet(k){QK=k;XM=QS[k].x;QHF=QS[k].f;const b=document.querySelector(`[data-q="${k}"]`),c=QC[k];if(b.firstChild)return;
  b.innerHTML=`<h3 style="margin-top:22px">Hamma qahramonlar aloqalar xaritasi</h3>
- <p class="note">Barcha qahramonlar bitta xaritada. Suring, kattalashtiring va ismni bosing: kartasi ochiladi va hamma aloqalari yonadi. Qizil: guruh boshlig'i. Uzuq qizil chiziq: dushmanlik.</p>
+ <p class="note">Barcha qahramonlar bitta xaritada. Suring, kattalashtiring va sichqonchani ism ustiga olib boring (telefonda ismni bosing): kartasi ochiladi va hamma aloqalari yonadi. Qizil: guruh boshlig'i. Uzuq qizil chiziq: dushmanlik.</p>
  <div class="xm" id="xm-${k}">
   <div class="xt"><div class="xs"><input id="xm-q-${k}" type="search" autocomplete="off" placeholder="Xaritadan topish: ${c.ex}..." aria-label="Xaritadan qahramon topish"><div class="xo" id="xm-o-${k}" hidden></div></div>
   <div class="xb"><button type="button" data-x="all">Butun xarita</button><button type="button" data-x="home">${c.gn}</button><button type="button" data-l="0" aria-pressed="false">Oila</button><button type="button" data-l="1" aria-pressed="false">Ittifoq</button><button type="button" data-l="2" aria-pressed="false">Dushmanlik</button></div></div>
@@ -1639,22 +1639,31 @@ function xmDraw(){if(XM.raf)return;const M=XM;XM.raf=requestAnimationFrame(()=>{
   else if(!dim&&q>(w<600?11:24)){g.globalAlpha=1;const z=Math.max(11,Math.min(20,q/5));g.font='700 '+z+'px '+FN;const W=t.split(' ');let L=[''];W.forEach(v=>{const n=L.length-1;if(L[n]&&g.measureText(L[n]+' '+v).width>q*1.7)L.push(v);else L[n]+=(L[n]?' ':'')+v});const ww=Math.max(...L.map(v=>g.measureText(v).width))/2+3,hh=L.length*z*.6+2;if(CB.some(b=>Math.abs(b[0]-x)<b[2]+ww&&Math.abs(b[1]-y)<b[3]+hh))return;CB.push([x,y,ww,hh]);L.forEach((v,k)=>{const yy=y+(k-(L.length-1)/2)*z*1.15;g.strokeStyle='#16181d';g.lineWidth=5;g.strokeText(v,x,yy);g.fillStyle='#ffc93c';g.fillText(v,x,yy)})}});
  g.globalAlpha=1})}
 /* Tanlangan qahramon: xarita ustida kartasi, pastda aloqalari. pl, pb: karta egallagan joy (chapdan, pastdan) */
-function xmSel(i,fly){XM.sel=i;const box=qe('xm-i'),K=qe('xm-k');qe('xm').classList.toggle('sel',i>=0);K.hidden=i<0;XM.pl=XM.pb=0;xmSize();if(i<0){box.innerHTML=K.innerHTML='';xmDraw();return}const e=XM.Q.q[i],R=xmRel(i),p=XM.D.p;
- K.innerHTML=`<div class="xh"><b>${esc(e.n)}</b><button type="button" data-x="cls" aria-label="Kartani yopish">✕</button></div><div class="xb2">${qImg(e,320)}<div><p>${esc(e.x)}</p></div></div>${qFacts(XM.Q,e)}<a class="btn gh" href="${qHref(e)}">To'liq sahifasi</a>`;K.scrollTop=0;
+const qCard=(Q,e,x)=>`<div class="xh"><b>${esc(e.n)}</b>${x?'<button type="button" data-x="cls" aria-label="Kartani yopish">✕</button>':''}</div><div class="xb2">${qImg(e,320)}<div><p>${esc(e.x)}</p></div></div>${qFacts(Q,e)}`;
+/* hov: sichqoncha ism ustida turibdi, xarita joyidan siljimaydi, karta esa ismni yopmaydigan tomonga o'tadi */
+function xmSel(i,fly,hov){XM.sel=i;const box=qe('xm-i'),K=qe('xm-k');qe('xm').classList.toggle('sel',i>=0);K.hidden=i<0;XM.pl=XM.pb=0;xmSize();if(i<0){box.innerHTML=K.innerHTML='';xmDraw();return}const e=XM.Q.q[i],R=xmRel(i),p=XM.D.p;
+ K.innerHTML=`${qCard(XM.Q,e,1)}<a class="btn gh" href="${qHref(e)}">To'liq sahifasi</a>`;K.scrollTop=0;
  box.innerHTML=R.length?`<p><b>${esc(e.n)}</b> <small>${R.length} ta aloqa</small></p><div class="xr">${R.map(([j,k,t])=>`<button type="button" data-i="${j}"${k===2?' class="e"':''}>${esc(XM.Q.q[j].n)} <small>${esc(t)}</small></button>`).join('')}</div>`:'';
+ if(hov){xmSide(K,i);xmDraw();return}K.classList.remove('alt');
  if(XM.w<680)XM.pb=K.offsetHeight+8;else XM.pl=K.offsetWidth+10;
  if(fly){const d=a=>Math.hypot(p[a][0]-p[i][0],p[a][1]-p[i][1]),L=R.length?R.map(x=>x[0]):p.map((_,j)=>j).filter(j=>j!==i&&XM.g[j]===XM.g[i]);xmFit([i,...L.sort((a,b)=>d(a)-d(b)).slice(0,8)]);if(XM.s<.45){XM.s=.45;XM.x=p[i][0]-XM.pl/2/XM.s;XM.y=p[i][1]+XM.pb/2/XM.s}}
  /* karta tanlangan ismni yopib qo'ymasin */
  const v=XM.W[i]*XM.s/2+16,x=(p[i][0]-XM.x)*XM.s+XM.w/2,y=(p[i][1]-XM.y)*XM.s+XM.h/2,b=XM.h-XM.pb-21*XM.s-14;if(x<XM.pl+v)XM.x-=(XM.pl+v-x)/XM.s;if(XM.pb&&y>b)XM.y+=(y-b)/XM.s;xmDraw()}
+function xmSide(K,i){const p=XM.D.p[i],v=XM.W[i]*XM.s/2+12,q=21*XM.s+12,x=(p[0]-XM.x)*XM.s+XM.w/2,y=(p[1]-XM.y)*XM.s+XM.h/2,hit=()=>{const l=K.offsetLeft,t=K.offsetTop;return x+v>l&&x-v<l+K.offsetWidth&&y+q>t&&y-q<t+K.offsetHeight};if(hit()){K.classList.toggle('alt');if(hit())K.classList.toggle('alt')}}
 const xmZoom=(f,x=XM.w/2,y=XM.h/2)=>{const n=Math.max(.04,Math.min(2.2,XM.s*f)),k=1/XM.s-1/n;XM.x+=(x-XM.w/2)*k;XM.y+=(y-XM.h/2)*k;XM.s=n;xmDraw()};
 function xmInit(){const c=XM.c=qe('xm-c'),Q=XM.Q,P=XM.D.p,K=QK,$=i=>document.getElementById(i+'-'+K);XM.N=Q.q.map(e=>e.n.replace(/ \(.*/,''));XM.W=XM.N.map(t=>Math.max(64,t.length*9.2+30));
  const root=i=>{while(P[i][2]>=0)i=P[i][2];return P[i][2]===-1?XM.D.c.findIndex(c=>c[4]===i):-2-P[i][2]};XM.g=P.map((_,i)=>root(i));
  XM.cs=[...XM.D.c].sort((a,b)=>(b===XM.D.c[0])-(a===XM.D.c[0])||b[3]-a[3]);XM.ex=[];Q.q.forEach((e,i)=>[0,1,2].forEach(k=>e.r[k].forEach(x=>{const j=k?x:x[0];if(j>i&&P[i][2]!==j&&P[j][2]!==i)XM.ex.push([i,j,k,k?qLb(i,j)||(k===1?'ittifoqchi':'raqib'):x[1]])})));
  const T=new Map();let mv=0,pd=0;const at=e=>{const b=c.getBoundingClientRect();return[e.clientX-b.left,e.clientY-b.top]};
- c.addEventListener('pointerdown',e=>{c.setPointerCapture(e.pointerId);T.set(e.pointerId,at(e));if(T.size===1)mv=0;XM.act=1});
+ /* n nuqtadagi ism; px: ism atrofida kamida shuncha joy ham hisobga olinadi */
+ const hitAt=(n,px)=>{const x=(n[0]-XM.w/2)/XM.s+XM.x,y=(n[1]-XM.h/2)/XM.s+XM.y,pad=Math.max(0,(px-21*XM.s)/XM.s);let b=-1,bd=1e9;P.forEach((p,i)=>{const dx=Math.abs(p[0]-x)-XM.W[i]/2-pad,dy=Math.abs(p[1]-y)-21-pad;if(dx<0&&dy<0){const d=Math.hypot(p[0]-x,p[1]-y);if(d<bd){bd=d;b=i}}});return b};
+ /* sichqoncha ism ustiga borsa, bosmasdan karta ochiladi; qisqa kutish yo'l-yo'lakay o'tilgan ismlarni o'tkazib yuboradi */
+ let hv=-1,ht=0;c.addEventListener('pointermove',e=>{if(e.pointerType==='touch'||e.buttons||T.size)return;const b=hitAt(at(e),4);if(b===hv)return;hv=b;c.style.cursor=b<0?'':'pointer';clearTimeout(ht);if(b>=0&&b!==XM.sel)ht=setTimeout(()=>{if(!T.size&&XM.c===c)xmSel(b,0,1)},90)});
+ c.addEventListener('pointerleave',()=>{hv=-1;clearTimeout(ht)});
+ c.addEventListener('pointerdown',e=>{clearTimeout(ht);c.setPointerCapture(e.pointerId);T.set(e.pointerId,at(e));if(T.size===1)mv=0;XM.act=1});
  c.addEventListener('pointermove',e=>{const o=T.get(e.pointerId);if(!o)return;const n=at(e);if(T.size===1){const dx=n[0]-o[0],dy=n[1]-o[1];mv+=Math.abs(dx)+Math.abs(dy);if(mv>6){XM.x-=dx/XM.s;XM.y-=dy/XM.s;xmDraw()}T.set(e.pointerId,n)}else{const q=[...T.entries()].find(x=>x[0]!==e.pointerId)[1],a=Math.hypot(o[0]-q[0],o[1]-q[1]),b=Math.hypot(n[0]-q[0],n[1]-q[1]);mv=99;T.set(e.pointerId,n);XM.x-=(n[0]-o[0])/2/XM.s;XM.y-=(n[1]-o[1])/2/XM.s;if(a>5)xmZoom(b/a,(n[0]+q[0])/2,(n[1]+q[1])/2)}});
  const up=e=>{const o=T.get(e.pointerId);T.delete(e.pointerId);if(!o||e.type!=='pointerup'||mv>6||T.size)return;const x=(o[0]-XM.w/2)/XM.s+XM.x,y=(o[1]-XM.h/2)/XM.s+XM.y;if(XM.s<.2){const k=XM.D.c.find(k=>Math.hypot(k[1]-x,k[2]-y)<k[3]);if(k){XM.x=k[1];XM.y=k[2];XM.s=Math.max(.32,Math.min(1,Math.min(XM.w,XM.h)/(k[3]*2)));XM.sel>=0?xmSel(-1):xmDraw()}return}
-  const pad=Math.max(0,(18-21*XM.s)/XM.s);let b=-1,bd=1e9;P.forEach((p,i)=>{const dx=Math.abs(p[0]-x)-XM.W[i]/2-pad,dy=Math.abs(p[1]-y)-21-pad;if(dx<0&&dy<0){const d=Math.hypot(p[0]-x,p[1]-y);if(d<bd){bd=d;b=i}}});xmSel(b===XM.sel?-1:b)};
+  const m=e.pointerType!=='touch',b=hitAt(o,m?4:18);clearTimeout(ht);hv=b;if(!m)xmSel(b===XM.sel?-1:b);else if(b<0||b!==XM.sel)xmSel(b,0,1)};
  c.addEventListener('pointerup',up);c.addEventListener('pointercancel',up);
  c.addEventListener('wheel',e=>{if(!XM.act&&!e.ctrlKey&&!$('xm').classList.contains('full'))return;e.preventDefault();const[x,y]=at(e);xmZoom(Math.exp(-Math.max(-60,Math.min(60,e.deltaY))*.004),x,y)},{passive:false});c.addEventListener('mouseleave',()=>{if(!T.size)XM.act=0});
  const full=f=>{$('xm').classList.toggle('full',f);document.body.style.overflow=$('xm').classList.contains('full')?'hidden':'';xmSize();xmDraw()};
@@ -1665,6 +1674,11 @@ function xmInit(){const c=XM.c=qe('xm-c'),Q=XM.Q,P=XM.D.p,K=QK,$=i=>document.get
  addEventListener('resize',()=>{if(c.offsetParent){xmSize();xmDraw()}});if(document.fonts)document.fonts.ready.then(xmDraw)}
 /* Bo'limlarning barcha qahramonlari: ro'yxat QC[k].v sahifasida, har biri #qah/<slug> (One Piece) yoki #qah/<bo'lim>/<slug> da; ma'lumot <bo'lim>-qah.json faylida.
    q: s slug, n ism, w rasmiy yozilishi, c ilk bob, a arc, x tavsif, g guruhlar (ro'yxat ko'rinishida = sobiq), f faktlar, i rasm, r [oila, do'st, raqib, aloqador], l aloqa yorliqlari, fl filmlar, ac aktyor; yuklangach z bo'lim, fa filtr kalitlari */
+/* Qahramon sahifasidagi kichik xarita: ism ustida suzuvchi karta */
+{let pop,cur;const hide=()=>{cur=null;if(pop)pop.hidden=true};
+document.addEventListener('pointerover',e=>{if(e.pointerType==='touch')return;const a=e.target.closest?.('.qm a');if(a===cur)return;if(!a)return hide();const h=a.getAttribute('href').split('/').slice(1),k=h.length>1?h[0]:'op';cur=a;qahLoad(k).then(Q=>{if(cur!==a)return;const i=Q.by[h[h.length-1]];if(i==null)return hide();
+ if(!pop){pop=document.createElement('div');pop.className='xk qp fl';document.body.append(pop)}pop.innerHTML=qCard(Q,Q.q[i]);pop.hidden=false;const b=a.getBoundingClientRect(),w=pop.offsetWidth,t=pop.offsetHeight;pop.style.left=Math.max(8,b.right+12+w<innerWidth?b.right+12:b.left-12-w)+'px';pop.style.top=Math.max(8,Math.min(innerHeight-t-8,b.top+b.height/2-t/2))+'px'})});
+addEventListener('hashchange',hide);addEventListener('scroll',hide,{passive:true})}
 const QAH={};
 function qahLoad(k=QK){const C=QC[k];return QAH[k]||(QAH[k]=Promise.all([fetch(k+'-qah.json').then(r=>{if(!r.ok)throw r.status;return r.json()}),k==='op'?opLoad():{arcs:[]}]).then(([D,A])=>{D.arcs=A.arcs;D.by={};D.fl=D.fl||A.arcs.map(a=>[a.id,a.t.split(':')[0],'arc/'+a.id,a.qn]);D.at=Object.fromEntries(D.fl.map(a=>[a[0],a[1]]));
  D.g=D.g.map(([w,t,n,s])=>({w,t,n,s,m:[]}));D.q.forEach((e,i)=>{D.by[e.s]=i;e.z=k;e.wk=D.wiki||'onepiece';e.f=e.f||{};e.fa=e.fl?e.fl.map(x=>D.fl[x][0]):[e.a];e.g=e.g.map(x=>Array.isArray(x)?[x[0],1]:[x,0]);e.g.forEach(([g])=>D.g[g].m.push(i));e.p=e.r[0].length*2+e.r[1].length+e.r[2].length+e.r[3].length;e.k=norm(e.n+' '+e.w+' '+(e.ac||''))});
