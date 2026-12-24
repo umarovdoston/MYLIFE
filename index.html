@@ -863,7 +863,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
    <a href="#re-oyinlar"><b>O'yinlar (manba)</b><span>Hamma narsa boshlangan asosiy qismlar</span></a>
    <a href="#re-bilim"><b>Bilimlar</b><span>Filmlar qanday yaratilgan, chalkash syujet xaritasi</span></a>
    <a href="#re-xron"><b>Xronologiya</b><span>1968-yildan 2026-yilgacha</span></a>
-   <a href="#re-obraz"><b>Qahramonlar</b><span>Kim kim, bog'lanishlar sxemasi va obrazlar</span></a>
+   <a href="#re-obraz"><b>Qahramonlar</b><span>270 dan ortiq qahramon va aloqalari, filmlar bo'yicha</span></a>
   </div>
   <p class="note" style="margin-top:20px">Manbalar: <a style="color:var(--fire)" href="https://www.capcom.co.jp/ir/english/business/salesdata.html">Capcom (sotuvlar)</a>, <a style="color:var(--fire)" href="https://www.the-numbers.com/movie/Resident-Evil-%282026%29">The Numbers (kassa)</a>, <a style="color:var(--fire)" href="https://en.wikipedia.org/wiki/Resident_Evil">Vikipediya: Resident Evil</a>. Ma'lumotlar 2026-yil dekabr holatiga.</p>
  </div>
@@ -915,8 +915,9 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
  <div class="in">
   <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#re-olami">Resident Evil</a> / Qahramonlar</div>
   <h2>Qahramonlar</h2>
-  <div class="dg scroll" id="re-map"></div>
-  <p class="note">Qizil: bosh qahramonlar. Qora: yovuzlar. Uzuq qizil chiziq: dushmanlik.</p>
+  <p class="note">Resident Evil filmlari, animatsion filmlari va seriallarida nomi bor qahramonlar, o'yinlar bo'yicha emas. Har birini bossangiz, oilasi, do'stlari va raqiblari bilan bog'langan sahifasi ochiladi. Spoyler bor.</p>
+  <div data-q="re"></div>
+  <h3 style="margin-top:34px">Asosiy qahramonlar</h3>
   <div class="arch" id="re-chars"></div>
   <h3 style="margin-top:30px">Odamlarni qahramonlarga qiyoslash</h3>
   <div class="arch" id="re-arch"></div>
@@ -1486,7 +1487,6 @@ document.getElementById('reg-tl').innerHTML=RE.G.map(g=>`<div class="row"><div c
 const RES=[['Resident Evil 2 (2019, remake)',18.3],['Resident Evil 7',17.4],['Resident Evil Village',14.9],['Resident Evil 4 (2023, remake)',13.6],['Resident Evil 3 (2020, remake)',13.3],['Resident Evil 6',10.7],['Resident Evil 5',10.5],['Resident Evil Requiem (2026)',8]];
 document.getElementById('reg-bars').innerHTML=RES.map(([t,v])=>`<div class="bar"><span>${esc(t)}</span><i style="width:${(v/18.3*100).toFixed(1)}%"></i><em>${String(v).replace('.',',')} mln</em></div>`).join('');
 document.getElementById('re-tl').innerHTML=RE.X.map(([y,t,b])=>`<div class="row${b?' big':''}"><div class="yr">${esc(y)}</div><div>${esc(t)}</div></div>`).join('');
-document.getElementById('re-map').innerHTML=diagram({name:'Resident Evil',nodes:RE.N,edges:RE.E});
 document.getElementById('re-chars').innerHTML=RE.C.map(([a,b])=>`<div><b>${esc(a)}</b><p>${esc(b)}</p></div>`).join('');
 document.getElementById('re-arch').innerHTML=RE.AR.map(([a,b])=>`<div><b>${esc(a)}</b><p>${esc(b)}</p></div>`).join('');
 RE.F.forEach(f=>ad(f[2],'Film · Resident Evil','#re-kinolar',f[3]+' '+f[1]+' '+f[5]));
@@ -1580,7 +1580,8 @@ function opLoad(){return OPD||(OPD=fetch('op-arcs.json').then(r=>{if(!r.ok)throw
    c [nom, x, y, radius, markaz, soni]; s guruhlararo muhim chiziqlar. Qolgan aloqalar <bo'lim>-qah.json dan olinadi */
 /* Har bo'limning o'z xaritasi va ro'yxati bor: QK joriy bo'lim, XM uning xaritasi, QHF ro'yxat filtri; blok [data-q] ichiga chiziladi */
 const QC={op:{v:'op-obraz',hub:'op-olami',t:'One Piece',l:'Qahramonlar',go:'luffi',gn:'Luffi',ex:'Zoro, Lou',ex2:'Luffi, Zoro, Doflamingo',fa:'Barcha arclar',fl:'Ilk chiqqan arc'},
- lotr:{v:'obrazlar',hub:'lotr-olami',t:'LOTR',l:'Qahramonlar',go:'c',gn:'Uzuk birodarligi',ex:'Gendalf, Sauron',ex2:'Frodo, Galadriel, Torin'}};
+ lotr:{v:'obrazlar',hub:'lotr-olami',t:'LOTR',l:'Qahramonlar',go:'c',gn:'Uzuk birodarligi',ex:'Gendalf, Sauron',ex2:'Frodo, Galadriel, Torin'},
+ re:{v:'re-obraz',hub:'re-olami',t:'Resident Evil',go:'elis',gn:'Elis',ex:'Elis, Leon',ex2:'Elis, Leon, Vesker'}};
 const qNew=()=>({x:{s:.8,x:0,y:0,pl:0,pb:0,sel:-1,l:{},want:''},f:{g:'',a:'',n:48}}),QS=Object.fromEntries(Object.keys(QC).map(k=>[k,qNew()]));
 let QK='op',XM=QS.op.x,QHF=QS.op.f;
 const qe=id=>document.getElementById(id+'-'+QK),qKey=v=>Object.keys(QC).find(k=>QC[k].v===v),qHref=e=>'#qah/'+(e.z==='op'?'':e.z+'/')+e.s;
