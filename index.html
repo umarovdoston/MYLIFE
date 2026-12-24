@@ -33,7 +33,7 @@ a{color:inherit}
 .in{max-width:1240px;margin:0 auto}
 .scroll{overflow-x:auto}
 /* site */
-.site{position:sticky;top:0;z-index:9;background:rgba(12,13,16,.92);backdrop-filter:blur(8px);color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;padding:8px max(5vw,16px);box-shadow:0 1px 0 rgba(0,0,0,.25)}
+.site{position:sticky;top:0;z-index:9;background:rgba(12,13,16,.97);color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;padding:8px max(5vw,16px);box-shadow:0 1px 0 rgba(0,0,0,.25)}
 .site nav a.home{color:#fff}
 .site nav{display:flex;gap:2px;overflow-x:auto;flex:1 1 auto;scrollbar-width:none}
 .site nav a{flex:none;color:#dbe6de;text-decoration:none;padding:11px 12px;border-radius:8px;font-weight:600;font-size:15px}
@@ -273,9 +273,9 @@ h4.wo{margin:0 0 8px;font-size:17px;color:var(--fire)}
 .xb{display:flex;flex-wrap:wrap;gap:6px}.xb button,.xz button,.xi button{background:var(--bg);color:inherit;border:1px solid var(--line);border-radius:10px;padding:8px 13px;font:inherit;font-size:15px;min-height:44px;cursor:pointer}.xb button[aria-pressed=true]{background:#ffc93c;border-color:#ffc93c;color:#111;font-weight:600}.xb button:focus-visible,.xz button:focus-visible,.xs input:focus-visible,.xi button:focus-visible{outline:2px solid var(--fire)}
 .xc{position:relative;height:min(72vh,680px);border-radius:10px;overflow:hidden;background:#16181d}.xc canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}.xz{position:absolute;right:10px;bottom:10px;display:flex;flex-direction:column;gap:6px}.xz button{width:44px;padding:0;font-size:20px}
 .xm.full{position:fixed;inset:0;z-index:50;margin:0;border-radius:0}.xm.full .xc{flex:1;height:auto}
-.xk.qp{position:absolute;z-index:2;left:10px;top:10px;width:330px;max-width:calc(100% - 76px);max-height:calc(100% - 20px);overflow:auto;overscroll-behavior:contain;margin:0;display:block;background:#0c0d10;border:1px solid #4b5058;border-radius:14px;padding:14px;font-size:16px}.xk.qp[hidden]{display:none}.xk.qp.alt{left:auto;right:64px}.xk.qp.fl{position:fixed;z-index:60;right:auto;bottom:auto;width:330px;max-width:calc(100vw - 16px);max-height:calc(100vh - 16px);pointer-events:none}
+.xk.qp{position:absolute;z-index:2;left:10px;top:10px;width:330px;max-width:calc(100% - 76px);max-height:calc(100% - 20px);overflow:auto;margin:0;display:block;background:#0c0d10;border:1px solid #4b5058;border-radius:14px;padding:14px;font-size:16px}.xk.qp[hidden]{display:none}.xk.qp.alt{left:auto;right:64px}.xk.qp.fl{position:fixed;z-index:60;right:auto;bottom:auto;width:330px;max-width:calc(100vw - 16px);max-height:calc(100vh - 16px);pointer-events:none}
 .xk .xh{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:10px}.xk .xh b{font:700 22px/1.2 Cinzel,serif;overflow-wrap:anywhere}.xk .xh button{flex:none;width:44px;height:44px;margin:-6px -6px 0 0;border:0;border-radius:10px;background:none;color:inherit;font-size:20px;cursor:pointer}.xk .xh button:hover{background:var(--panel2)}.xk .xh button:focus-visible{outline:2px solid var(--fire)}
-.xk.qp .qi{height:220px;min-height:0;border-radius:10px}.xk .qi img{height:220px;max-height:none;object-fit:contain}.xk p{margin:10px 0}.xk dl{font-size:15px;margin:10px 0;gap:5px 14px}.xk .ql a{font-size:14px}.xk .btn{margin-top:12px}
+.xk.qp .qi{height:180px;min-height:0;border-radius:10px}.xk .qi img{height:180px;max-height:none;object-fit:contain}.xk p{margin:10px 0}.xk dl{font-size:15px;margin:10px 0;gap:5px 14px}.xk .ql a{font-size:14px}.xk .btn{margin-top:12px}
 @media(max-width:700px){.xk.qp{left:8px;right:8px;top:auto;bottom:8px;width:auto;max-width:none;max-height:62%;padding:12px}.xk p,.xk dl{font-size:15px;line-height:1.4}.xk .xb2{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px}.xk.qp .qi,.xk.qp .qi img{height:104px;min-height:0}.xk p{margin:0}.xk .xh{margin-bottom:4px}.xk .xh b{font-size:19px}.xm.sel .xz{bottom:auto;top:10px;flex-direction:row}.xk.qp.alt{left:8px;right:8px;top:64px;bottom:auto}}@media(max-width:700px) and (hover:none){.xm.sel:not(.full) .xc{height:72vh}}
 .xi:empty{display:none}.xi p{margin:4px 0 8px}.xi .xr{display:flex;flex-wrap:wrap;gap:6px;max-height:150px;overflow:auto}.xi button{font-size:14px;padding:5px 11px;min-height:36px}.xi button.e{border-color:#e5402a;color:#ff8a78}.xi small{color:var(--mute)}
 @media(max-width:700px){.xc{height:60vh}}
@@ -639,11 +639,11 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
   <p>Internetdagi eng yaxshi interaktiv xaritalar, to'g'ridan-to'g'ri shu sahifada. Kattalashtiring, suring, joy nomini bosing. Joy nomlari ingliz tilida.</p>
   <h3 style="margin-top:22px">1. O'rta Yer: Uchinchi davr oxiri (Hobbit va Uzuklar hukmdori)</h3>
   <p class="note">Muallif: Jean Tinland. Batafsil chizilgan xarita, joylarni bosib ma'lumot olish mumkin.</p>
-  <div class="mapfr"><iframe src="https://middle-earth.jeantinland.com/" title="Middle-earth interaktiv xaritasi (Jean Tinland)" loading="lazy" allowfullscreen referrerpolicy="no-referrer"></iframe></div>
+  <div class="mapfr"><iframe data-src="https://middle-earth.jeantinland.com/" title="Middle-earth interaktiv xaritasi (Jean Tinland)" loading="lazy" allowfullscreen referrerpolicy="no-referrer"></iframe></div>
   <a class="btn gh" style="margin-top:10px" href="https://middle-earth.jeantinland.com/" target="_blank" rel="noopener">To'liq ekranda ochish</a>
   <h3 style="margin-top:34px">2. Middle-Earth Maps: Google xaritasi uslubida</h3>
   <p class="note">Joylarni qidirish, bir necha xarita qatlami (pastki o'ng burchakdagi tugmalar). Muallif: MasterPose, ochiq kodli loyiha.</p>
-  <div class="mapfr"><iframe src="https://lotr.masterpose.dev/" title="Middle-Earth Maps (MasterPose)" loading="lazy" allowfullscreen referrerpolicy="no-referrer"></iframe></div>
+  <div class="mapfr"><iframe data-src="https://lotr.masterpose.dev/" title="Middle-Earth Maps (MasterPose)" loading="lazy" allowfullscreen referrerpolicy="no-referrer"></iframe></div>
   <a class="btn gh" style="margin-top:10px" href="https://lotr.masterpose.dev/" target="_blank" rel="noopener">To'liq ekranda ochish</a>
   <h3 style="margin-top:34px">3. Boshqa davrlar (LOTR Project)</h3>
   <p>Eng mashhur Tolkien xaritalari loyihasi. U saytga joylashtirishga ruxsat bermaydi, shuning uchun yangi oynada ochiladi.</p>
@@ -1228,7 +1228,9 @@ document.getElementById('franchises').innerHTML=FR.map(f=>`<section class="band 
 </section>`).join('');
 
 document.getElementById('arch').innerHTML=ARCH.map(([a,b])=>`<div><b>${esc(a)}</b><p>${esc(b)}</p></div>`).join('');
-const route=()=>{let h=location.hash.slice(1),t=null,fid=null,qz='';if(h.startsWith('film/')){fid=h.slice(5);h='film';filmShow(fid)}else if(h.startsWith('arc/')){arcShow(h.slice(4));h='arc'}else if(h==='op-xron')opTl();else if(h.startsWith('qah/')){qz=h.split('/').length>2?h.split('/')[1]:'op';qahShow(h.slice(4));h='qah'}else if(qKey(h.split('/')[0])){const[v,f]=h.split('/');qSet(qKey(v));qhSet(f);h=v;if(v==='op-obraz')opObr();else{qhShow();xmShow();if(v==='obrazlar')xLoad()}}else if(h==='xronologiya')xLoad();picLoad(h);blShow(h);const el=h&&document.getElementById(h);
+/* Tashqi xaritalar og'ir: faqat o'z sahifasi ochiq turganda ishlaydi */
+const mapFr=h=>document.querySelectorAll('.mapfr iframe').forEach(f=>{if(f.closest('.view').id===h){if(!f.hasAttribute('src'))f.src=f.dataset.src}else if(f.hasAttribute('src')){const n=f.cloneNode();n.removeAttribute('src');f.replaceWith(n)}});
+const route=()=>{let h=location.hash.slice(1),t=null,fid=null,qz='';if(h.startsWith('film/')){fid=h.slice(5);h='film';filmShow(fid)}else if(h.startsWith('arc/')){arcShow(h.slice(4));h='arc'}else if(h==='op-xron')opTl();else if(h.startsWith('qah/')){qz=h.split('/').length>2?h.split('/')[1]:'op';qahShow(h.slice(4));h='qah'}else if(qKey(h.split('/')[0])){const[v,f]=h.split('/');qSet(qKey(v));qhSet(f);h=v;if(v==='op-obraz')opObr();else{qhShow();xmShow();if(v==='obrazlar')xLoad()}}else if(h==='xronologiya')xLoad();picLoad(h);blShow(h);mapFr(h);const el=h&&document.getElementById(h);
  if(el&&!el.classList.contains('view')){const v=el.closest('.view');if(v){t=el;h=v.id}}
  if(!document.querySelector('.view#'+CSS.escape(h||'x')))h='bosh';
  document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id===h));
@@ -1615,40 +1617,45 @@ function qSet(k){QK=k;XM=QS[k].x;QHF=QS[k].f;const b=document.querySelector(`[da
  qe('qh-m').addEventListener('click',()=>{QHF.n+=96;qhShow()})}
 function xmShow(){const M=XM,k=QK;return Promise.all([qahLoad(k),M.D||fetch(k+'-xarita.json').then(r=>{if(!r.ok)throw r.status;return r.json()})]).then(([Q,D])=>{if(XM!==M)return;XM.Q=Q;const first=!XM.D;XM.D=XM.D||D;if(first)xmInit();requestAnimationFrame(()=>{if(XM!==M)return;xmSize();if(XM.want){const i=Q.by[XM.want];XM.want='';if(i!=null){xmSel(i,1);qe('xm').scrollIntoView({block:'center'})}}else if(first)xmHome();xmDraw()})}).catch(()=>{if(XM===M)qe('xm-i').textContent="Xarita yuklanmadi, sahifani yangilang."})}
 const xmHome=()=>{const c=XM.D.c[0];XM.x=c[1];XM.y=c[2];XM.s=Math.max(.5,Math.min(1.1,Math.min(XM.w,XM.h*1.25)/(c[3]*2)))};
-function xmSize(){const c=XM.c,b=c.parentElement.getBoundingClientRect(),r=Math.min(window.devicePixelRatio||1,2);XM.w=b.width;XM.h=b.height;c.width=b.width*r;c.height=b.height*r;XM.r=r}
+function xmSize(){const c=XM.c,b=c.parentElement.getBoundingClientRect(),r=Math.min(window.devicePixelRatio||1,2);XM.w=b.width;XM.h=b.height;XM.r=r;const W=Math.round(b.width*r),H=Math.round(b.height*r);if(c.width!==W||c.height!==H){c.width=W;c.height=H}}
 function xmFit(I){const P=XM.D.p;let a=1e9,b=1e9,c=-1e9,d=-1e9;I.forEach(i=>{a=Math.min(a,P[i][0]-90);c=Math.max(c,P[i][0]+90);b=Math.min(b,P[i][1]-40);d=Math.max(d,P[i][1]+40)});XM.x=(a+c)/2;XM.y=(b+d)/2;const w=XM.w-XM.pl,h=XM.h-XM.pb;XM.s=Math.min(1.2,w/(c-a),h/(d-b))*.96;XM.x-=XM.pl/2/XM.s;XM.y+=XM.pb/2/XM.s}
 /* Qahramonning hamma aloqalari: [raqam, tur, yorliq] */
 const qLb=(i,j)=>((XM.Q.q[i].l||0)[j]);
 const xmRel=i=>{const r=XM.Q.q[i].r,F=[,'ittifoqchi','raqib','aloqador'],m=new Map();r.forEach((l,k)=>l.forEach(x=>{const j=k?x:x[0];if(!m.has(j))m.set(j,[j,k,k?qLb(i,j)||F[k]:x[1]])}));const p=XM.D.p[i][2];if(p>=0&&!m.has(p))m.set(p,[p,3,XM.D.p[i][3]||'jamoa boshlig\'i']);return[...m.values()]};
 function xmDraw(){if(XM.raf)return;const M=XM;XM.raf=requestAnimationFrame(()=>{M.raf=0;if(XM!==M||!M.c||!M.c.offsetParent)return;const{D,Q,s,w,h,r,sel}=XM,P=D.p,g=XM.c.getContext('2d'),X=x=>(x-XM.x)*s+w/2,Y=y=>(y-XM.y)*s+h/2,FN='"Source Sans 3",system-ui,sans-serif';
- g.setTransform(r,0,0,r,0,0);g.fillStyle='#16181d';g.fillRect(0,0,w,h);const R=sel>=0?xmRel(sel):[],on=new Set([sel,...R.map(x=>x[0])]),dim=sel>=0,G=dim?XM.g[sel]:-1,LB=[];
- const line=(a,b,c,d,e,t,al,wd)=>{const x1=X(a),y1=Y(b),x2=X(c),y2=Y(d);if(Math.max(x1,x2)<0||Math.min(x1,x2)>w||Math.max(y1,y2)<0||Math.min(y1,y2)>h)return;g.globalAlpha=al;g.strokeStyle=e?'#e5402a':'#9aa1ab';g.lineWidth=wd||Math.max(.6,(e?2.6:1.8)*Math.min(1,s*1.2));g.setLineDash(e?[Math.max(3,8*s),Math.max(2,6*s)]:[]);g.beginPath();g.moveTo(x1,y1);g.lineTo(x2,y2);g.stroke();if(t)LB.push([x1,y1,x2,y2,t,e,al])};
+ g.setTransform(r,0,0,r,0,0);g.fillStyle='#16181d';g.fillRect(0,0,w,h);const R=sel>=0?xmRel(sel):[],on=new Set([sel,...R.map(x=>x[0])]),dim=sel>=0,G=dim?XM.g[sel]:-1,LB=[],LN=new Map(),PL=new Map();
+ const line=(a,b,c,d,e,t,al,wd)=>{const x1=X(a),y1=Y(b),x2=X(c),y2=Y(d);if(Math.max(x1,x2)<0||Math.min(x1,x2)>w||Math.max(y1,y2)<0||Math.min(y1,y2)>h)return;const q=(e?1:0)+'|'+al+'|'+(wd||Math.max(.6,(e?2.6:1.8)*Math.min(1,s*1.2)));let L=LN.get(q);if(!L)LN.set(q,L=new Path2D());L.moveTo(x1,y1);L.lineTo(x2,y2);if(t)LB.push([x1,y1,x2,y2,t,e,al])};
  D.c.forEach(c=>{const x=X(c[1]),y=Y(c[2]),q=c[3]*s;if(x+q<0||x-q>w||y+q<0||y-q>h)return;g.globalAlpha=dim?.35:1;g.fillStyle='#1a1c22';g.beginPath();g.arc(x,y,q-4*s,0,7);g.fill()});
  P.forEach((p,i)=>{if(p[2]===-1)return;const q=p[2]>=0?P[p[2]]:D.c[-2-p[2]].slice(1);line(q[0],q[1],p[0],p[1],p[4],s>.42&&(!dim||XM.g[i]===G)?p[3]:'',dim?XM.g[i]===G?.5:.22:.8)});
  if(!dim)D.s.forEach(([a,b,t,e])=>line(P[a][0],P[a][1],P[b][0],P[b][1],e,s>.3?t:'',.75));
  if(!dim)XM.ex.forEach(([a,b,k,t])=>XM.l[k]&&line(P[a][0],P[a][1],P[b][0],P[b][1],k===2,s>.6?t:'',.3));
  R.forEach(([j,k,t])=>line(P[sel][0],P[sel][1],P[j][0],P[j][1],k===2,s>.16&&(k===0||R.length<60||s>.42)?t:'',.95,k===2?2.4:2));
+ LN.forEach((L,q)=>{const[e,al,wd]=q.split('|');g.globalAlpha=+al;g.strokeStyle=+e?'#e5402a':'#9aa1ab';g.lineWidth=+wd;g.setLineDash(+e?[Math.max(3,8*s),Math.max(2,6*s)]:[]);g.stroke(L)});
  g.setLineDash([]);g.textAlign='center';g.textBaseline='middle';const fl=Math.max(11,Math.min(16,15*s));g.font='600 '+fl+'px '+FN;g.lineJoin='round';
  /* yorliq qutichalar va boshqa yorliqlar ustiga tushmasin: chiziq bo'ylab bo'sh joy qidiriladi */
  const BX=[];P.forEach((p,i)=>{const x=X(p[0]),y=Y(p[1]),v=XM.W[i]*s/2;if(x+v>0&&x-v<w&&y>-30&&y<h+30)BX.push([x-v,y-21*s,x+v,y+21*s])});
  const free=(x,y,W,H)=>!BX.some(b=>x-W<b[2]&&x+W>b[0]&&y-H<b[3]&&y+H>b[1]);
  LB.sort((a,b)=>b[6]-a[6]).forEach(([x1,y1,x2,y2,t,e,al])=>{if(al<.2)return;const W=g.measureText(t).width/2+2,H=fl*.55,k=[.5,.58,.42,.66,.34,.74,.26].find(k=>{const x=x1+(x2-x1)*k,y=y1+(y2-y1)*k;return x>W&&x<w-W&&y>H&&y<h-H&&free(x,y,W,H)});if(k===undefined)return;const x=x1+(x2-x1)*k,y=y1+(y2-y1)*k;BX.push([x-W,y-H,x+W,y+H]);g.globalAlpha=al<.5?.7:1;g.strokeStyle='#16181d';g.lineWidth=6;g.strokeText(t,x,y);g.fillStyle=e?'#ff5a45':'#eceef1';g.fillText(t,x,y)});
- const txt=s>.3,F2=Math.max(9,17*s);const pill=(x,y,ww,f,st,t,al)=>{const W=ww*s,H=42*s;g.globalAlpha=al;g.fillStyle=f;g.strokeStyle=st;g.lineWidth=Math.max(.8,2*s);g.beginPath();g.roundRect(x-W/2,y-H/2,W,H,H/2);g.fill();g.stroke();if(t){g.fillStyle='#fff';g.font='700 '+F2+'px '+FN;g.fillText(t,x,y+s,W-8*s)}};
- P.forEach((p,i)=>{const x=X(p[0]),y=Y(p[1]),v=XM.W[i]*s/2;if(x+v<0||x-v>w||y<-30||y>h+30)return;const o=!dim||on.has(i),hb=p[2]===-1;pill(x,y,XM.W[i],i===sel?'#ffc93c':hb?'#e5402a':p[4]?'#2a211d':'#0c0d10',i===sel?'#fff':p[4]?'#e5402a':dim&&o?'#ffc93c':'#4b5058','',o||XM.g[i]===G?1:.5);if(txt||(dim&&o&&R.length<40)||i===sel){const z=Math.max(txt?0:11,F2);g.font='700 '+z+'px '+FN;if(z>17*s+1){g.strokeStyle='#16181d';g.lineWidth=4;g.strokeText(XM.N[i],x,y)}g.fillStyle=i===sel&&z<=17*s+1?'#111':'#fff';g.globalAlpha=o||XM.g[i]===G?1:.65;g.fillText(XM.N[i],x,y+s)}});
- const CB=[];XM.cs.forEach(c=>{const x=X(c[1]),y=Y(c[2]),q=c[3]*s;if(x+q<0||x-q>w||y+q<0||y-q>h)return;const t=c[0].replace(/ \(.*/,'');if(txt){if(c[4]<0)pill(x,y,Math.max(120,t.length*10+50),'#e5402a','#4b5058',t,dim&&XM.D.c[G]!==c?.5:1);g.globalAlpha=dim&&XM.D.c[G]!==c?.5:.9;g.font='700 '+Math.max(12,20*s)+'px Cinzel,serif';g.fillStyle='#ffc93c';if(c[4]>=0)g.fillText(t,x,y-q+24*s)}
+ const TX=[],txt=s>.3,F2=Math.max(9,17*s);const pill=(x,y,ww,f,st,t,al)=>{const W=ww*s,H=42*s;if(!txt&&!t){const q=f+'|'+st+'|'+al;let L=PL.get(q);if(!L)PL.set(q,L=new Path2D());H<9?L.rect(x-W/2,y-H/2,W,H):L.roundRect(x-W/2,y-H/2,W,H,H/2);return}g.globalAlpha=al;g.fillStyle=f;g.strokeStyle=st;g.lineWidth=Math.max(.8,2*s);g.beginPath();g.roundRect(x-W/2,y-H/2,W,H,H/2);g.fill();g.stroke();if(t){g.fillStyle='#fff';g.font='700 '+F2+'px '+FN;g.fillText(t,x,y+s,W-8*s)}};
+ P.forEach((p,i)=>{const x=X(p[0]),y=Y(p[1]),v=XM.W[i]*s/2;if(x+v<0||x-v>w||y<-30||y>h+30)return;const o=!dim||on.has(i),hb=p[2]===-1;pill(x,y,XM.W[i],i===sel?'#ffc93c':hb?'#e5402a':p[4]?'#2a211d':'#0c0d10',i===sel?'#fff':p[4]?'#e5402a':dim&&o?'#ffc93c':'#4b5058','',o||XM.g[i]===G?1:.5);if(txt||(dim&&o&&R.length<40)||i===sel){const T=()=>{const z=Math.max(txt?0:11,F2);g.font='700 '+z+'px '+FN;if(z>17*s+1){g.strokeStyle='#16181d';g.lineWidth=4;g.strokeText(XM.N[i],x,y)}g.fillStyle=i===sel&&z<=17*s+1?'#111':'#fff';g.globalAlpha=o||XM.g[i]===G?1:.65;g.fillText(XM.N[i],x,y+s)};txt?T():TX.push(T)}});
+ PL.forEach((L,q)=>{const[f,st,al]=q.split('|');g.globalAlpha=+al;g.fillStyle=f;g.strokeStyle=st;g.lineWidth=Math.max(.8,2*s);g.fill(L);g.stroke(L)});
+ TX.forEach(f=>f());const CB=[];XM.cs.forEach(c=>{const x=X(c[1]),y=Y(c[2]),q=c[3]*s;if(x+q<0||x-q>w||y+q<0||y-q>h)return;const t=c[0].replace(/ \(.*/,'');if(txt){if(c[4]<0)pill(x,y,Math.max(120,t.length*10+50),'#e5402a','#4b5058',t,dim&&XM.D.c[G]!==c?.5:1);g.globalAlpha=dim&&XM.D.c[G]!==c?.5:.9;g.font='700 '+Math.max(12,20*s)+'px Cinzel,serif';g.fillStyle='#ffc93c';if(c[4]>=0)g.fillText(t,x,y-q+24*s)}
   else if(!dim&&q>(w<600?11:24)){g.globalAlpha=1;const z=Math.max(11,Math.min(20,q/5));g.font='700 '+z+'px '+FN;const W=t.split(' ');let L=[''];W.forEach(v=>{const n=L.length-1;if(L[n]&&g.measureText(L[n]+' '+v).width>q*1.7)L.push(v);else L[n]+=(L[n]?' ':'')+v});const ww=Math.max(...L.map(v=>g.measureText(v).width))/2+3,hh=L.length*z*.6+2;if(CB.some(b=>Math.abs(b[0]-x)<b[2]+ww&&Math.abs(b[1]-y)<b[3]+hh))return;CB.push([x,y,ww,hh]);L.forEach((v,k)=>{const yy=y+(k-(L.length-1)/2)*z*1.15;g.strokeStyle='#16181d';g.lineWidth=5;g.strokeText(v,x,yy);g.fillStyle='#ffc93c';g.fillText(v,x,yy)})}});
  g.globalAlpha=1})}
 /* Tanlangan qahramon: xarita ustida kartasi, pastda aloqalari. pl, pb: karta egallagan joy (chapdan, pastdan) */
 const qCard=(Q,e,x)=>`<div class="xh"><b>${esc(e.n)}</b>${x?'<button type="button" data-x="cls" aria-label="Kartani yopish">✕</button>':''}</div><div class="xb2">${qImg(e,320)}<div><p>${esc(e.x)}</p></div></div>${qFacts(Q,e)}`;
 /* hov: sichqoncha ism ustida turibdi, xarita joyidan siljimaydi, karta esa ismni yopmaydigan tomonga o'tadi */
-function xmSel(i,fly,hov){XM.sel=i;const box=qe('xm-i'),K=qe('xm-k');qe('xm').classList.toggle('sel',i>=0);K.hidden=i<0;XM.pl=XM.pb=0;xmSize();if(i<0){box.innerHTML=K.innerHTML='';xmDraw();return}const e=XM.Q.q[i],R=xmRel(i),p=XM.D.p;
+function xmSel(i,fly,hov){XM.sel=i;XM.hov=!!hov&&i>=0;const box=qe('xm-i'),K=qe('xm-k');qe('xm').classList.toggle('sel',i>=0);K.hidden=i<0;XM.pl=XM.pb=0;xmSize();if(i<0){box.innerHTML=K.innerHTML='';xmDraw();return}const e=XM.Q.q[i],R=xmRel(i),p=XM.D.p;
  K.innerHTML=`${qCard(XM.Q,e,1)}<a class="btn gh" href="${qHref(e)}">To'liq sahifasi</a>`;K.scrollTop=0;
+ if(hov){if(box.firstChild)box.innerHTML='';xmSide(K,i);xmDraw();return}
  box.innerHTML=R.length?`<p><b>${esc(e.n)}</b> <small>${R.length} ta aloqa</small></p><div class="xr">${R.map(([j,k,t])=>`<button type="button" data-i="${j}"${k===2?' class="e"':''}>${esc(XM.Q.q[j].n)} <small>${esc(t)}</small></button>`).join('')}</div>`:'';
- if(hov){xmSide(K,i);xmDraw();return}K.classList.remove('alt');
+ K.classList.remove('alt');
  if(XM.w<680)XM.pb=K.offsetHeight+8;else XM.pl=K.offsetWidth+10;
  if(fly){const d=a=>Math.hypot(p[a][0]-p[i][0],p[a][1]-p[i][1]),L=R.length?R.map(x=>x[0]):p.map((_,j)=>j).filter(j=>j!==i&&XM.g[j]===XM.g[i]);xmFit([i,...L.sort((a,b)=>d(a)-d(b)).slice(0,8)]);if(XM.s<.45){XM.s=.45;XM.x=p[i][0]-XM.pl/2/XM.s;XM.y=p[i][1]+XM.pb/2/XM.s}}
  /* karta tanlangan ismni yopib qo'ymasin */
  const v=XM.W[i]*XM.s/2+16,x=(p[i][0]-XM.x)*XM.s+XM.w/2,y=(p[i][1]-XM.y)*XM.s+XM.h/2,b=XM.h-XM.pb-21*XM.s-14;if(x<XM.pl+v)XM.x-=(XM.pl+v-x)/XM.s;if(XM.pb&&y>b)XM.y+=(y-b)/XM.s;xmDraw()}
+/* bosilgan ism: aloqalar ro'yxati ham chiqadi, karta esa sichqoncha ketganda ham ochiq qoladi */
+function xmPin(i){const s=[XM.x,XM.y,XM.s],a=qe('xm-k').classList.contains('alt');xmSel(i);[XM.x,XM.y,XM.s]=s;qe('xm-k').classList.toggle('alt',a);xmSide(qe('xm-k'),i);xmDraw()}
 function xmSide(K,i){const p=XM.D.p[i],v=XM.W[i]*XM.s/2+12,q=21*XM.s+12,x=(p[0]-XM.x)*XM.s+XM.w/2,y=(p[1]-XM.y)*XM.s+XM.h/2,hit=()=>{const l=K.offsetLeft,t=K.offsetTop;return x+v>l&&x-v<l+K.offsetWidth&&y+q>t&&y-q<t+K.offsetHeight};if(hit()){K.classList.toggle('alt');if(hit())K.classList.toggle('alt')}}
 const xmZoom=(f,x=XM.w/2,y=XM.h/2)=>{const n=Math.max(.04,Math.min(2.2,XM.s*f)),k=1/XM.s-1/n;XM.x+=(x-XM.w/2)*k;XM.y+=(y-XM.h/2)*k;XM.s=n;xmDraw()};
 function xmInit(){const c=XM.c=qe('xm-c'),Q=XM.Q,P=XM.D.p,K=QK,$=i=>document.getElementById(i+'-'+K);XM.N=Q.q.map(e=>e.n.replace(/ \(.*/,''));XM.W=XM.N.map(t=>Math.max(64,t.length*9.2+30));
@@ -1658,12 +1665,14 @@ function xmInit(){const c=XM.c=qe('xm-c'),Q=XM.Q,P=XM.D.p,K=QK,$=i=>document.get
  /* n nuqtadagi ism; px: ism atrofida kamida shuncha joy ham hisobga olinadi */
  const hitAt=(n,px)=>{const x=(n[0]-XM.w/2)/XM.s+XM.x,y=(n[1]-XM.h/2)/XM.s+XM.y,pad=Math.max(0,(px-21*XM.s)/XM.s);let b=-1,bd=1e9;P.forEach((p,i)=>{const dx=Math.abs(p[0]-x)-XM.W[i]/2-pad,dy=Math.abs(p[1]-y)-21-pad;if(dx<0&&dy<0){const d=Math.hypot(p[0]-x,p[1]-y);if(d<bd){bd=d;b=i}}});return b};
  /* sichqoncha ism ustiga borsa, bosmasdan karta ochiladi; qisqa kutish yo'l-yo'lakay o'tilgan ismlarni o'tkazib yuboradi */
- let hv=-1,ht=0;c.addEventListener('pointermove',e=>{if(e.pointerType==='touch'||e.buttons||T.size)return;const b=hitAt(at(e),4);if(b===hv)return;hv=b;c.style.cursor=b<0?'':'pointer';clearTimeout(ht);if(b>=0&&b!==XM.sel)ht=setTimeout(()=>{if(!T.size&&XM.c===c)xmSel(b,0,1)},90)});
- c.addEventListener('pointerleave',()=>{hv=-1;clearTimeout(ht)});
- c.addEventListener('pointerdown',e=>{clearTimeout(ht);c.setPointerCapture(e.pointerId);T.set(e.pointerId,at(e));if(T.size===1)mv=0;XM.act=1});
+ let hv=-1,ht=0,hc=0;const shut=ms=>{clearTimeout(hc);hc=setTimeout(()=>{if(XM.c===c&&XM.hov)xmSel(-1)},ms)};
+ c.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;if(!e.buttons)T.delete(e.pointerId);if(e.buttons||T.size)return;const b=hitAt(at(e),4);if(b===hv)return;hv=b;c.style.cursor=b<0?'':'pointer';clearTimeout(ht);clearTimeout(hc);if(b<0)shut(900);else if(b!==XM.sel)ht=setTimeout(()=>{if(!T.size&&XM.c===c)xmSel(b,0,1)},90)});
+ /* sichqoncha xaritadan chiqsa karta yopiladi, kartaning o'ziga o'tsa ochiq turadi */
+ c.addEventListener('pointerleave',()=>{hv=-1;clearTimeout(ht);shut(400)});$('xm-k').addEventListener('pointerenter',()=>clearTimeout(hc));$('xm-k').addEventListener('pointerleave',()=>shut(400));
+ c.addEventListener('pointerdown',e=>{if(e.button)return;clearTimeout(ht);clearTimeout(hc);c.setPointerCapture(e.pointerId);T.set(e.pointerId,at(e));if(T.size===1)mv=0;XM.act=1});
  c.addEventListener('pointermove',e=>{const o=T.get(e.pointerId);if(!o)return;const n=at(e);if(T.size===1){const dx=n[0]-o[0],dy=n[1]-o[1];mv+=Math.abs(dx)+Math.abs(dy);if(mv>6){XM.x-=dx/XM.s;XM.y-=dy/XM.s;xmDraw()}T.set(e.pointerId,n)}else{const q=[...T.entries()].find(x=>x[0]!==e.pointerId)[1],a=Math.hypot(o[0]-q[0],o[1]-q[1]),b=Math.hypot(n[0]-q[0],n[1]-q[1]);mv=99;T.set(e.pointerId,n);XM.x-=(n[0]-o[0])/2/XM.s;XM.y-=(n[1]-o[1])/2/XM.s;if(a>5)xmZoom(b/a,(n[0]+q[0])/2,(n[1]+q[1])/2)}});
  const up=e=>{const o=T.get(e.pointerId);T.delete(e.pointerId);if(!o||e.type!=='pointerup'||mv>6||T.size)return;const x=(o[0]-XM.w/2)/XM.s+XM.x,y=(o[1]-XM.h/2)/XM.s+XM.y;if(XM.s<.2){const k=XM.D.c.find(k=>Math.hypot(k[1]-x,k[2]-y)<k[3]);if(k){XM.x=k[1];XM.y=k[2];XM.s=Math.max(.32,Math.min(1,Math.min(XM.w,XM.h)/(k[3]*2)));XM.sel>=0?xmSel(-1):xmDraw()}return}
-  const m=e.pointerType!=='touch',b=hitAt(o,m?4:18);clearTimeout(ht);hv=b;if(!m)xmSel(b===XM.sel?-1:b);else if(b<0||b!==XM.sel)xmSel(b,0,1)};
+  const m=e.pointerType!=='touch',b=hitAt(o,m?4:18);clearTimeout(ht);hv=b;if(!m)xmSel(b===XM.sel?-1:b);else if(b<0)xmSel(-1);else xmPin(b)};
  c.addEventListener('pointerup',up);c.addEventListener('pointercancel',up);
  c.addEventListener('wheel',e=>{if(!XM.act&&!e.ctrlKey&&!$('xm').classList.contains('full'))return;e.preventDefault();const[x,y]=at(e);xmZoom(Math.exp(-Math.max(-60,Math.min(60,e.deltaY))*.004),x,y)},{passive:false});c.addEventListener('mouseleave',()=>{if(!T.size)XM.act=0});
  const full=f=>{$('xm').classList.toggle('full',f);document.body.style.overflow=$('xm').classList.contains('full')?'hidden':'';xmSize();xmDraw()};
