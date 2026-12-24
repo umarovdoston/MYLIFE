@@ -257,6 +257,9 @@ h4.wo{margin:0 0 8px;font-size:17px;color:var(--fire)}
 .arcg small{display:block;color:#ffc93c;font-weight:600;font-size:14px}.arcg b{display:block;font:700 18px/1.25 Cinzel,serif;margin:4px 0}.arcg span{color:var(--mute);font-size:14px}
 .arcm{max-width:78ch;font-size:18px;line-height:1.7}.arcx{max-width:78ch}.arcx h4{margin:20px 0 4px;color:#ffc93c}.arcx p{margin:0;line-height:1.7}
 .arct .row b{display:block;margin-bottom:3px;font-size:17px}.arct .row{line-height:1.6}.tl .go{color:#ffc93c;font-weight:600;white-space:nowrap}
+.opi{display:block;border-radius:10px;background:#0c0d10}.arch .opi{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;margin-bottom:10px}
+.arct .row.pic{grid-template-columns:120px minmax(0,1fr) 280px}.arct .opi{width:100%;aspect-ratio:16/9;object-fit:cover}
+@media(max-width:760px){.arct .row.pic{grid-template-columns:86px minmax(0,1fr)}.arct .opi{grid-column:1/-1}}
 .jump{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.jump button{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font:600 15px "Source Sans 3",sans-serif;cursor:pointer}.jump button:hover,.jump button:focus-visible{border-color:#ffc93c;outline:none}
 .fnav{display:flex;justify-content:space-between;gap:12px;margin-top:30px;flex-wrap:wrap}
 .fbtn{display:inline-block;margin-top:10px;background:var(--fire);color:#fff;border-radius:999px;padding:8px 16px;text-decoration:none;font-size:14px;font-weight:600}
@@ -1422,6 +1425,7 @@ document.querySelectorAll('.wbox').forEach(el=>{const k=el.dataset.w;
 
 /* One Piece arclari: #arc/<id> va dunyo xronologiyasi, ma'lumot op-arcs.json faylida */
 let OPD=null;
+const opImg=(u,t)=>u?`<img class="opi" src="${u}" alt="${esc(t).replaceAll('"','&quot;')}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:'';
 function opLoad(){return OPD||(OPD=fetch('op-arcs.json').then(r=>{if(!r.ok)throw r.status;return r.json()}).catch(e=>{OPD=null;throw e}))}
 function opTl(){const box=document.getElementById('op-tl');opLoad().then(D=>{const n=Object.fromEntries(D.arcs.map(a=>[a.id,a.t.split(':')[0]]));
  box.innerHTML=D.tl.map(([era,rows])=>`<h3 style="margin-top:26px">${esc(era)}</h3><div class="tl">${rows.map(([y,t,id,b])=>`<div class="row${b?' big':''}"><div class="yr">${esc(y)}</div><div>${esc(t)}${id?` <a class="go" href="#arc/${id}">${esc(n[id])} →</a>`:''}</div></div>`).join('')}</div>`).join('')}).catch(()=>{box.innerHTML='<p class="note">Yuklab bo\'lmadi, sahifani yangilang.</p>'})}
@@ -1432,9 +1436,9 @@ function arcShow(id){const box=document.getElementById('arc-body');box.innerHTML
  <p class="note">Joy: ${esc(a.w)}</p><p class="arcm">${esc(a.m)}</p>
  <div class="jump"><button type="button" data-j="x">Xronologiya</button><button type="button" data-j="o">Obrazlar</button><button type="button" data-j="t">Tahlil</button></div>
  <h3 id="arc-x" style="margin-top:26px">Xronologiya</h3><p class="note">${a.s.length} bosqich. Spoyler bor. Bob raqamlari taxminiy chegara, bir-ikki bobga farq qilishi mumkin.</p>
- <div class="tl arct">${a.s.map(([c,h,t])=>`<div class="row"><div class="yr">${esc(c)}<small>bob</small></div><div><b>${esc(h)}</b>${esc(t)}</div></div>`).join('')}</div>
+ <div class="tl arct">${a.s.map(([c,h,t,im])=>`<div class="row${im?' pic':''}"><div class="yr">${esc(c)}<small>bob</small></div><div><b>${esc(h)}</b>${esc(t)}</div>${opImg(im,h)}</div>`).join('')}</div>
  <h3>Arc yakunida</h3><p class="arcm">${esc(a.o)}</p>
- <h3 id="arc-o" style="margin-top:30px">Obrazlar</h3><div class="arch">${a.k.map(([n,d])=>`<div><b>${esc(n)}</b><p>${esc(d)}</p></div>`).join('')}</div>
+ <h3 id="arc-o" style="margin-top:30px">Obrazlar</h3><div class="arch">${a.k.map(([n,d,im])=>`<div>${opImg(im,n)}<b>${esc(n)}</b><p>${esc(d)}</p></div>`).join('')}</div>
  <h3 id="arc-t" style="margin-top:30px">Tahlil</h3><div class="arcx">${a.a.map(([h,t])=>`<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}</div>
  <h3 style="margin-top:30px">Hayotiy saboqlar</h3><ul class="diff">${a.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
  <div class="fnav">${pv?`<a class="fbtn" href="#arc/${pv.id}">← ${esc(pv.t.split(':')[0])}</a>`:'<span></span>'}${nx?`<a class="fbtn" href="#arc/${nx.id}">${esc(nx.t.split(':')[0])} →</a>`:''}</div>
