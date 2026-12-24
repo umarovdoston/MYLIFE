@@ -295,6 +295,10 @@ h4.wo{margin:0 0 8px;font-size:17px;color:var(--fire)}
 button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.btn{margin-top:12px}.qk{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mute)}.qk i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
 @media(max-width:700px){.qp{grid-template-columns:1fr}.qp .qi img{max-height:320px}.qg{grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:9px}}
 .arct .row b{display:block;margin-bottom:3px;font-size:17px}.arct .row{line-height:1.6}.tl .go{color:#ffc93c;font-weight:600;white-space:nowrap}
+.qy{list-style:none;margin:8px 0 0;padding:0;font-size:15px;line-height:1.4;display:grid;gap:4px}.qy li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;align-items:baseline}.qy i{font:700 12px/1.3 "Source Sans 3",sans-serif;text-align:center;border:1px solid var(--line);border-radius:6px;padding:2px 0;color:var(--mute)}.qy .f i,.qy .s i,.qy .a i{border-color:#ffc93c;color:#ffc93c}.qy a{text-decoration-color:#8a7330;text-underline-offset:3px}.qy small{color:var(--mute);font-size:14px}.qy .x{color:var(--mute)}.qy .x i{border-style:dashed}
+.qyw{font:inherit;font-size:16px;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);min-height:46px;max-width:100%;margin-top:8px}
+.kr{border-top:1px solid var(--line);padding:12px 0;display:grid;grid-template-columns:240px minmax(0,1fr);gap:4px 18px;line-height:1.5}.kr b a{text-underline-offset:3px}.kr .ql{margin-top:0}.kr p{margin:0;overflow-wrap:anywhere}.kr span{color:var(--mute)}@media(max-width:700px){.kr{grid-template-columns:1fr}.kr .ql a{font-size:14px;padding:5px 11px}}
+.fstep.hl{border-color:#ffc93c;box-shadow:0 0 0 2px #ffc93c}
 .opi{display:block;border-radius:10px;background:#0c0d10}.arch .opi{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;margin-bottom:10px}
 .opis{display:flex;gap:4px;margin-bottom:10px}.arch .opis .opi{flex:1 1 0;width:0;min-width:0;height:180px;aspect-ratio:auto;margin:0}
 .arct .row.pic{grid-template-columns:120px minmax(0,1fr) 280px}.arct .opi{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 25%}.arct figure{margin:0}.arct figure:not(:has(img)){display:none}.arct figcaption{font-size:12px;opacity:.65;margin-top:5px}
@@ -441,7 +445,9 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
   <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#lotr-olami">LOTR</a> / Xronologiya</div>
   <h2>LOTR olami xronologiyasi</h2>
   <p>Dunyo yaratilishidan To'rtinchi davrgacha: har bir muhim yilda nima bo'lgani. Davrni tanlang yoki yil, ism, joy bo'yicha qidiring. Spoyler bor.</p>
+  <p>Har bir voqea ostida u qaysi film yoki serialning qayerida ko'rsatilgani va qaysi kitobning qaysi bobida yozilgani turibdi. Film havolasini bossangiz, o'sha sahna tavsifi ochiladi. “Boshida”, “o'rtasida” degani taxminiy joyi.</p>
   <input class="bsearch" id="xq" type="search" aria-label="Xronologiyadan qidirish" placeholder="Qidirish: 2941, Galadriel, Gondolin...">
+  <select class="qyw" id="xw" aria-label="Qayerda ko'rsatilgani bo'yicha tanlash" hidden><option value="">Qayerda ko'rsatilgan: hammasi</option><option value="film/lotr-1">Uzuklar hukmdori 1: Uzuk birodarligi</option><option value="film/lotr-2">Uzuklar hukmdori 2: Ikki qal'a</option><option value="film/lotr-3">Uzuklar hukmdori 3: Qirolning qaytishi</option><option value="film/hobbit-1">Hobbit 1: Kutilmagan sayohat</option><option value="film/hobbit-2">Hobbit 2: Smaug vayronasi</option><option value="film/hobbit-3">Hobbit 3: Besh qo'shin jangi</option><option value="film/rohirrim">Rohirrimlar urushi</option><option value="film/rop-1">Qudrat uzuklari, 1-mavsum</option><option value="film/rop-2">Qudrat uzuklari, 2-mavsum</option><option value="film/rop-3">Qudrat uzuklari, 3-mavsum</option><option value="x">Faqat kitobda, ekranda yo'q</option></select>
   <div class="bchips" id="xch"></div>
   <div id="xbox"><p class="note">Yuklanmoqda...</p></div>
   <p class="note" style="margin-top:22px">Sanalar kitoblar bo'yicha: film va seriallarda ayrim voqealar qisqartirilgan yoki o'rni almashgan. Birinchi davr sanalari Tolkien qoralamalarida bir necha yilga farq qiladi. Manbalar: saytdagi <a href="#lotr-bilim">Bilimlar</a> bo'limi, <a href="https://tolkiengateway.net/wiki/Portal:Timeline" target="_blank" rel="noopener">Tolkien Gateway</a>, <a href="https://www.encyclopedia-of-arda.com/" target="_blank" rel="noopener">Encyclopedia of Arda</a>, <a href="https://valarguild.org/tolkien/encyc/events/timeline/Third_Age.htm" target="_blank" rel="noopener">Valar Guild</a>. Rasmlar: film va serial kadrlari. Birinchi davr ekranga chiqmagan, shuning uchun u yerda rassomlar asarlari turibdi, muallifi rasm ostida yozilgan.</p>
@@ -747,7 +753,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
  <div class="in">
   <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#mcu-olami">Marvel</a> / Xronologiya</div>
   <h2>MCU xronologiyasi</h2>
-  <p>Voqealar olam ichidagi vaqt bo'yicha, Marvel rasmiy vaqt jadvaliga ko'ra: film chiqqan yili bilan bir xil bo'lmasligi mumkin. Spoyler bor. Batafsil: <a href="#mcu-bilim">Bilimlar</a>.</p>
+  <p>Voqealar olam ichidagi vaqt bo'yicha, Marvel rasmiy vaqt jadvaliga ko'ra: film chiqqan yili bilan bir xil bo'lmasligi mumkin. Har bir voqea ostida uni filmning qaysi sahnalarida ko'rish mumkinligi yozilgan. Spoyler bor. Batafsil: <a href="#mcu-bilim">Bilimlar</a>.</p>
   <div class="tl" id="mcu-tl"></div>
  </div>
 </section>
@@ -817,7 +823,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
  <div class="in">
   <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#op-olami">One Piece</a> / Xronologiya</div>
   <h2>One Piece xronologiyasi</h2>
-  <p class="note">Dunyo tarixi eng qadimgi davrdan 1202-bobgacha. "Yil oldin" hozirgi vaqtdan (ikki yillik tanaffusdan keyin) sanaladi, "~" belgisi taxminiy degani. Spoyler bor.</p>
+  <p class="note">Dunyo tarixi eng qadimgi davrdan 1202-bobgacha. "Yil oldin" hozirgi vaqtdan (ikki yillik tanaffusdan keyin) sanaladi, "~" belgisi taxminiy degani. Har bir voqea ostida manga boblari va anime qismlari yozilgan; anime qismlari boblarga solishtirib topilgan, bir-ikki qismga farq qilishi mumkin. Spoyler bor.</p>
   <div id="op-tl"><p class="note">Yuklanmoqda...</p></div>
  </div>
 </section>
@@ -911,7 +917,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
  <div class="in">
   <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#re-olami">Resident Evil</a> / Xronologiya</div>
   <h2>Resident Evil xronologiyasi</h2>
-  <p>O'yinlar va CG filmlar olamidagi voqealar tartibi.</p>
+  <p>O'yinlar va CG filmlar olamidagi voqealar tartibi. Har bir voqea ostida u qaysi o'yin, film yoki serialda borligi yozilgan.</p>
   <div class="tl" id="re-tl"></div>
  </div>
 </section>
@@ -1006,7 +1012,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
  <div class="in">
   <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#sw-olami">Star Wars</a> / Xronologiya</div>
   <h2>Galaktika xronologiyasi</h2>
-  <p>Yillar "Yavin jangi"dan oldin (YJO) va keyin (YJK) hisoblanadi: bu birinchi filmdagi O'lim yulduzi portlagan jang.</p>
+  <p>Yillar "Yavin jangi"dan oldin (YJO) va keyin (YJK) hisoblanadi: bu birinchi filmdagi O'lim yulduzi portlagan jang. Har bir voqea ostida uni qaysi film, serial yoki kitobning qayerida topish mumkinligi yozilgan.</p>
   <div class="tl" id="sw-tl"></div>
  </div>
 </section>
@@ -1230,7 +1236,7 @@ document.getElementById('franchises').innerHTML=FR.map(f=>`<section class="band 
 document.getElementById('arch').innerHTML=ARCH.map(([a,b])=>`<div><b>${esc(a)}</b><p>${esc(b)}</p></div>`).join('');
 /* Tashqi xaritalar og'ir: faqat o'z sahifasi ochiq turganda ishlaydi */
 const mapFr=h=>document.querySelectorAll('.mapfr iframe').forEach(f=>{if(f.closest('.view').id===h){if(!f.hasAttribute('src'))f.src=f.dataset.src}else if(f.hasAttribute('src')){const n=f.cloneNode();n.removeAttribute('src');f.replaceWith(n)}});
-const route=()=>{let h=location.hash.slice(1),t=null,fid=null,qz='';if(h.startsWith('film/')){fid=h.slice(5);h='film';filmShow(fid)}else if(h.startsWith('arc/')){arcShow(h.slice(4));h='arc'}else if(h==='op-xron')opTl();else if(h.startsWith('qah/')){qz=h.split('/').length>2?h.split('/')[1]:'op';qahShow(h.slice(4));h='qah'}else if(qKey(h.split('/')[0])){const[v,f]=h.split('/');qSet(qKey(v));qhSet(f);h=v;if(v==='op-obraz')opObr();else{qhShow();xmShow();if(v==='obrazlar')xLoad()}}else if(h==='xronologiya')xLoad();picLoad(h);blShow(h);mapFr(h);const el=h&&document.getElementById(h);
+const route=()=>{let h=location.hash.slice(1),t=null,fid=null,qz='';if(h.startsWith('film/')){let st;[,fid,st]=h.split('/');h='film';filmShow(fid,+st)}else if(h.startsWith('arc/')){arcShow(h.slice(4));h='arc'}else if(h==='op-xron')opTl();else if(h.startsWith('qah/')){qz=h.split('/').length>2?h.split('/')[1]:'op';qahShow(h.slice(4));h='qah'}else if(qKey(h.split('/')[0])){const[v,f]=h.split('/');qSet(qKey(v));qhSet(f);h=v;if(v==='op-obraz')opObr();else{qhShow();xmShow();if(v==='obrazlar')xLoad()}}else if(h==='xronologiya')xLoad();picLoad(h);qyShow(h);blShow(h);mapFr(h);const el=h&&document.getElementById(h);
  if(el&&!el.classList.contains('view')){const v=el.closest('.view');if(v){t=el;h=v.id}}
  if(!document.querySelector('.view#'+CSS.escape(h||'x')))h='bosh';
  document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id===h));
@@ -1240,21 +1246,27 @@ const route=()=>{let h=location.hash.slice(1),t=null,fid=null,qz='';if(h.startsW
  document.querySelectorAll('#menu a').forEach(a=>{const on=a.getAttribute('href')==='#'+top;a.classList.toggle('on',on);if(on){const n=a.parentElement;n.scrollLeft=a.offsetLeft-n.offsetLeft-16}});
  const go=()=>t?t.scrollIntoView():scrollTo(0,0);go();requestAnimationFrame(go)};
 
+/* Voqeani qayerda ko'rish yoki o'qish mumkin: qayerda.json, qator = [[tur, yozuv, havola, izoh], ...] */
+let QYD=null;const QYT={f:'Film',s:'Serial',b:'Kitob',m:'Manga',a:'Anime',g:"O'yin",x:"Yo'q"};
+const qyLoad=()=>QYD||(QYD=fetch('qayerda.json').then(r=>{if(!r.ok)throw r.status;return r.json()}).catch(()=>{QYD=null;return null}));
+const qyH=a=>a?`<ul class="qy">${a.map(([k,t,h,n])=>`<li class="${k}"><i>${QYT[k]}</i><span>${h?`<a href="#${h}">${esc(t)}</a>`:esc(t)}${n?` <small>(${esc(n)})</small>`:''}</span></li>`).join('')}</ul>`:'';
+/* Star Wars, Marvel va Resident Evil xronologiyalari sahifaga oldindan yozilgan, belgilar keyin qo'shiladi */
+function qyShow(h){const k=h.endsWith('-xron')&&h.slice(0,-5),box=k&&k!=='op'&&document.getElementById(k+'-tl');if(!box||box.dataset.qy)return;box.dataset.qy=1;qyLoad().then(Q=>{if(!Q){delete box.dataset.qy;return}[...box.children].forEach((r,i)=>r.children[1].insertAdjacentHTML('beforeend',qyH(Q[k][i])))})}
 /* LOTR olami xronologiyasi va obrazlari, ma'lumot lotr-xron.json faylida */
 let XR=null,xCur=0;
-const xRows=a=>a.map(([y,t,d,im,b,by])=>`<div class="row${b?' big':''}${im?' pic':''}"><div class="yr">${esc(y)}</div><div><b>${esc(t)}</b>${esc(d)}</div>${by?`<figure>${opImg(wkS(im),t)}<figcaption>Rassom: ${esc(by)}</figcaption></figure>`:opImg(wkS(im),t)}</div>`).join('');
-const xRender=()=>{if(!XR)return;const q=norm(document.getElementById('xq').value.trim()),box=document.getElementById('xbox');
- document.querySelectorAll('#xch button').forEach((b,i)=>b.classList.toggle('on',!q&&i===xCur));
- if(q){const w=q.split(/\s+/),L=XR.eras.flatMap(e=>e.a.filter(r=>{const s=norm(r[0]+' '+r[1]+' '+r[2]);return w.every(x=>s.includes(x))}));
+const xRows=a=>a.map(([y,t,d,im,b,by,q])=>`<div class="row${b?' big':''}${im?' pic':''}"><div class="yr">${esc(y)}</div><div><b>${esc(t)}</b>${esc(d)}${qyH(q)}</div>${by?`<figure>${opImg(wkS(im),t)}<figcaption>Rassom: ${esc(by)}</figcaption></figure>`:opImg(wkS(im),t)}</div>`).join('');
+const xRender=()=>{if(!XR)return;const q=norm(document.getElementById('xq').value.trim()),v=document.getElementById('xw').value,box=document.getElementById('xbox');
+ document.querySelectorAll('#xch button').forEach((b,i)=>b.classList.toggle('on',!q&&!v&&i===xCur));
+ if(q||v){const w=q.split(/\s+/),L=XR.eras.flatMap(e=>e.a.filter(r=>{const s=norm(r[0]+' '+r[1]+' '+r[2]);return w.every(x=>s.includes(x))&&(!v||(r[6]||[]).some(x=>v==='x'?x[0]==='x':x[2].startsWith(v)))}));
   box.innerHTML=`<p class="note">${L.length?L.length+' ta voqea topildi':'Hech narsa topilmadi.'}</p><div class="tl arct">${xRows(L)}</div>`;return}
  const e=XR.eras[xCur],pv=XR.eras[xCur-1],nx=XR.eras[xCur+1];
  box.innerHTML=`<h3 style="margin-top:22px">${esc(e.t)}</h3><p>${esc(e.d)}</p><p class="note">${e.a.length} ta voqea</p><div class="tl arct">${xRows(e.a)}</div><div class="fnav">${pv?`<button type="button" class="fbtn" data-x="${xCur-1}">← ${esc(pv.t)}</button>`:'<span></span>'}${nx?`<button type="button" class="fbtn" data-x="${xCur+1}">${esc(nx.t)} →</button>`:''}</div>`};
-const xLoad=()=>{if(XR)return;fetch('lotr-xron.json').then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{if(XR)return;XR=d;
+const xLoad=()=>{if(XR)return;Promise.all([fetch('lotr-xron.json').then(r=>{if(!r.ok)throw r.status;return r.json()}),qyLoad()]).then(([d,Q])=>{if(XR)return;XR=d;if(Q)d.eras.forEach(e=>e.a.forEach((r,i)=>r[6]=Q.lotr[e.id][i]));document.getElementById('xw').hidden=!Q;
  document.getElementById('xch').innerHTML=d.eras.map((e,i)=>`<button type="button" data-x="${i}">${esc(e.t)} <small>(${e.a.length})</small></button>`).join('');xRender();
  document.getElementById('xchars').innerHTML=d.chars.map(([g,L])=>`<h3 style="margin-top:26px">${esc(g)}</h3><div class="arch">${L.map(([n,t,y,im])=>`<div>${opImg(wkS(im),n)}<b>${esc(n)}</b><span class="fmeta" style="display:block">${esc(y)}</span><p>${esc(t)}</p></div>`).join('')}</div>`).join('')
 }).catch(()=>{['xbox','xchars'].forEach(i=>document.getElementById(i).innerHTML='<p class="note">Yuklab bo\'lmadi, sahifani yangilang.</p>')})};
-document.getElementById('xronologiya').addEventListener('click',e=>{const b=e.target.closest('button[data-x]');if(!b)return;xCur=+b.dataset.x;document.getElementById('xq').value='';xRender();if(b.classList.contains('fbtn'))document.getElementById('xch').scrollIntoView()});
-document.getElementById('xq').addEventListener('input',xRender);
+document.getElementById('xronologiya').addEventListener('click',e=>{const b=e.target.closest('button[data-x]');if(!b)return;xCur=+b.dataset.x;document.getElementById('xq').value=document.getElementById('xw').value='';xRender();if(b.classList.contains('fbtn'))document.getElementById('xch').scrollIntoView()});
+document.getElementById('xq').addEventListener('input',xRender);document.getElementById('xw').addEventListener('change',xRender);
 
 let BIL=null,bCur='arda';
 const bRender=()=>{const q=document.getElementById('bq').value.trim().toLowerCase(),box=document.getElementById('barts');if(!BIL)return;
@@ -1576,7 +1588,7 @@ document.querySelectorAll('.wbox').forEach(el=>{const k=el.dataset.w;
 /* Xronologiya va obrazlar rasmlari: rasmlar.json = {konteyner id: [[matndagi kalit so'z, rasm], ...]} */
 let PICS=null;const PICV={'sw-xron':['sw-tl'],'sw-obraz':['sw-arch'],'re-xron':['re-tl'],'re-obraz':['re-chars','re-arch'],'mcu-xron':['mcu-tl'],'mcu-obraz':['mcu-chars','mcu-arch'],obrazlar:['arch']};
 function picLoad(h){const ids=PICV[h];if(!ids)return;(PICS||(PICS=fetch('rasmlar.json').then(r=>{if(!r.ok)throw r.status;return r.json()}))).then(P=>ids.forEach(id=>{const box=document.getElementById(id),L=P[id];if(!box||!L||box.dataset.pic)return;box.dataset.pic=1;const tl=box.classList.contains('tl');if(tl)box.classList.add('arct');
- [...box.children].forEach(c=>{if(c.querySelector('img'))return;const b=c.querySelector('b'),s=tl?c.textContent:b?b.textContent:'',m=L.find(([k])=>s.includes(k));if(!m)return;if(tl)c.classList.add('pic');c.insertAdjacentHTML(tl?'beforeend':'afterbegin',opImg(wkS(m[1]),b?b.textContent:m[0]))})})).catch(()=>{PICS=null})}
+ [...box.children].forEach(c=>{if(c.querySelector('img'))return;const b=c.querySelector('b'),s=tl?c.children[0].textContent+c.children[1].firstChild.textContent:b?b.textContent:'',m=L.find(([k])=>s.includes(k));if(!m)return;if(tl)c.classList.add('pic');c.insertAdjacentHTML(tl?'beforeend':'afterbegin',opImg(wkS(m[1]),b?b.textContent:m[0]))})})).catch(()=>{PICS=null})}
 /* One Piece arclari: #arc/<id> va dunyo xronologiyasi, ma'lumot op-arcs.json faylida */
 let OPD=null;
 /* Fandom rasmining kichraytirilgan nusxasi: sahifa yengil ochilishi uchun */
@@ -1643,7 +1655,7 @@ function xmDraw(){if(XM.raf)return;const M=XM;XM.raf=requestAnimationFrame(()=>{
   else if(!dim&&q>(w<600?11:24)){g.globalAlpha=1;const z=Math.max(11,Math.min(20,q/5));g.font='700 '+z+'px '+FN;const W=t.split(' ');let L=[''];W.forEach(v=>{const n=L.length-1;if(L[n]&&g.measureText(L[n]+' '+v).width>q*1.7)L.push(v);else L[n]+=(L[n]?' ':'')+v});const ww=Math.max(...L.map(v=>g.measureText(v).width))/2+3,hh=L.length*z*.6+2;if(CB.some(b=>Math.abs(b[0]-x)<b[2]+ww&&Math.abs(b[1]-y)<b[3]+hh))return;CB.push([x,y,ww,hh]);L.forEach((v,k)=>{const yy=y+(k-(L.length-1)/2)*z*1.15;g.strokeStyle='#16181d';g.lineWidth=5;g.strokeText(v,x,yy);g.fillStyle='#ffc93c';g.fillText(v,x,yy)})}});
  g.globalAlpha=1})}
 /* Tanlangan qahramon: xarita ustida kartasi, pastda aloqalari. pl, pb: karta egallagan joy (chapdan, pastdan) */
-const qCard=(Q,e,x)=>`<div class="xh"><b>${esc(e.n)}</b>${x?'<button type="button" data-x="cls" aria-label="Kartani yopish">✕</button>':''}</div><div class="xb2">${qImg(e,320)}<div><p>${esc(e.x)}</p></div></div>${qFacts(Q,e)}`;
+const qCard=(Q,e,x)=>`<div class="xh"><b>${esc(e.n)}</b>${x?'<button type="button" data-x="cls" aria-label="Kartani yopish">✕</button>':''}</div><div class="xb2">${qImg(e,320)}<div><p>${esc(e.x)}</p></div></div>${qFacts(Q,e,1)}`;
 /* hov: sichqoncha ism ustida turibdi, xarita joyidan siljimaydi, karta esa ismni yopmaydigan tomonga o'tadi */
 function xmSel(i,fly,hov){XM.sel=i;XM.hov=!!hov&&i>=0;const box=qe('xm-i'),K=qe('xm-k');qe('xm').classList.toggle('sel',i>=0);K.hidden=i<0;XM.pl=XM.pb=0;xmSize();if(i<0){K.innerHTML='';/* karta o'zi yopilsa, aloqalar ro'yxati o'qish uchun qoladi */if(!hov)box.innerHTML='';xmDraw();return}const e=XM.Q.q[i],R=xmRel(i),p=XM.D.p;
  K.innerHTML=`${qCard(XM.Q,e,1)}<a class="btn gh" href="${qHref(e)}">To'liq sahifasi</a>`;K.scrollTop=0;
@@ -1689,16 +1701,44 @@ document.addEventListener('pointerover',e=>{if(e.pointerType==='touch')return;co
  if(!pop){pop=document.createElement('div');pop.className='xk qp fl';document.body.append(pop)}pop.innerHTML=qCard(Q,Q.q[i]);pop.hidden=false;const b=a.getBoundingClientRect(),w=pop.offsetWidth,t=pop.offsetHeight;pop.style.left=Math.max(8,b.right+12+w<innerWidth?b.right+12:b.left-12-w)+'px';pop.style.top=Math.max(8,Math.min(innerHeight-t-8,b.top+b.height/2-t/2))+'px'})});
 addEventListener('hashchange',hide);addEventListener('scroll',hide,{passive:true})}
 const QAH={};
-function qahLoad(k=QK){const C=QC[k];return QAH[k]||(QAH[k]=Promise.all([fetch(k+'-qah.json').then(r=>{if(!r.ok)throw r.status;return r.json()}),k==='op'?opLoad():{arcs:[]}]).then(([D,A])=>{D.arcs=A.arcs;D.by={};D.fl=D.fl||A.arcs.map(a=>[a.id,a.t.split(':')[0],'arc/'+a.id,a.qn]);D.at=Object.fromEntries(D.fl.map(a=>[a[0],a[1]]));
+function qahLoad(k=QK){const C=QC[k];return QAH[k]||(QAH[k]=Promise.all([fetch(k+'-qah.json').then(r=>{if(!r.ok)throw r.status;return r.json()}),k==='op'?opLoad():{arcs:[]},fetch(k+'-korin.json').then(r=>{if(!r.ok)throw r.status;return r.json()}).catch(()=>null)]).then(([D,A,K])=>{D.arcs=A.arcs;D.kr=K;D.by={};D.fl=D.fl||A.arcs.map(a=>[a.id,a.t.split(':')[0],'arc/'+a.id,a.qn]);D.at=Object.fromEntries(D.fl.map(a=>[a[0],a[1]]));
  D.g=D.g.map(([w,t,n,s])=>({w,t,n,s,m:[]}));D.q.forEach((e,i)=>{D.by[e.s]=i;e.z=k;e.wk=D.wiki||'onepiece';e.f=e.f||{};e.fa=e.fl?e.fl.map(x=>D.fl[x][0]):[e.a];e.g=e.g.map(x=>Array.isArray(x)?[x[0],1]:[x,0]);e.g.forEach(([g])=>D.g[g].m.push(i));e.p=e.r[0].length*2+e.r[1].length+e.r[2].length+e.r[3].length;e.k=norm(e.n+' '+e.w+' '+(e.ac||''))});
  const o=(a,b)=>D.q[b].p-D.q[a].p;D.o=D.q.map((_,i)=>i).sort(o);D.g.forEach(g=>g.m.sort(o));D.q.forEach(e=>[1,2,3].forEach(k=>e.r[k].sort(o)));
  for(let i=IDX.length;i--;)if(IDX[i].h==='#'+C.v&&/^(Qahramon|Obraz)/.test(IDX[i].k))IDX.splice(i,1);
  D.o.forEach(i=>{const e=D.q[i];ad(e.n,'Qahramon · '+C.t,qHref(e),e.w)});return D}).catch(e=>{delete QAH[k];throw e}))}
 const qSrc=(e,w)=>e.i.startsWith('http')?e.i:'https://static.wikia.nocookie.net/'+e.wk+'/images/'+e.i+'/revision/latest/scale-to-width-down/'+w;
 const qImg=(e,w)=>`<span class="qi"><span aria-hidden="true" style="grid-area:1/1">${esc(e.n[0])}</span>${e.i?`<img src="${qSrc(e,w)}" alt="${esc(e.n).replaceAll('"','&quot;')}" loading="lazy" referrerpolicy="no-referrer" onerror="opErr(this)">`:''}</span>`;
+/* Qahramon qayerda ko'rinadi: <bo'lim>-korin.json. q[slug]: f [film, bosqichlar], e [serial, "mavsum:qismlar;..."], s qismi noma'lum serial, g o'yin, n boshqa asarlar soni,
+   b kitob boblari (bt: to'liq ro'yxat), c manga boblari, a anime qismlari */
+const krR=s=>s.split(',').map(x=>x.split('-').map(Number)).map(([a,b])=>[a,b||a]),krN=l=>l.reduce((s,[a,b])=>s+b-a+1,0),krS=l=>l.map(([a,b])=>a===b?a:a+'–'+b).join(', ');
+const krE=s=>{const L=s.split(';').map(x=>x.split(':'));return L.map(([m,q])=>(L.length>1||m!=='1'?m+'-mavsum: ':'')+krS(krR(q))+(/[,-]/.test(q)?'-qismlar':'-qism'))};
+const krB=c=>{const m=/^([LHQ])(?:(\d)\.)?(\d+)(?:-(\d+))?$/.exec(c),b=m&&(m[4]?`${m[3]}–${m[4]}`:m[3]);return!m?[c==='AK'||c==='RP'?'Silmarillion':c==='U'?'Tugallanmagan hikoyalar':'Uzuklar hukmdori, ilovalar',c==='AK'?'Akallabet':c==='RP'?"“Qudrat uzuklari va Uchinchi davr haqida”":c==='U'?'':c[1]+' ilova']:m[1]==='H'?['Hobbit',b]:m[1]==='Q'?['Silmarillion',b]:[['Uzuk birodarligi',"Ikki qal'a",'Qirolning qaytishi'][m[2]-1>>1],b,['I','II','III','IV','V','VI'][m[2]-1]]};
+const krBooks=b=>{const M=new Map();b.map(krB).forEach(([t,x,q])=>{if(!M.has(t))M.set(t,new Map());const o=M.get(t),k=q||(/^\d/.test(x)?'':'*');o.set(k,[...(o.get(k)||[]),x])});return[...M].map(([t,o])=>[t,[...o].map(([k,l])=>k==='*'?l.filter(Boolean).join(', '):(k?k+' qism, ':'')+l.join(', ')+(l.length>1||/–/.test(l[0])?'-boblar':'-bob')).filter(Boolean).join('; ')])};
+const krOf=(D,e)=>D.kr&&D.kr.q[e.s];
+/* Xaritadagi karta uchun qisqacha */
+function krShort(D,e){const r=krOf(D,e);if(!r)return[];const cut=(l,n)=>l.slice(0,n).join(', ')+(l.length>n?` va yana ${l.length-n} ta`:'');
+ if(e.z==='op'){const s=(x,u)=>{const l=krR(x),n=krN(l);return n===1?`${l[0][0]}-${u}`:n<=8||l.length<=3?krS(l):`${n} ta: ${l[0][0]}–${l[l.length-1][1]} oralig'ida`};return[['Mangada',r.c&&s(r.c,'bob')],['Animeda',r.a&&s(r.a,'qism')]]}
+ return[['Seriallari',cut([...(r.e||[]).map(([k,x])=>{const q=krR(x.split(';').map(v=>v.split(':')[1]).join(','));return esc(D.kr.t[k]||k)+(krN(q)<4||x.length<8?` (${krE(x).join('; ')})`:` (${krN(q)} ta qism)`)}),...(r.s||[]).map(esc)],3)],['Kitobda',r.b&&(L=>L.length>2?cut(L.map(x=>esc(x[0])),3):L.map(([t,x])=>esc(t+(x?': '+x:''))).join('<br>'))(krBooks(r.b))]]}
+/* Qahramon sahifasidagi to'liq ro'yxat */
+function krFull(D,e){const r=krOf(D,e);if(!r)return'';const row=(a,b)=>`<div class="kr"><b>${a}</b><div>${b}</div></div>`,p=t=>`<p>${t}</p>`;let H='',N=[];
+ if(e.z==='op'){const C=r.c?krR(r.c):[],A=r.a?krR(r.a):[],in_=(l,R)=>l.flatMap(([a,b])=>R.map(([x,y])=>[Math.max(a,x),Math.min(b,y)]).filter(([x,y])=>x<=y)),rg=s=>[...s.matchAll(/(\d+)(–)?(\d+|…)?/g)].map(m=>[+m[1],m[3]==='…'?1e9:+(m[3]||m[1])]);let left=A;
+  if(!C.length&&!A.length)return'';
+  D.arcs.forEach(a=>{const c=in_(C,rg(a.ch)),R=rg(a.ep),q=in_(A,R);left=left.flatMap(([x,y])=>{let o=[[x,y]];R.forEach(([u,v])=>{o=o.flatMap(([s,t])=>t<u||s>v?[[s,t]]:[[s,u-1],[v+1,t]].filter(([m,n])=>m<=n))});return o});
+   if(c.length||q.length)H+=row(`<a href="#arc/${a.id}">${esc(D.at[a.id])}</a>`,p('<span>Manga:</span> '+(c.length?krS(c)+(krN(c)>1?'-boblar':'-bob'):"yo'q"))+p('<span>Anime:</span> '+(q.length?krS(q)+(krN(q)>1?'-qismlar':'-qism'):"yo'q")))});
+  if(left.length)H+=row('Mangada yo\'q qismlar (filler)',p('<span>Anime:</span> '+krS(left)+(krN(left)>1?'-qismlar':'-qism')));
+  N.push(`Jami: mangada ${krN(C)} ta bob, animeda ${krN(A)} ta qism. Eslatma yoki xotira sahnasidagi ko'rinishlar ham kiradi. Manba: One Piece Wiki, har bir bob va qismning qahramonlar ro'yxati.`)}
+ else{let st=0;(r.f||[]).forEach(([id,s])=>{const h=(D.kr.h||{})[id]||[],f=D.fl.find(x=>x[0]===id);if(s.length)st=1;H+=row(`<a href="#film/${id}">${esc(f?f[1]:id)}</a>`,s.length?`<div class="ql">${s.map(n=>`<a href="#film/${id}/${n}">${n}. ${esc(h[n-1]||'')}</a>`).join('')}</div>`:p("<span>Filmda bor, sahifadagi voqealar tavsifida ismi tilga olinmagan</span>"))});
+  (r.e||[]).forEach(([k,x])=>{H+=row(esc(D.kr.t[k]||k),k==='rop'?`<div class="ql">${x.split(';').flatMap(v=>{const[m,q]=v.split(':');return krR(q).flatMap(([a,b])=>Array.from({length:b-a+1},(_,i)=>`<a href="#film/rop-${m}-${a+i}">${m}-mavsum, ${a+i}-qism</a>`))}).join('')}</div>`:p(krE(x).join('<br>')))});
+  (r.s||[]).forEach(x=>{H+=row(esc(x),p('<span>Serialda bor, qismlari manbada aniq yozilmagan</span>'))});
+  if(r.g)H+=row("O'yinlar",p(r.g.map(esc).join(', ')));
+  if(r.b)krBooks(r.b).forEach(([t,x])=>{H+=row(`<a href="#lotr-kitoblar">${esc(t)}</a> <small>kitob</small>`,p(esc(x)||'<span>Bobi aniq yozilmagan</span>'))});
+  if(st)N.push("Raqamli havolalar qahramon ismi tilga olingan sahnalarga olib boradi, u filmning boshqa joylarida ham ko'rinishi mumkin.");
+  if(r.b&&!r.bt)N.push("Kitob boblari wiki iqtiboslaridan olingan, ro'yxat to'liq bo'lmasligi mumkin.");
+  if(r.n)N.push(`Bundan tashqari, kitob, komiks va o'yinlarda ${r.n} marta qayd etilgan.`)}
+ return H?`<h3 style="margin-top:30px">Qayerda ko'rish va o'qish</h3>${N.length?`<p class="note">${N.join(' ')}</p>`:''}${H}`:''}
 /* Qahramon haqidagi faktlar va jamoalari: qahramon sahifasi va xaritadagi karta uchun */
-function qFacts(D,e){const f=e.f,arc=e.a?`<a href="#arc/${e.a}">${esc(D.at[e.a])}</a>`:'';
- const F=(e.z!=='op'?[[e.fl.length>1?'Filmlari':'Filmi',e.fl.map(x=>`<a href="#${D.fl[x][2]}">${esc(D.fl[x][1])}</a>`).join(', ')],['Rolda',e.ac&&esc(e.ac)],['Holati',f.x&&'vafot etgan']]:[['Ilk chiqishi',e.c?`${e.c}-bob, ${arc}`:"Qo'shimcha manba (ma'lumot kitobi yoki muallif javoblari)"],['Mevasi',f.d&&esc(f.d)],['Mukofoti',f.b&&esc(f.b)+' beli'],['Kelib chiqishi',f.o&&esc(f.o)],['Yoshi',f.a&&esc(f.a)],["Bo'yi",f.h&&esc(f.h)],["Tug'ilgan kuni",f.t&&esc(f.t)],['Holati',f.x&&'vafot etgan']]).filter(x=>x[1]);
+function qFacts(D,e,card){const f=e.f,arc=e.a?`<a href="#arc/${e.a}">${esc(D.at[e.a])}</a>`:'';
+ const F=(e.z!=='op'?[[e.fl.length>1?'Filmlari':'Filmi',e.fl.map(x=>`<a href="#${D.fl[x][2]}">${esc(D.fl[x][1])}</a>`).join(', ')],['Rolda',e.ac&&esc(e.ac)],['Holati',f.x&&'vafot etgan']]:[['Ilk chiqishi',e.c?`${e.c}-bob, ${arc}`:"Qo'shimcha manba (ma'lumot kitobi yoki muallif javoblari)"],['Mevasi',f.d&&esc(f.d)],['Mukofoti',f.b&&esc(f.b)+' beli'],['Kelib chiqishi',f.o&&esc(f.o)],['Yoshi',f.a&&esc(f.a)],["Bo'yi",f.h&&esc(f.h)],["Tug'ilgan kuni",f.t&&esc(f.t)],['Holati',f.x&&'vafot etgan']]).flatMap((x,i)=>i||!card?[x]:[x,...krShort(D,e)]).filter(x=>x[1]);
  return`<dl>${F.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl>${e.g.length?`<div class="ql">${e.g.map(([g,o])=>`<a href="#${QC[e.z].v}/g-${D.g[g].s}">${esc(D.g[g].t)}${o?' (sobiq)':''}</a>`).join('')}</div>`:''}`}
 const qTile=(e,t,x)=>`<a class="qt${x?' x':''}" href="${qHref(e)}">${qImg(e,200)}<b>${esc(e.n)}</b><small>${esc(t||'')}</small></a>`;
 function qhSet(f){if(!f)return;Object.assign(QHF,{g:'',a:'',n:48});qe('qh-q').value='';if(f.startsWith('g-'))QHF.g=f.slice(2);if(f.startsWith('a-'))QHF.a=f.slice(2);if(f.startsWith('x-'))XM.want=f.slice(2)}
@@ -1723,21 +1763,21 @@ function qahShow(h){const k=h.includes('/')?h.split('/')[0]:'op',id=h.split('/')
  const gt=i=>{const q=D.q[i];return (e.l||0)[i]||(q.g.length?D.g[q.g[0][0]].t:'')},A=D.arcs.flatMap(a=>a.k.filter(k=>(k[3]||[]).some(x=>x[0]===id)).map(k=>[a.id,D.at[a.id],k[1]]));
  box.innerHTML=`<div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#${C.hub}">${C.t}</a> / <a href="#${C.v}">Qahramonlar</a> / ${esc(e.n)}</div><h2>${esc(e.n)}</h2>${e.w?`<div class="fmeta">${esc(e.w)}</div>`:''}
  <div class="qp">${qImg(e,320)}<div><p class="arcm">${esc(e.x)}</p>${qFacts(D,e)}</div></div>
- ${qMap(D,e)}${sec('Oilasi va yaqinlari',e.r[0])}${sec("Do'stlari va ittifoqchilari",e.r[1].map(i=>[i,gt(i)]))}${sec("Raqiblari va jang qilganlari",e.r[2].map(i=>[i,gt(i)]),"Bir marta to'qnashganlar ham kiradi, keyin yarashganlar ham.")}${sec("Boshqa aloqador qahramonlar",e.r[3].map(i=>[i,gt(i)]))}
+ ${krFull(D,e)}${qMap(D,e)}${sec('Oilasi va yaqinlari',e.r[0])}${sec("Do'stlari va ittifoqchilari",e.r[1].map(i=>[i,gt(i)]))}${sec("Raqiblari va jang qilganlari",e.r[2].map(i=>[i,gt(i)]),"Bir marta to'qnashganlar ham kiradi, keyin yarashganlar ham.")}${sec("Boshqa aloqador qahramonlar",e.r[3].map(i=>[i,gt(i)]))}
  ${A.length?`<h3 style="margin-top:28px">Arclar bo'yicha tahlil</h3><div class="arcx">${A.map(([a,t,x])=>`<h4><a href="#arc/${a}">${esc(t)}</a></h4><p>${esc(x)}</p>`).join('')}</div>`:''}
  ${e.g.map(([g])=>[D.g[g],D.g[g].m.filter(i=>i!==me)]).filter(x=>x[1].length).slice(0,3).map(([g,m])=>`<h3 style="margin-top:28px">${esc(g.t)}: boshqa a'zolar</h3><div class="qg s">${m.slice(0,12).map(i=>qTile(D.q[i],(D.q[i].g.find(x=>D.g[x[0]]===g)||[])[1]?'sobiq':'')).join('')}</div>${m.length>12?`<a class="btn gh" href="#${C.v}/g-${g.s}">Hammasi: ${g.n} ta</a>`:''}`).join('')}
  ${k==='op'&&e.a?`<div class="pager"><a href="#op-obraz/a-${e.a}">${esc(D.at[e.a])} arcida ilk chiqqanlar</a><a href="#op-obraz">Barcha qahramonlar</a></div>`:`<div class="pager"><a href="#${C.v}">Barcha qahramonlar</a></div>`}`}).catch(()=>{box.innerHTML="<p class=\"note\">Yuklab bo'lmadi, sahifani yangilang.</p>"})}
 document.getElementById('qah-body').addEventListener('click',e=>{const b=e.target.closest('[data-all]');if(b){b.previousElementSibling.querySelectorAll('.x').forEach(x=>x.classList.remove('x'));b.remove()}});
-function opTl(){const box=document.getElementById('op-tl');opLoad().then(D=>{const n=Object.fromEntries(D.arcs.map(a=>[a.id,a.t.split(':')[0]]));
- box.innerHTML=D.tl.map(([era,rows])=>`<h3 style="margin-top:26px">${esc(era)}</h3><div class="tl arct">${rows.map(([y,t,id,b,im])=>`<div class="row${b?' big':''}${im?' pic':''}"><div class="yr">${esc(y)}</div><div>${esc(t)}${id?` <a class="go" href="#arc/${id}">${esc(n[id])} →</a>`:''}</div>${opImg(im,y)}</div>`).join('')}</div>`).join('')}).catch(()=>{box.innerHTML='<p class="note">Yuklab bo\'lmadi, sahifani yangilang.</p>'})}
-function arcShow(id){const box=document.getElementById('arc-body');box.innerHTML='<p class="note">Yuklanmoqda...</p>';opLoad().then(D=>{if(location.hash!=='#arc/'+id)return;const L=D.arcs,i=L.findIndex(a=>a.id===id),a=L[i];if(!a){box.innerHTML='<p class="note">Arc topilmadi. <a href="#op-manga">Barcha arclar</a></p>';return}const pv=L[i-1],nx=L[i+1];
+function opTl(){const box=document.getElementById('op-tl');Promise.all([opLoad(),qyLoad()]).then(([D,Q])=>{const n=Object.fromEntries(D.arcs.map(a=>[a.id,a.t.split(':')[0]]));
+ box.innerHTML=D.tl.map(([era,rows],k)=>`<h3 style="margin-top:26px">${esc(era)}</h3><div class="tl arct">${rows.map(([y,t,id,b,im],j)=>`<div class="row${b?' big':''}${im?' pic':''}"><div class="yr">${esc(y)}</div><div>${esc(t)}${id?` <a class="go" href="#arc/${id}">${esc(n[id])} →</a>`:''}${qyH(Q&&Q.op[k][j])}</div>${opImg(im,y)}</div>`).join('')}</div>`).join('')}).catch(()=>{box.innerHTML='<p class="note">Yuklab bo\'lmadi, sahifani yangilang.</p>'})}
+function arcShow(id){const box=document.getElementById('arc-body');box.innerHTML='<p class="note">Yuklanmoqda...</p>';Promise.all([opLoad(),qyLoad()]).then(([D,Q])=>{if(location.hash!=='#arc/'+id)return;const an=Q?Q.arc[id]:[],L=D.arcs,i=L.findIndex(a=>a.id===id),a=L[i];if(!a){box.innerHTML='<p class="note">Arc topilmadi. <a href="#op-manga">Barcha arclar</a></p>';return}const pv=L[i-1],nx=L[i+1];
  box.innerHTML=`<div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#op-olami">One Piece</a> / <a href="#op-manga">Manga</a> / ${esc(a.t.split(':')[0])}</div>
  <h2>${esc(a.t)}</h2><div class="fmeta">${esc(a.en)} · ${i+1}-arc (33 tadan) · ${esc(a.sg)}</div>
  <div class="kpis"><div><b>${esc(a.ch)}</b><span>manga boblari</span></div><div><b>${esc(a.v)}</b><span>tomlar</span></div><div><b>${esc(a.ep)}</b><span>anime qismlari</span></div></div>
  <p class="note">Joy: ${esc(a.w)}</p><p class="arcm">${esc(a.m)}</p>
  <div class="jump"><button type="button" data-j="x">Xronologiya</button><button type="button" data-j="o">Obrazlar</button><button type="button" data-j="t">Tahlil</button></div>
- <h3 id="arc-x" style="margin-top:26px">Xronologiya</h3><p class="note">${a.s.length} bosqich. Spoyler bor. Bob raqamlari taxminiy chegara, bir-ikki bobga farq qilishi mumkin.</p>
- <div class="tl arct">${a.s.map(([c,h,t,im])=>`<div class="row${im?' pic':''}"><div class="yr">${esc(c)}<small>bob</small></div><div><b>${esc(h)}</b>${esc(t)}</div>${opImg(im,h)}</div>`).join('')}</div>
+ <h3 id="arc-x" style="margin-top:26px">Xronologiya</h3><p class="note">${a.s.length} bosqich. Spoyler bor. Bob va anime qismi raqamlari taxminiy chegara, bir-ikkitaga farq qilishi mumkin.</p>
+ <div class="tl arct">${a.s.map(([c,h,t,im],j)=>`<div class="row${im?' pic':''}"><div class="yr">${esc(c)}<small>bob</small>${an[j]?`<small>anime ~${esc(an[j])}</small>`:''}</div><div><b>${esc(h)}</b>${esc(t)}</div>${opImg(im,h)}</div>`).join('')}</div>
  <h3>Arc yakunida</h3><p class="arcm">${esc(a.o)}</p>
  <h3 id="arc-o" style="margin-top:30px">Obrazlar</h3><div class="arch">${a.k.map(([n,d,im,q])=>`<div>${opImgs(im,n)}<b>${esc(n)}</b><p>${esc(d)}</p>${q&&q.length?`<div class="ql">${q.map(([h,t])=>`<a href="#qah/${h}">${q.length>1?esc(t):'Aloqalari'}</a>`).join('')}</div>`:''}</div>`).join('')}</div>${a.qn?`<p style="margin-top:14px"><a class="btn gh" href="#op-obraz/a-${a.id}">Shu arcda ilk chiqqan qahramonlar: ${a.qn} ta</a></p>`:''}
  <h3 id="arc-t" style="margin-top:30px">Tahlil</h3><div class="arcx">${a.a.map(([h,t])=>`<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}</div>
@@ -1767,7 +1807,8 @@ qq.addEventListener('focus',blIdx);qq.addEventListener('input',blIdx);document.g
 function FPID(q){if(!q)return null;const m=FIDX.find(x=>q.includes(x[2])||x[2]===q);return m?m[1]:null}
 function FRZ(id){if(!id)return null;const m=FIDX.find(x=>x[1]===id);return m?m[0]:null}
 const FCACHE={},FHOME={lotr:['#lotr-kinolar','LOTR'],rop:['#lotr-seriallar','Qudrat uzuklari'],sw:['#sw-kinolar','Star Wars'],re:['#re-kinolar','Resident Evil'],mcu:['#mcu-kinolar','Marvel'],op:['#op-anime','One Piece']};
-function filmShow(id){const fr=FRZ(id),box=document.getElementById('film-body');if(!fr){box.innerHTML='<p class="note">Film topilmadi.</p>';return}
+/* st: #film/<id>/<bosqich> havolasi shu bosqichga olib boradi */
+function filmShow(id,st){const fr=FRZ(id),box=document.getElementById('film-body');if(!fr){box.innerHTML='<p class="note">Film topilmadi.</p>';return}
  const draw=L=>{const i=L.findIndex(f=>f.id===id),f=L[i];if(!f){box.innerHTML='<p class="note">Film topilmadi.</p>';return}const [hh,hn]=FHOME[fr],pv=L[i-1],nx=L[i+1],pim=(typeof wImg==="function"?wImg(f.q):imgOf(f.q));
   box.innerHTML=`<div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="${hh}">${esc(hn)}</a> / ${esc(f.t)}</div>
   <div class="fhero${f.se?' ep':''}">${f.se?(f.img?`<img src="${f.img}" alt="" referrerpolicy="no-referrer">`:''):pim?`<img src="${pim}" alt="" referrerpolicy="no-referrer">`:''}<div><h2 style="margin-top:0">${esc(f.t)}</h2><div class="fmeta">${f.se?f.se+'-mavsum, '+f.n+'-qism · ':''}${esc(f.en)} · ${f.y}${f.c?' · '+esc(f.c):''}</div>${f.w?`<div class="fmeta"><b>Olam ichida:</b> ${esc(f.w)}</div>`:''}${ratHTML(f.q,null,1)}
@@ -1781,9 +1822,10 @@ function filmShow(id){const fr=FRZ(id),box=document.getElementById('film-body');
   ${f.f?`<h3>Qiziqarli faktlar</h3><ul class="diff">${f.f.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
   <h3>Hayotiy saboqlar</h3><ul class="diff">${f.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
   <div class="fnav">${pv?`<a class="fbtn" href="#film/${pv.id}">← ${esc(pv.t)}</a>`:'<span></span>'}${nx?`<a class="fbtn" href="#film/${nx.id}">${esc(nx.t)} →</a>`:''}</div>
-  <p class="fsrc">${esc(f.src||'Rasmlar: Vikipediya va Wikimedia Commons (film kadrlari, Tolkien va boshqa rassomlar chizgan rasmlar, suratga olingan joylar).')} Matn: MYLIFE.</p>`};
+  <p class="fsrc">${esc(f.src||'Rasmlar: Vikipediya va Wikimedia Commons (film kadrlari, Tolkien va boshqa rassomlar chizgan rasmlar, suratga olingan joylar).')} Matn: MYLIFE.</p>`;
+  const x=st&&box.querySelectorAll('.fstep')[st-1];if(x){x.classList.add('hl');let mv=0;const go=()=>{if(!mv&&x.isConnected)x.scrollIntoView()};['wheel','touchstart','keydown','pointerdown'].forEach(e=>addEventListener(e,()=>mv=1,{once:true,passive:true}));setTimeout(go,80);setTimeout(go,700)}};
  if(FCACHE[fr])return draw(FCACHE[fr]);box.innerHTML='<p class="note">Yuklanmoqda...</p>';
- fetch('films-'+fr+'.json').then(r=>r.json()).then(L=>{FCACHE[fr]=L;if(location.hash==='#film/'+id)draw(L)}).catch(()=>{box.innerHTML='<p class="note">Yuklab bo\'lmadi, sahifani yangilang.</p>'})}
+ fetch('films-'+fr+'.json').then(r=>r.json()).then(L=>{FCACHE[fr]=L;if(location.hash.split('/')[1]===id)draw(L)}).catch(()=>{box.innerHTML='<p class="note">Yuklab bo\'lmadi, sahifani yangilang.</p>'})}
 route();
 }
 </script>
