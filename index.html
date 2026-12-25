@@ -1098,7 +1098,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 <footer class="band">
  <div class="in">
   <p><b style="color:#fff">Yangi kino qo'shish yoki tuzatish.</b> Kinoni ko'rib bo'lgach, loyihada nomini va bahoingizni yozing, yoki sahifaning kerakli joyiga izoh (comment) qoldiring. Claude saytni o'sha yerda yangilaydi.</p>
-  <p>MYLIFE · Doston uchun shaxsiy kino kutubxonasi · Oxirgi yangilanish: 2026-12-24 (Qudrat uzuklari qism tahlillari, Bilimlar tuzatildi)</p>
+  <p>MYLIFE · Doston uchun shaxsiy kino kutubxonasi · Oxirgi yangilanish: 2026-12-25 (Boshqa olamlar: Taxtlar o'yini)</p>
  </div>
 </footer>
 
@@ -1775,7 +1775,7 @@ function krFull(D,e){const r=krOf(D,e);if(!r)return'';const row=(a,b)=>`<div cla
  return H?`<h3 style="margin-top:30px">Qayerda ko'rish va o'qish</h3>${N.length?`<p class="note">${N.join(' ')}</p>`:''}${H}`:''}
 /* Qahramon haqidagi faktlar va jamoalari: qahramon sahifasi va xaritadagi karta uchun */
 function qFacts(D,e,card){const f=e.f,arc=e.a?`<a href="#arc/${e.a}">${esc(D.at[e.a])}</a>`:'';
- const F=(e.z!=='op'?[[e.fl.length>1?'Filmlari':'Filmi',e.fl.map(x=>`<a href="#${D.fl[x][2]}">${esc(D.fl[x][1])}</a>`).join(', ')],['Rolda',e.ac&&esc(e.ac)],['Ilk chiqishi',e.fc&&esc(e.fc)],['Holati',f.x&&'vafot etgan']]:[['Ilk chiqishi',e.c?`${e.c}-bob, ${arc}`:"Qo'shimcha manba (ma'lumot kitobi yoki muallif javoblari)"],['Mevasi',f.d&&esc(f.d)],['Mukofoti',f.b&&esc(f.b)+' beli'],['Kelib chiqishi',f.o&&esc(f.o)],['Yoshi',f.a&&esc(f.a)],["Bo'yi",f.h&&esc(f.h)],["Tug'ilgan kuni",f.t&&esc(f.t)],['Holati',f.x&&'vafot etgan']]).flatMap((x,i)=>i||!card?[x]:[x,...krShort(D,e)]).filter(x=>x[1]);
+ const F=(e.z!=='op'?[[olBy(e.z)?'Asarlari':e.fl.length>1?'Filmlari':'Filmi',e.fl.map(x=>`<a href="#${D.fl[x][2]}">${esc(D.fl[x][1])}</a>`).join(', ')],['Rolda',e.ac&&esc(e.ac)],['Ilk chiqishi',e.fc&&esc(e.fc)],['Holati',f.x&&'vafot etgan']]:[['Ilk chiqishi',e.c?`${e.c}-bob, ${arc}`:"Qo'shimcha manba (ma'lumot kitobi yoki muallif javoblari)"],['Mevasi',f.d&&esc(f.d)],['Mukofoti',f.b&&esc(f.b)+' beli'],['Kelib chiqishi',f.o&&esc(f.o)],['Yoshi',f.a&&esc(f.a)],["Bo'yi",f.h&&esc(f.h)],["Tug'ilgan kuni",f.t&&esc(f.t)],['Holati',f.x&&'vafot etgan']]).flatMap((x,i)=>i||!card?[x]:[x,...krShort(D,e)]).filter(x=>x[1]);
  return`<dl>${F.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl>${e.g.length?`<div class="ql">${e.g.map(([g,o])=>`<a href="#${QC[e.z].v}/g-${D.g[g].s}">${esc(D.g[g].t)}${o?' (sobiq)':''}</a>`).join('')}</div>`:''}`}
 const qTile=(e,t,x)=>`<a class="qt${x?' x':''}" href="${qHref(e)}">${qImg(e,200)}<b>${esc(e.n)}</b><small>${esc(t||'')}</small></a>`;
 function qhSet(f){if(!f)return;Object.assign(QHF,{g:'',a:'',n:48});qe('qh-q').value='';if(f.startsWith('g-'))QHF.g=f.slice(2);if(f.startsWith('a-'))QHF.a=f.slice(2);if(f.startsWith('x-'))XM.want=f.slice(2)}
