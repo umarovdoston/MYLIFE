@@ -1117,7 +1117,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 <footer class="band">
  <div class="in">
   <p><b style="color:#fff">Yangi kino qo'shish yoki tuzatish.</b> Kinoni ko'rib bo'lgach, loyihada nomini va bahoingizni yozing, yoki sahifaning kerakli joyiga izoh (comment) qoldiring. Claude saytni o'sha yerda yangilaydi.</p>
-  <p>MYLIFE · Doston uchun shaxsiy kino kutubxonasi · Oxirgi yangilanish: 2026-12-26 (Olamlar: Taxtlar o'yini: 3-kitob bobma-bob)</p>
+  <p>MYLIFE · Doston uchun shaxsiy kino kutubxonasi · Oxirgi yangilanish: 2026-12-26 (Olamlar: Garri Potter: LOTR darajasida)</p>
  </div>
 </footer>
 
@@ -1945,11 +1945,13 @@ const olF={
 function olShow(h){const m=olK(h);if(!m)return;const o=olBy(m[1]),box=document.querySelector('#'+CSS.escape(h)+' [data-ol]');if(!box||box.dataset.on)return;olGet(o.k).then(D=>{box.dataset.on=1;box.innerHTML=olF[box.dataset.ol](o,D)}).catch(()=>{box.innerHTML='<p class="note">Yuklab bo\'lmadi, sahifani yangilang.</p>'})}
 document.getElementById('ol-views').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const v=b.closest('.view');if(b.dataset.t){v.querySelectorAll('[data-t]').forEach(x=>x.classList.toggle('on',x===b));v.querySelectorAll('[data-tb]').forEach(x=>x.hidden=x.dataset.tb!==b.dataset.t)}else if(b.dataset.e)v.querySelector(`[data-er="${b.dataset.e}"]`).scrollIntoView({behavior:'smooth'})});
 /* Bitta asar sahifasi: #asar/<k>/<id>. w: p matn, s bosqichlar [sarlavha, matn, rasm], l saboqlar, f faktlar */
-function asarShow(h){const[,k,id]=h.split('/'),o=olBy(k),box=document.getElementById('asar-body');box.innerHTML='<p class="note">Yuklanmoqda...</p>';if(!o)return;box.style.setProperty('--b',o.b);olGet(k).then(D=>{if(location.hash!=='#'+h)return;const i=D.w.findIndex(w=>w.id===id),w=D.w[i];if(!w){box.innerHTML=`<p class="note">Asar topilmadi. <a href="#${k}-asar">Barcha asarlar</a></p>`;return}const P=D.w[i-1],N=D.w[i+1];
- box.innerHTML=`<div class="crumb"><a href="#bosh">Bosh sahifa</a> / ${blA(k)}<a href="#${k}-olami">${esc(o.t)}</a> / <a href="#${k}-asar">Asarlar</a> / ${esc(w.t)}</div><div class="fhero">${w.i?`<img src="${wkS(w.i,500)}" alt="" referrerpolicy="no-referrer" onerror="opErr(this)">`:'<span></span>'}<div><h2 style="margin-top:0">${esc(w.t)}</h2><div class="fmeta">${esc([w.en,w.ty,w.y,w.c].filter(Boolean).join(' · '))}</div>${w.w?`<div class="fmeta"><b>Olam ichida:</b> ${esc(w.w)}</div>`:''}${w.p.map(p=>`<p>${esc(p)}</p>`).join('')}</div></div>
- ${w.s?`<h3 style="margin-top:34px">Voqealar rivoji</h3><p class="note">${w.s.length} bosqich. Spoyler bor.</p><div class="tl arct">${w.s.map(([a,b,im],j)=>`<div class="row${im?' pic':''}"><div class="yr">${j+1}</div><div><b>${esc(a)}</b>${esc(b)}</div>${olImg(im,a)}</div>`).join('')}</div>`:''}
+function asarShow(h){const[,k,id,st]=h.split('/'),o=olBy(k),box=document.getElementById('asar-body');box.innerHTML='<p class="note">Yuklanmoqda...</p>';if(!o)return;box.style.setProperty('--b',o.b);olGet(k).then(D=>{if(location.hash!=='#'+h)return;const i=D.w.findIndex(w=>w.id===id),w=D.w[i];if(!w){box.innerHTML=`<p class="note">Asar topilmadi. <a href="#${k}-asar">Barcha asarlar</a></p>`;return}const P=D.w[i-1],N=D.w[i+1];
+ box.innerHTML=`<div class="crumb"><a href="#bosh">Bosh sahifa</a> / ${blA(k)}<a href="#${k}-olami">${esc(o.t)}</a> / <a href="#${k}-asar">Asarlar</a> / ${esc(w.t)}</div><div class="fhero">${w.i?`<img src="${wkS(w.i,500)}" alt="" referrerpolicy="no-referrer" onerror="opErr(this)">`:'<span></span>'}<div><h2 style="margin-top:0">${esc(w.t)}</h2><div class="fmeta">${esc([w.en,w.ty,w.y,w.c].filter(Boolean).join(' · '))}</div>${w.w?`<div class="fmeta"><b>Olam ichida:</b> ${esc(w.w)}</div>`:''}${w.m?`<h3>Asar ma'nosi</h3>`:''}${(w.m||w.p).map(p=>`<p>${esc(p)}</p>`).join('')}</div></div>
+ ${w.k?`<h3 style="margin-top:30px">Asosiy qahramonlar</h3><div class="arch">${w.k.map(([n,a,d,im])=>`<div>${im?`<img class="opi" src="${wkS(im,400)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="opErr(this)">`:''}<b>${esc(n)}</b>${a?`<span class="fmeta" style="display:block">${esc(a)}</span>`:''}<p>${esc(d)}</p></div>`).join('')}</div>`:''}
+ ${w.s&&Array.isArray(w.s[0][1])?`<h3 style="margin-top:34px">Voqealar rivoji</h3><p class="note">${w.s.length} bosqich. Spoyler bor.</p><div class="fsteps">${w.s.map(([a,b,im],j)=>`<div class="fstep"><div class="fimg${im?'':' np'}">${im?`<img src="${wkS(im,700)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="opErr(this)">`:'📖'}</div><div><h4><i>${j+1}</i>${esc(a)}</h4>${b.map(t=>`<p>${esc(t)}</p>`).join('')}</div></div>`).join('')}</div>`:w.s?`<h3 style="margin-top:34px">Voqealar rivoji</h3><p class="note">${w.s.length} bosqich. Spoyler bor.</p><div class="tl arct">${w.s.map(([a,b,im],j)=>`<div class="row${im?' pic':''}"><div class="yr">${j+1}</div><div><b>${esc(a)}</b>${esc(b)}</div>${olImg(im,a)}</div>`).join('')}</div>`:''}
+ ${w.e?`<h3 style="margin-top:30px">Yakun</h3><p>${esc(w.e)}</p>`:''}
  ${w.f?`<h3 style="margin-top:30px">Qiziqarli faktlar</h3><ul class="diff">${w.f.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${w.l?`<h3 style="margin-top:30px">Hayotiy saboqlar</h3><ul class="diff">${w.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
- <div class="fnav">${P?`<a class="fbtn" href="#asar/${k}/${P.id}">← ${esc(P.t)}</a>`:'<span></span>'}${N?`<a class="fbtn" href="#asar/${k}/${N.id}">${esc(N.t)} →</a>`:''}</div>`}).catch(()=>{box.innerHTML='<p class="note">Yuklab bo\'lmadi, sahifani yangilang.</p>'})}
+ <div class="fnav">${P?`<a class="fbtn" href="#asar/${k}/${P.id}">← ${esc(P.t)}</a>`:'<span></span>'}${N?`<a class="fbtn" href="#asar/${k}/${N.id}">${esc(N.t)} →</a>`:''}</div>${w.m?'<p class="fsrc">Rasmlar: '+esc((D.src[0]||[''])[0])+'. Matn: MYLIFE.</p>':''}`;stGo(box,+st)}).catch(()=>{box.innerHTML='<p class="note">Yuklab bo\'lmadi, sahifani yangilang.</p>'})}
 // Umumiy qidiruvga bilim maqolalarini ham qo'shish
 {const K={sw:'Star Wars',mcu:'Marvel',re:'Resident Evil',tahlil:'Kino tahlili',...Object.fromEntries(OL.map(o=>[o.k,o.t]))};let on=0;
 const blIdx=()=>{if(on)return;on=1;Promise.allSettled(Object.keys(K).map(k=>blGet(k).then(d=>d.forEach(c=>c.a.forEach(a=>ad(a.t,'Bilimlar · '+K[k],k==='tahlil'?'#tahlil':'#'+k+'-bilim',a.h.replace(/<[^>]+>/g,' '))))))).then(()=>{if(qq.value)search(qq.value)})};
@@ -1957,6 +1959,8 @@ qq.addEventListener('focus',blIdx);qq.addEventListener('input',blIdx);document.g
 function FPID(q){if(!q)return null;const m=FIDX.find(x=>q.includes(x[2])||x[2]===q);return m?m[1]:null}
 function FRZ(id){if(!id)return null;const m=FIDX.find(x=>x[1]===id);return m?m[0]:null}
 const FCACHE={},FHOME={lotr:['#lotr-kinolar','LOTR'],rop:['#lotr-seriallar','Qudrat uzuklari'],sw:['#sw-kinolar','Star Wars'],re:['#re-kinolar','Resident Evil'],mcu:['#mcu-kinolar','Marvel'],op:['#op-anime','One Piece']};
+/* Havoladagi bosqichga olib borish */
+function stGo(box,st){const x=st&&box.querySelectorAll('.fstep')[st-1];if(x){x.classList.add('hl');let mv=0;const go=()=>{if(!mv&&x.isConnected)x.scrollIntoView()};['wheel','touchstart','keydown','pointerdown'].forEach(e=>addEventListener(e,()=>mv=1,{once:true,passive:true}));setTimeout(go,80);setTimeout(go,700)}}
 /* st: #film/<id>/<bosqich> havolasi shu bosqichga olib boradi */
 function filmShow(id,st){const fr=FRZ(id),box=document.getElementById('film-body');if(!fr){box.innerHTML='<p class="note">Film topilmadi.</p>';return}
  const draw=L=>{const i=L.findIndex(f=>f.id===id),f=L[i];if(!f){box.innerHTML='<p class="note">Film topilmadi.</p>';return}const [hh,hn]=FHOME[fr],pv=L[i-1],nx=L[i+1],pim=(typeof wImg==="function"?wImg(f.q):imgOf(f.q));
@@ -1973,7 +1977,7 @@ function filmShow(id,st){const fr=FRZ(id),box=document.getElementById('film-body
   <h3>Hayotiy saboqlar</h3><ul class="diff">${f.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
   <div class="fnav">${pv?`<a class="fbtn" href="#film/${pv.id}">← ${esc(pv.t)}</a>`:'<span></span>'}${nx?`<a class="fbtn" href="#film/${nx.id}">${esc(nx.t)} →</a>`:''}</div>
   <p class="fsrc">${esc(f.src||'Rasmlar: Vikipediya va Wikimedia Commons (film kadrlari, Tolkien va boshqa rassomlar chizgan rasmlar, suratga olingan joylar).')} Matn: MYLIFE.</p>`;
-  const x=st&&box.querySelectorAll('.fstep')[st-1];if(x){x.classList.add('hl');let mv=0;const go=()=>{if(!mv&&x.isConnected)x.scrollIntoView()};['wheel','touchstart','keydown','pointerdown'].forEach(e=>addEventListener(e,()=>mv=1,{once:true,passive:true}));setTimeout(go,80);setTimeout(go,700)}};
+  stGo(box,st)};
  if(FCACHE[fr])return draw(FCACHE[fr]);box.innerHTML='<p class="note">Yuklanmoqda...</p>';
  fetch('films-'+fr+'.json').then(r=>r.json()).then(L=>{FCACHE[fr]=L;if(location.hash.split('/')[1]===id)draw(L)}).catch(()=>{box.innerHTML='<p class="note">Yuklab bo\'lmadi, sahifani yangilang.</p>'})}
 route();
