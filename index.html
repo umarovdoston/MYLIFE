@@ -147,7 +147,7 @@ nav.sub a:hover,nav.sub a:focus-visible{background:var(--fire);color:#fff;outlin
 .lk a{font-size:13px;font-weight:700;text-decoration:none;padding:6px 10px;border-radius:8px;background:var(--panel2);color:var(--ink);min-height:32px;display:inline-flex;align-items:center}
 .lk a:first-child{background:var(--fire);color:#fff}
 .lk a:hover,.lk a:focus-visible{outline:2px solid var(--fire)}
-.hubs{display:grid;gap:16px;margin-top:18px}
+.hubs{display:grid;gap:16px;margin-top:18px}.b4{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}.b4 .hub{margin:0}.olc .prog{margin:10px 0 0;font-size:13px;gap:6px 14px}.olc .prog span{margin:0;font-size:13px}.olc .prog i{width:80px}
 .prog{display:flex;flex-wrap:wrap;gap:8px 18px;margin:10px 0 14px;font-size:14px;color:#d7dbe0}
 .prog span b{color:#fff}
 .prog i{display:block;height:6px;border-radius:3px;background:rgba(255,255,255,.18);margin-top:4px;width:120px;overflow:hidden}
@@ -323,12 +323,10 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 <header class="site">
  <nav aria-label="Sayt menyusi" id="menu">
   <a href="#bosh" class="home">BOSH SAHIFA</a>
-  <a href="#lotr-olami">LOTR</a>
-  <a href="#sw-olami">STAR WARS</a>
-  <a href="#re-olami">RESIDENT EVIL</a>
-  <a href="#mcu-olami">MARVEL</a>
-  <a href="#op-olami">ONE PIECE</a>
-  <a href="#olamlar">BOSHQA OLAMLAR</a>
+  <a href="#bolim-film">FILM VA SERIALLAR</a>
+  <a href="#bolim-kitob">KITOBLAR</a>
+  <a href="#bolim-manga">MANGA VA ANIME</a>
+  <a href="#bolim-oyin">O'YINLAR</a>
  </nav>
 </header>
 <nav class="lnav mc" id="mcunav" aria-label="Marvel bo'limlari">
@@ -399,26 +397,14 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
   <h1>MYLIFE</h1>
   <div class="meta">Kinolar · Seriallar · Kitoblar · Hayot saboqlari</div>
   <p>Ko'rgan kinolarim, seriallarim va o'qigan kitoblarim bir joyda: qayta ko'rmasdan eslash uchun qisqa mazmun, qahramonlar sxemasi, xronologiya va o'z bahoim.</p>
-  <div class="acts"><a class="btn" href="#lotr-olami">LOTR</a><a class="btn gh" href="#sw-olami">Star Wars</a><a class="btn gh" href="#re-olami">Resident Evil</a><a class="btn gh" href="#mcu-olami">Marvel</a><a class="btn gh" href="#op-olami">One Piece</a></div>
+  <div class="acts"><a class="btn" href="#bolim-film">Film va seriallar</a><a class="btn gh" href="#bolim-kitob">Kitoblar</a><a class="btn gh" href="#bolim-manga">Manga va anime</a><a class="btn gh" href="#bolim-oyin">O'yinlar</a></div>
  </div>
 </section>
 <div class="strip" id="stats"></div>
 <section class="band">
  <div class="in">
-  <h2>Franshizalar</h2>
-  <div class="hubs">
-   <a class="hub" href="#lotr-olami"><div><span class="chip">Franshiza</span><h3>Uzuklar hukmdori olami</h3><p>Hobbit, Uzuklar hukmdori, Qudrat uzuklari va Tolkien kitoblari.</p><div class="prog" id="pg-lotr"></div><b class="btn">Ichiga kirish</b></div></a>
-   <a class="hub" href="#sw-olami" style="background:linear-gradient(110deg,#0c0d10 0%,rgba(12,13,16,.75) 45%,rgba(12,13,16,.15)),linear-gradient(160deg,#0b1a3a,#05060a 55%,#7a1010)"><div><span class="chip">Franshiza</span><h3>Star Wars</h3><p>Skayuoker dostoni, Mandalorian, Andor va galaktika kitoblari.</p><div class="prog" id="pg-sw"></div><b class="btn">Ichiga kirish</b></div></a>
-   <a class="hub" href="#re-olami" style="background:linear-gradient(110deg,#0c0d10 0%,rgba(12,13,16,.75) 45%,rgba(12,13,16,.15)),linear-gradient(160deg,#0f2a14,#05060a 55%,#8a0f0f)"><div><span class="chip">Franshiza</span><h3>Resident Evil</h3><p>Umbrella, T-virus va Rakkun-siti: o'yinlar, kinolar, animatsiya va qahramonlar.</p><div class="prog" id="pg-re"></div><b class="btn">Ichiga kirish</b></div></a>
-   <a class="hub" href="#mcu-olami" style="background:linear-gradient(110deg,#0c0d10 0%,rgba(12,13,16,.75) 45%,rgba(12,13,16,.15)),linear-gradient(160deg,#7a0d12,#05060a 55%,#1a2a6a)"><div><span class="chip">Franshiza</span><h3>Marvel (MCU)</h3><p>Temir odamdan Qiyomat kunigacha: 39 film, Disney+ seriallari va qahramonlar.</p><div class="prog" id="pg-mcu"></div><b class="btn">Ichiga kirish</b></div></a>
-   <a class="hub" href="#op-olami" style="background:linear-gradient(110deg,#0c0d10 0%,rgba(12,13,16,.75) 45%,rgba(12,13,16,.15)),linear-gradient(160deg,#0a3d6b,#05060a 55%,#c98a12)"><div><span class="chip">Franshiza</span><h3>One Piece</h3><p>Luffi va Somon shlyapalar: manga, anime, filmlar va Netflix seriali.</p><div class="prog" id="pg-op"></div><b class="btn">Ichiga kirish</b></div></a>
-  </div>
- </div>
-</section>
-<section class="band" style="padding-top:0">
- <div class="in">
-  <div class="rowh"><h2>Boshqa olamlar</h2><a class="btn gh" href="#olamlar">Hammasi</a></div>
-  <div class="olg" id="ol-home"></div>
+  <h2>Bo'limlar</h2>
+  <div class="hubs b4" id="bl-home"></div>
  </div>
 </section>
 <section class="band" style="padding-top:0">
@@ -458,7 +444,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 
 <section class="band view" id="xronologiya">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#lotr-olami">LOTR</a> / Xronologiya</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-film">Film va seriallar</a> / <a href="#lotr-olami">LOTR</a> / Xronologiya</div>
   <h2>LOTR olami xronologiyasi</h2>
   <p>Dunyo yaratilishidan To'rtinchi davrgacha: har bir muhim yilda nima bo'lgani. Davrni tanlang yoki yil, ism, joy bo'yicha qidiring. Spoyler bor.</p>
   <p>Har bir voqea ostida u qaysi film yoki serialning qayerida ko'rsatilgani va qaysi kitobning qaysi bobida yozilgani turibdi. Film havolasini bossangiz, o'sha sahna tavsifi ochiladi. “Boshida”, “o'rtasida” degani taxminiy joyi.</p>
@@ -472,7 +458,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 
 <section class="band view" id="lotr-olami">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / LOTR olami</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-film">Film va seriallar</a> / LOTR olami</div>
   <h2>O'rta Yer olami: Tolkien yaratgan dunyo</h2>
   <p>Hobbit va Uzuklar hukmdori orqasidagi butun olam: muallif, kitoblar, xaritadagi joylar, xalqlar, Qudrat uzuklari, davrlar, filmlar va qiziqarli faktlar. Ochiq manbalar asosida o'zbek tilida jamlangan.</p>
   <div class="kpis">
@@ -582,7 +568,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 
 <section class="band view" id="lotr-kinolar">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#lotr-olami">LOTR</a> / Kinolar</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-film">Film va seriallar</a> / <a href="#lotr-olami">LOTR</a> / Kinolar</div>
   <h2>LOTR kinolari</h2>
   <p>O'rta Yer haqidagi barcha to'liq metrajli filmlar. Ko'rganlaringiz belgilangan; posterni bossangiz, syujet va obrazlar sahifasi ochiladi.</p>
   <h3 style="margin-top:22px">Piter Jekson: Uzuklar hukmdori (2001–2003)</h3>
@@ -597,7 +583,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 
 <section class="band view" id="lotr-bilim">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#lotr-olami">LOTR</a> / Bilimlar</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-film">Film va seriallar</a> / <a href="#lotr-olami">LOTR</a> / Bilimlar</div>
   <h2>Tolkien olami: bilimlar kutubxonasi</h2>
   <p>Arda tarixi, nasab daraxtlari, Qudrat uzuklarining har bir qismi, Hobbit va Uzuklar hukmdori voqealari, to'liq xronologiya. Bo'limni tanlang yoki qidiring, sarlavhani bosib o'qing.</p>
   <input class="bsearch" id="bq" type="search" placeholder="Qidirish: Sauron, Gondolin, Arkenstone...">
@@ -609,7 +595,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 </section>
 <section class="band view" id="sw-bilim">
  <div class="in" data-bilim="sw">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#sw-olami">Star Wars</a> / Bilimlar</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-film">Film va seriallar</a> / <a href="#sw-olami">Star Wars</a> / Bilimlar</div>
   <h2>Star Wars bilimlari</h2>
   <p>Kuch qanday ishlaydi, Sitlar qanday yashiringan, Imperiya nega qulagan va asosiy qahramonlar hayoti. Rasmiy StarWars.com Databank va Wookieepedia asosida. Spoyler bor.</p>
   <input class="bsearch" type="search" placeholder="Qidirish: 66-buyruq, qilich, Asoka..." aria-label="Bilimlardan qidirish">
@@ -620,7 +606,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 </section>
 <section class="band view" id="mcu-bilim">
  <div class="in" data-bilim="mcu">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#mcu-olami">Marvel</a> / Bilimlar</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-film">Film va seriallar</a> / <a href="#mcu-olami">Marvel</a> / Bilimlar</div>
   <h2>Marvel bilimlari</h2>
   <p>Marvel Studios qanday paydo bo'lgan, ichki kurashlar va olam ichidagi rasmiy sanalar. Studiya tarixi kitobining o'zi emas, uning sharhlari va mualliflar suhbatlari asosida.</p>
   <input class="bsearch" type="search" placeholder="Qidirish: Faygi, 2016, musiqa..." aria-label="Bilimlardan qidirish">
@@ -631,7 +617,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 </section>
 <section class="band view" id="re-bilim">
  <div class="in" data-bilim="re">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#re-olami">Resident Evil</a> / Bilimlar</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-oyin">O'yinlar</a> / <a href="#re-olami">Resident Evil</a> / Bilimlar</div>
   <h2>Resident Evil bilimlari</h2>
   <p>Filmlar qanday suratga olingan va olti qismning chalkash syujeti tartib bilan. Inverse va Empire asosida. Spoyler bor.</p>
   <input class="bsearch" type="search" placeholder="Qidirish: Elis, T-virus, Berlin..." aria-label="Bilimlardan qidirish">
@@ -656,7 +642,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 </section>
 <section class="band view" id="lotr-xarita">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#lotr-olami">LOTR</a> / Xaritalar</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-film">Film va seriallar</a> / <a href="#lotr-olami">LOTR</a> / Xaritalar</div>
   <h2>O'rta Yer xaritalari</h2>
   <p>Internetdagi eng yaxshi interaktiv xaritalar, to'g'ridan-to'g'ri shu sahifada. Kattalashtiring, suring, joy nomini bosing. Joy nomlari ingliz tilida.</p>
   <h3 style="margin-top:22px">1. O'rta Yer: Uchinchi davr oxiri (Hobbit va Uzuklar hukmdori)</h3>
@@ -679,7 +665,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 </section>
 <section class="band view" id="lotr-seriallar">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#lotr-olami">LOTR</a> / Seriallar</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-film">Film va seriallar</a> / <a href="#lotr-olami">LOTR</a> / Seriallar</div>
   <h2>LOTR seriallari</h2>
   <div class="hub" style="background:linear-gradient(110deg,#0c0d10 0%,rgba(12,13,16,.7) 50%,rgba(12,13,16,.15)),linear-gradient(160deg,#2f5f8a,#1a2a3a 55%,#8a6a1c)">
    <div><span class="chip">Serial · 2022– · 3 mavsum ko'rildi</span><h3>Qudrat uzuklari</h3><p>The Lord of the Rings: The Rings of Power. Amazon Prime Video. Siz ko'rgan voqealardan minglab yil oldin, Ikkinchi davrda: uzuklar qanday yasalgani, Sauronning qaytishi va Numenor.</p><div class="lk"><a href="https://www.youtube.com/results?search_query=The+Rings+of+Power+official+trailer" target="_blank" rel="noopener">▶ Treyler</a><a href="https://www.primevideo.com/" target="_blank" rel="noopener">Prime Video'da ko'rish</a></div></div>
@@ -708,7 +694,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 
 <section class="band view" id="lotr-kitoblar">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#lotr-olami">LOTR</a> / Kitoblar</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-film">Film va seriallar</a> / <a href="#lotr-olami">LOTR</a> / Kitoblar</div>
   <h2>LOTR kitoblari</h2>
   <p>Filmlar va serial olingan Tolkien kitoblari, o'qish tartibida. O'qiganingizni menga yozing, "o'qildi" deb belgilab, bahoingizni qo'yaman.</p>
   <div class="grid" id="lb-p" style="margin:18px 0 26px"></div>
@@ -719,7 +705,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 
 <section class="band view" id="mcu-olami">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / Marvel</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-film">Film va seriallar</a> / Marvel</div>
   <h2>Marvel kino olami (MCU)</h2>
   <p>Marvel Studios 2008-yilda "Temir odam" bilan boshlagan, hamma filmlar va seriallar bir-biriga bog'langan katta olam. Manba: 1939-yildan beri chiqayotgan Marvel komikslari (Sten Li, Jek Kirbi va boshqalar). Hikoya "fazalar"ga bo'lingan: 1–3-fazalar "Cheksizlik dostoni" (Tanos), 4–6-fazalar "Multiolam dostoni".</p>
   <div class="kpis">
@@ -746,7 +732,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 </section>
 <section class="band view" id="mcu-kinolar">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#mcu-olami">Marvel</a> / Kinolar</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-film">Film va seriallar</a> / <a href="#mcu-olami">Marvel</a> / Kinolar</div>
   <h2>Marvel kinolari</h2>
   <p>Hammasi "ko'rilmagan" deb belgilangan. Ko'rganlaringizni yozing.</p>
   <div id="mcu-grids"></div>
@@ -759,7 +745,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 </section>
 <section class="band view" id="mcu-seriallar">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#mcu-olami">Marvel</a> / Seriallar</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-film">Film va seriallar</a> / <a href="#mcu-olami">Marvel</a> / Seriallar</div>
   <h2>Marvel seriallari (Disney+)</h2>
   <div class="grid" id="mcus-p" style="margin:14px 0 26px"></div>
   <div class="tl" id="mcus-tl"></div>
@@ -767,7 +753,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 </section>
 <section class="band view" id="mcu-xron">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#mcu-olami">Marvel</a> / Xronologiya</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-film">Film va seriallar</a> / <a href="#mcu-olami">Marvel</a> / Xronologiya</div>
   <h2>MCU xronologiyasi</h2>
   <p>Voqealar olam ichidagi vaqt bo'yicha, Marvel rasmiy vaqt jadvaliga ko'ra: film chiqqan yili bilan bir xil bo'lmasligi mumkin. Har bir voqea ostida uni filmning qaysi sahnalarida ko'rish mumkinligi yozilgan. Spoyler bor. Batafsil: <a href="#mcu-bilim">Bilimlar</a>.</p>
   <div class="tl" id="mcu-tl"></div>
@@ -775,7 +761,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 </section>
 <section class="band view" id="mcu-obraz">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#mcu-olami">Marvel</a> / Qahramonlar</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-film">Film va seriallar</a> / <a href="#mcu-olami">Marvel</a> / Qahramonlar</div>
   <h2>Qahramonlar</h2>
   <p class="note">Kino va seriallardagi 1325 qahramon: kim, kimga kim bo'ladi, qaysi filmda bor. Har birini bossangiz, oilasi, do'stlari va raqiblari bilan bog'langan sahifasi ochiladi. Spoyler bor.</p>
   <div data-q="mcu"></div>
@@ -787,7 +773,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 </section>
 <section class="band view" id="op-olami">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / One Piece</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-manga">Manga va anime</a> / One Piece</div>
   <h2>One Piece olami</h2>
   <p>Eyitiro Oda 1997-yil 22-iyuldan beri "Weekly Shonen Jump" jurnalida chiqarayotgan manga. Rezina tanli bola Monki D. Luffi Qaroqchilar qiroli bo'lish va afsonaviy Gol D. Rojer qoldirgan "One Piece" xazinasini topish uchun do'stlari bilan dengizga chiqadi. Hamma narsaning manbasi: manga. Anime, filmlar va Netflix seriali shundan olingan.</p>
   <div class="kpis">
@@ -813,7 +799,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 </section>
 <section class="band view" id="op-manga">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#op-olami">One Piece</a> / Manga</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-manga">Manga va anime</a> / <a href="#op-olami">One Piece</a> / Manga</div>
   <h2>Manga va sagalar</h2>
   <div class="two"><div><div class="grid" id="opm-p" style="margin:14px 0"></div></div><div><p>Muallif: <b>Eyitiro Oda</b>. Nashriyot: Shueisha. 1997-yildan beri haftalik chiqadi, 2026-yilda 114 tomdan oshdi va 600 mln nusxadan ko'p sotildi. Oda hikoya "Final saga"ga kirganini aytgan.</p><p><a class="btn" href="https://mangaplus.shueisha.co.jp/titles/100020" target="_blank" rel="noopener">Rasmiy o'qish: Manga Plus</a></p></div></div>
   <h3 style="margin-top:20px">Barcha arclar</h3>
@@ -832,7 +818,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 </section>
 <section class="band view" id="op-anime">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#op-olami">One Piece</a> / Anime, filmlar, serial</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-manga">Manga va anime</a> / <a href="#op-olami">One Piece</a> / Anime, filmlar, serial</div>
   <h2>Anime, filmlar va serial</h2>
   <div class="jump"><button type="button" data-j="arc">Anime arclari</button><button type="button" data-j="ser">Seriallar</button><button type="button" data-j="film">Filmlar</button></div>
   <h3 id="opa-arc" style="margin-top:22px">Anime arclari</h3>
@@ -844,7 +830,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 </section>
 <section class="band view" id="op-xron">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#op-olami">One Piece</a> / Xronologiya</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-manga">Manga va anime</a> / <a href="#op-olami">One Piece</a> / Xronologiya</div>
   <h2>One Piece xronologiyasi</h2>
   <p class="note">Dunyo tarixi eng qadimgi davrdan 1202-bobgacha. "Yil oldin" hozirgi vaqtdan (ikki yillik tanaffusdan keyin) sanaladi, "~" belgisi taxminiy degani. Har bir voqea ostida manga boblari va anime qismlari yozilgan; anime qismlari boblarga solishtirib topilgan, bir-ikki qismga farq qilishi mumkin. Spoyler bor.</p>
   <div id="op-tl"><p class="note">Yuklanmoqda...</p></div>
@@ -852,7 +838,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 </section>
 <section class="band view" id="op-obraz">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#op-olami">One Piece</a> / Qahramonlar</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-manga">Manga va anime</a> / <a href="#op-olami">One Piece</a> / Qahramonlar</div>
   <h2>Qahramonlar</h2>
   <p class="note">Mangada nomi keltirilgan barcha qahramonlar. Har birini bossangiz, oilasi, do'stlari, raqiblari va jamoasi bilan bog'langan sahifasi ochiladi. Spoyler bor.</p>
   <div data-q="op"></div>
@@ -864,7 +850,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 </section>
 <section class="band view" id="re-olami">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / Resident Evil</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-oyin">O'yinlar</a> / Resident Evil</div>
   <h2>Resident Evil olami</h2>
   <p>Yaponiyada "Biohazard" nomi bilan tanilgan, 1996-yilda Capcom chiqargan o'yindan boshlangan qo'rqinchli olam: Umbrella korporatsiyasi, T-virus, zombilar va Rakkun-siti fojiasi. Bu olamning asosiy manbasi kitob emas, o'yinlar: filmlar va seriallar shulardan olingan. Ochiq manbalar asosida o'zbek tilida jamlangan.</p>
   <div class="kpis">
@@ -903,7 +889,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 </section>
 <section class="band view" id="re-kinolar">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#re-olami">Resident Evil</a> / Kinolar</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-oyin">O'yinlar</a> / <a href="#re-olami">Resident Evil</a> / Kinolar</div>
   <h2>Resident Evil kinolari</h2>
   <p>Hozircha hammasi "ko'rilmagan". Ko'rganingizni yozing, belgilab, bahoingizni qo'yaman.</p>
   <h3 style="margin-top:22px">Pol Anderson seriyasi: Elis (2002–2016)</h3><div class="grid" id="rek1" style="margin:14px 0 26px"></div>
@@ -917,7 +903,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 </section>
 <section class="band view" id="re-seriallar">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#re-olami">Resident Evil</a> / Animatsiya va seriallar</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-oyin">O'yinlar</a> / <a href="#re-olami">Resident Evil</a> / Animatsiya va seriallar</div>
   <h2>Animatsiya va seriallar</h2>
   <p>CG filmlar o'yinlardagi qahramonlar (Leon, Kris, Kler) bilan o'yinlar tarixining davomi hisoblanadi.</p>
   <div class="grid" id="res-p" style="margin:14px 0 26px"></div>
@@ -926,7 +912,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 </section>
 <section class="band view" id="re-oyinlar">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#re-olami">Resident Evil</a> / O'yinlar</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-oyin">O'yinlar</a> / <a href="#re-olami">Resident Evil</a> / O'yinlar</div>
   <h2>Asosiy o'yinlar (manba)</h2>
   <p>Filmlar shu o'yinlardan olingan. Har bir qism qayerda va qachon bo'lib o'tishi bilan.</p>
   <div class="grid" id="reg-p" style="margin:14px 0 26px"></div>
@@ -938,7 +924,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 </section>
 <section class="band view" id="re-xron">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#re-olami">Resident Evil</a> / Xronologiya</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-oyin">O'yinlar</a> / <a href="#re-olami">Resident Evil</a> / Xronologiya</div>
   <h2>Resident Evil xronologiyasi</h2>
   <p>O'yinlar va CG filmlar olamidagi voqealar tartibi. Har bir voqea ostida u qaysi o'yin, film yoki serialda borligi yozilgan.</p>
   <div class="tl" id="re-tl"></div>
@@ -946,7 +932,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 </section>
 <section class="band view" id="re-obraz">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#re-olami">Resident Evil</a> / Qahramonlar</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-oyin">O'yinlar</a> / <a href="#re-olami">Resident Evil</a> / Qahramonlar</div>
   <h2>Qahramonlar</h2>
   <p class="note">Resident Evil filmlari, animatsion filmlari va seriallarida nomi bor qahramonlar, o'yinlar bo'yicha emas. Har birini bossangiz, oilasi, do'stlari va raqiblari bilan bog'langan sahifasi ochiladi. Spoyler bor.</p>
   <div data-q="re"></div>
@@ -958,7 +944,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 </section>
 <section class="band view" id="sw-olami">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / Star Wars</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-film">Film va seriallar</a> / Star Wars</div>
   <h2>Star Wars: Yulduzlar jangi</h2>
   <p>"Uzoq-uzoq galaktikada, juda qadimda..." Jorj Lukas 1977-yilda boshlagan kosmik doston: Skayuokerlar oilasi, Jedaylar va Sitlar, Imperiya va Isyonchilar. Ochiq manbalar asosida o'zbek tilida jamlangan.</p>
   <div class="kpis">
@@ -998,7 +984,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 
 <section class="band view" id="sw-kinolar">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#sw-olami">Star Wars</a> / Kinolar</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-film">Film va seriallar</a> / <a href="#sw-olami">Star Wars</a> / Kinolar</div>
   <h2>Star Wars kinolari</h2>
   <p>Hozircha hammasi "ko'rilmagan" deb belgilangan. Qaysilarini ko'rganingizni yozing, belgilab, bahoingizni qo'yaman.</p>
   <h3 style="margin-top:22px">Original trilogiya (1977–1983)</h3><div class="grid" id="swk1" style="margin:14px 0 26px"></div>
@@ -1013,7 +999,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 
 <section class="band view" id="sw-seriallar">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#sw-olami">Star Wars</a> / Seriallar</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-film">Film va seriallar</a> / <a href="#sw-olami">Star Wars</a> / Seriallar</div>
   <h2>Star Wars seriallari</h2>
   <p>Eng muhim seriallar. Tavsiya: avval "Mandalorian" (oson kirish), keyin "Andor" (eng jiddiy va kattalar uchun).</p>
   <div class="grid" id="sws-p" style="margin:18px 0 26px"></div>
@@ -1023,7 +1009,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 
 <section class="band view" id="sw-kitoblar">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#sw-olami">Star Wars</a> / Kitoblar</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-film">Film va seriallar</a> / <a href="#sw-olami">Star Wars</a> / Kitoblar</div>
   <h2>Star Wars kitoblari</h2>
   <div class="empty" style="margin-bottom:22px"><b>Muhim: Canon va Legends</b><p>Disney 2014-yilda 1977–2014 yillardagi barcha kitob va komikslarni "Legends" (afsonalar) deb e'lon qildi: ular rasmiy tarixga kirmaydi. Shundan keyin chiqqanlari "Canon", ya'ni filmlar bilan bir tarix.</p></div>
   <div class="grid" id="swb-p" style="margin:0 0 26px"></div>
@@ -1033,7 +1019,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 
 <section class="band view" id="sw-xron">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#sw-olami">Star Wars</a> / Xronologiya</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-film">Film va seriallar</a> / <a href="#sw-olami">Star Wars</a> / Xronologiya</div>
   <h2>Galaktika xronologiyasi</h2>
   <p>Yillar "Yavin jangi"dan oldin (YJO) va keyin (YJK) hisoblanadi: bu birinchi filmdagi O'lim yulduzi portlagan jang. Har bir voqea ostida uni qaysi film, serial yoki kitobning qayerida topish mumkinligi yozilgan.</p>
   <div class="tl" id="sw-tl"></div>
@@ -1042,7 +1028,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 
 <section class="band view" id="sw-obraz">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#sw-olami">Star Wars</a> / Qahramonlar</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-film">Film va seriallar</a> / <a href="#sw-olami">Star Wars</a> / Qahramonlar</div>
   <h2>Qahramonlar</h2>
   <p class="note">Star Wars filmlari va seriallarining 2759 qahramoni: 11 film va 9 serialda ko'ringan nomi bor qahramonlar, epizodiklari bilan. Har birini bossangiz, oilasi, do'stlari va raqiblari bilan bog'langan sahifasi ochiladi. Spoyler bor.</p>
   <div data-q="sw"></div>
@@ -1060,12 +1046,45 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
  </div>
 </section>
 <div id="franchises"></div>
-<section class="band view" id="olamlar">
+<section class="band view" id="bolim-film">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / Boshqa olamlar</div>
-  <h2>Boshqa olamlar</h2>
-  <p>O'z tarixi, qahramonlari va qoidalari bor katta dunyolar. Har birida asarlar va ularning tartibi, xronologiya, qahramonlar xaritasi, bilimlar va manbalar bor.</p>
-  <div id="ol-all"></div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / Film va seriallar</div>
+  <h2>Film va seriallar</h2>
+  <p>Asosan kino va seriallari bilan mashhur olamlar. Olamning boshqa turdagi asarlari ham o'z sahifasida turadi.</p>
+  <div class="olg" data-bl="0">
+   <a class="olc" href="#lotr-olami" style="--a:#2b6243;--b:#c9a44a"><b>Uzuklar hukmdori olami</b><span>Hobbit, Uzuklar hukmdori, Qudrat uzuklari va Tolkien kitoblari.</span><div class="prog" id="pg-lotr"></div></a>
+   <a class="olc" href="#sw-olami" style="--a:#0b1a3a;--b:#7fb8ff"><b>Star Wars</b><span>Skayuoker dostoni, Mandalorian, Andor va galaktika kitoblari.</span><div class="prog" id="pg-sw"></div></a>
+   <a class="olc" href="#mcu-olami" style="--a:#7a0d12;--b:#ff5a5f"><b>Marvel (MCU)</b><span>Temir odamdan Qiyomat kunigacha: 39 film, Disney+ seriallari va qahramonlar.</span><div class="prog" id="pg-mcu"></div></a>
+  </div>
+ </div>
+</section>
+<section class="band view" id="bolim-kitob">
+ <div class="in">
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / Kitoblar</div>
+  <h2>Kitoblar</h2>
+  <p>Kitobdan boshlangan va asosan kitoblari bilan mashhur olamlar. Olamning boshqa turdagi asarlari ham o'z sahifasida turadi.</p>
+  <div class="olg" data-bl="1">
+  </div>
+ </div>
+</section>
+<section class="band view" id="bolim-manga">
+ <div class="in">
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / Manga va anime</div>
+  <h2>Manga va anime</h2>
+  <p>Yapon mangalari va ular asosidagi anime olamlari. Olamning boshqa turdagi asarlari ham o'z sahifasida turadi.</p>
+  <div class="olg" data-bl="2">
+   <a class="olc" href="#op-olami" style="--a:#0a3d6b;--b:#ffc93c"><b>One Piece</b><span>Luffi va Somon shlyapalar: manga, anime, filmlar va Netflix seriali.</span><div class="prog" id="pg-op"></div></a>
+  </div>
+ </div>
+</section>
+<section class="band view" id="bolim-oyin">
+ <div class="in">
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / O'yinlar</div>
+  <h2>O'yinlar</h2>
+  <p>Avval o'yin sifatida chiqqan olamlar: keyin ular film, serial va kitoblarga aylangan. Olamning boshqa turdagi asarlari ham o'z sahifasida turadi.</p>
+  <div class="olg" data-bl="3">
+   <a class="olc" href="#re-olami" style="--a:#0f2a14;--b:#5fd07a"><b>Resident Evil</b><span>Umbrella, T-virus va Rakkun-siti: o'yinlar, kinolar, animatsiya va qahramonlar.</span><div class="prog" id="pg-re"></div></a>
+  </div>
  </div>
 </section>
 <section class="band view" id="asar"><div class="in" id="asar-body"></div></section>
@@ -1073,7 +1092,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 
 <section class="band view" id="obrazlar">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#lotr-olami">LOTR</a> / Qahramonlar</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-film">Film va seriallar</a> / <a href="#lotr-olami">LOTR</a> / Qahramonlar</div>
   <h2>Qahramonlar</h2>
   <p class="note">Hobbit, Uzuklar hukmdori, Rohirrimlar urushi va Qudrat uzuklarida nomi bor qahramonlar. Har birini bossangiz, oilasi, do'stlari va raqiblari bilan bog'langan sahifasi ochiladi. Spoyler bor.</p>
   <div data-q="lotr"></div>
@@ -1098,7 +1117,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 <footer class="band">
  <div class="in">
   <p><b style="color:#fff">Yangi kino qo'shish yoki tuzatish.</b> Kinoni ko'rib bo'lgach, loyihada nomini va bahoingizni yozing, yoki sahifaning kerakli joyiga izoh (comment) qoldiring. Claude saytni o'sha yerda yangilaydi.</p>
-  <p>MYLIFE · Doston uchun shaxsiy kino kutubxonasi · Oxirgi yangilanish: 2026-12-25 (Boshqa olamlar: Taxtlar o'yini: 1-kitob to'liq solishtirildi)</p>
+  <p>MYLIFE · Doston uchun shaxsiy kino kutubxonasi · Oxirgi yangilanish: 2026-12-26 (4 ta asosiy bo'lim)</p>
  </div>
 </footer>
 
@@ -1199,7 +1218,7 @@ const RECS=[
 const allParts=FR.flatMap(f=>f.parts);
 const mins=allParts.reduce((a,p)=>a+p.min,0);
 document.getElementById('stats').innerHTML=[
- [allParts.length+RESEEN.length,'film ko\'rilgan'],[1,'serial ko\'rilgan'],[0,'kitob o\'qilgan'],[Math.round(mins/60),'soat ekranda'],[5,'franshiza']
+ [allParts.length+RESEEN.length,'film ko\'rilgan'],[1,'serial ko\'rilgan'],[0,'kitob o\'qilgan'],[Math.round(mins/60),'soat ekranda'],['<i id="st-olam" style="font-style:normal"></i>','olam']
 ].map(([n,l])=>`<div><b>${n}</b><span>${esc(l)}</span></div>`).join('');
 
 const COL=[['#8a5a1e','#1a0f06'],['#9a2c12','#160605'],['#4a5260','#0d0f13'],['#2b6243','#08120c'],['#3e5068','#0b0f16'],['#8a6a1c','#130d04'],
@@ -1252,7 +1271,7 @@ const diagram=f=>{
 
 document.getElementById('franchises').innerHTML=FR.map(f=>`<section class="band fr view" id="${f.id}">
  <div class="in">
-  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#lotr-olami">LOTR</a> / <a href="#lotr-kinolar">Kinolar</a> / ${esc(f.name)}</div>
+  <div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-film">Film va seriallar</a> / <a href="#lotr-olami">LOTR</a> / <a href="#lotr-kinolar">Kinolar</a> / ${esc(f.name)}</div>
   <div class="fhead"><div><h2>${esc(f.name)}</h2><p>${esc(f.kind)}, ${esc(f.years)}, rejissyor ${esc(f.dir)}. Manba: ${esc(f.src.title)}, ${esc(f.src.author)}, ${esc(f.src.year)}.</p><p class="note">${esc(f.src.note)}</p></div></div>
   <div class="parts">${f.parts.map((p,i)=>`<div class="part"><h3>${i+1}. ${esc(p.t)}</h3><div class="meta">${esc(p.en)} · ${p.y} · ${p.min} daqiqa</div><p>${esc(p.s)}</p>${FPID(p.en)?`<a class="fbtn" href="#film/${FPID(p.en)}">To'liq voqealar rivoji, rasmlar bilan →</a>`:''}<div class="myr">Mening bahoim: ${rate(p.rate)}</div><div class="lk">${LK((f.id==='lotr'?'The Lord of the Rings ':'The Hobbit ')+p.en,'film')}</div></div>`).join('')}</div>
   <h3>Obrazlar xaritasi</h3>
@@ -1273,7 +1292,7 @@ const route=()=>{let h=location.hash.slice(1),t=null,fid=null,qz='';if(h.startsW
  if(el&&!el.classList.contains('view')){const v=el.closest('.view');if(v){t=el;h=v.id}}
  if(!document.querySelector('.view#'+CSS.escape(h||'x')))h='bosh';
  document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id===h));
- const LV=['lotr-olami','lotr-xarita','lotr-bilim','lotr-kinolar','lotr-seriallar','lotr-kitoblar','hobbit','lotr','xronologiya','obrazlar','tavsiyalar'],SV=['sw-olami','sw-kinolar','sw-seriallar','sw-kitoblar','sw-bilim','sw-xron','sw-obraz'],inL=qz==='lotr'||LV.includes(h)||['lotr','rop'].includes(FRZ(fid)),inS=qz==='sw'||SV.includes(h)||FRZ(fid)==='sw',RV=['re-olami','re-kinolar','re-seriallar','re-oyinlar','re-bilim','re-xron','re-obraz'],inR=qz==='re'||RV.includes(h)||FRZ(fid)==='re',MV=['mcu-olami','mcu-kinolar','mcu-seriallar','mcu-bilim','mcu-xron','mcu-obraz'],OV=['op-olami','op-manga','op-anime','op-xron','op-obraz','arc','anime'],inM=qz==='mcu'||MV.includes(h)||FRZ(fid)==='mcu',ol=olNav(h,qz),inO=qz==='op'||OV.includes(h)||FRZ(fid)==='op',top=inL?'lotr-olami':inS?'sw-olami':inR?'re-olami':inM?'mcu-olami':inO?'op-olami':ol?'olamlar':h;
+ const LV=['lotr-olami','lotr-xarita','lotr-bilim','lotr-kinolar','lotr-seriallar','lotr-kitoblar','hobbit','lotr','xronologiya','obrazlar','tavsiyalar'],SV=['sw-olami','sw-kinolar','sw-seriallar','sw-kitoblar','sw-bilim','sw-xron','sw-obraz'],inL=qz==='lotr'||LV.includes(h)||['lotr','rop'].includes(FRZ(fid)),inS=qz==='sw'||SV.includes(h)||FRZ(fid)==='sw',RV=['re-olami','re-kinolar','re-seriallar','re-oyinlar','re-bilim','re-xron','re-obraz'],inR=qz==='re'||RV.includes(h)||FRZ(fid)==='re',MV=['mcu-olami','mcu-kinolar','mcu-seriallar','mcu-bilim','mcu-xron','mcu-obraz'],OV=['op-olami','op-manga','op-anime','op-xron','op-obraz','arc','anime'],inM=qz==='mcu'||MV.includes(h)||FRZ(fid)==='mcu',ol=olNav(h,qz),inO=qz==='op'||OV.includes(h)||FRZ(fid)==='op',tk=inL?'lotr':inS?'sw':inR?'re':inM?'mcu':inO?'op':ol,top=tk?'bolim-'+OLB[blN(tk)]:h;
  document.getElementById('lnav').classList.toggle('on',inL);document.getElementById('swnav').classList.toggle('on',inS);document.getElementById('renav').classList.toggle('on',inR);document.getElementById('mcunav').classList.toggle('on',inM);document.getElementById('opnav').classList.toggle('on',inO);
  const lh=(h==='hobbit'||h==='lotr'||h==='film')?(FRZ(fid)==='rop'?'lotr-seriallar':'lotr-kinolar'):h==='arc'?'op-manga':h==='anime'?'op-anime':h==='qah'?(QC[qz]||QC.op).v:h==='asar'?qz+'-asar':h;document.querySelectorAll('.lnav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+lh));
  document.querySelectorAll('#menu a').forEach(a=>{const on=a.getAttribute('href')==='#'+top;a.classList.toggle('on',on);if(on){const n=a.parentElement;n.scrollLeft=a.offsetLeft-n.offsetLeft-16}});
@@ -1798,7 +1817,7 @@ function qahShow(h){const k=h.includes('/')?h.split('/')[0]:'op',id=h.split('/')
  const me=D.by[id];
  const sec=(t,l,nt)=>l.length?`<h3 style="margin-top:28px">${t} <small style="opacity:.6">(${l.length})</small></h3>${nt?`<p class="note">${nt}</p>`:''}<div class="qg s">${l.map(([i,s],j)=>qTile(D.q[i],s,j>=18)).join('')}</div>${l.length>18?`<button class="btn gh" type="button" data-all>Yana ${l.length-18} ta</button>`:''}`:'';
  const gt=i=>{const q=D.q[i];return (e.l||0)[i]||(q.g.length?D.g[q.g[0][0]].t:'')},A=D.arcs.flatMap(a=>a.k.filter(k=>(k[3]||[]).some(x=>x[0]===id)).map(k=>[a.id,D.at[a.id],k[1]]));
- box.innerHTML=`<div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#${C.hub}">${C.t}</a> / <a href="#${C.v}">Qahramonlar</a> / ${esc(e.n)}</div><h2>${esc(e.n)}</h2>${e.w?`<div class="fmeta">${esc(e.w)}</div>`:''}
+ box.innerHTML=`<div class="crumb"><a href="#bosh">Bosh sahifa</a> / ${blA(C.hub.split('-')[0])}<a href="#${C.hub}">${C.t}</a> / <a href="#${C.v}">Qahramonlar</a> / ${esc(e.n)}</div><h2>${esc(e.n)}</h2>${e.w?`<div class="fmeta">${esc(e.w)}</div>`:''}
  <div class="qp">${qImg(e,320)}<div><p class="arcm">${esc(e.x)}</p>${qFacts(D,e)}</div></div>
  ${krFull(D,e)}${qMap(D,e)}${sec('Oilasi va yaqinlari',e.r[0])}${sec("Do'stlari va ittifoqchilari",e.r[1].map(i=>[i,gt(i)]))}${sec("Raqiblari va jang qilganlari",e.r[2].map(i=>[i,gt(i)]),"Bir marta to'qnashganlar ham kiradi, keyin yarashganlar ham.")}${sec("Boshqa aloqador qahramonlar",e.r[3].map(i=>[i,gt(i)]))}
  ${A.length?`<h3 style="margin-top:28px">Arclar bo'yicha tahlil</h3><div class="arcx">${A.map(([a,t,x])=>`<h4><a href="#arc/${a}">${esc(t)}</a></h4><p>${esc(x)}</p>`).join('')}</div>`:''}
@@ -1808,7 +1827,7 @@ document.getElementById('qah-body').addEventListener('click',e=>{const b=e.targe
 function opTl(){const box=document.getElementById('op-tl');Promise.all([opLoad(),qyLoad()]).then(([D,Q])=>{const n=Object.fromEntries(D.arcs.map(a=>[a.id,a.t.split(':')[0]]));
  box.innerHTML=D.tl.map(([era,rows],k)=>`<h3 style="margin-top:26px">${esc(era)}</h3><div class="tl arct">${rows.map(([y,t,id,b,im],j)=>`<div class="row${b?' big':''}${im?' pic':''}"><div class="yr">${esc(y)}</div><div>${esc(t)}${id?` <a class="go" href="#arc/${id}">${esc(n[id])} →</a>`:''}${qyH(Q&&Q.op[k][j])}</div>${opImg(im,y)}</div>`).join('')}</div>`).join('')}).catch(()=>{box.innerHTML='<p class="note">Yuklab bo\'lmadi, sahifani yangilang.</p>'})}
 function arcShow(id){const box=document.getElementById('arc-body');box.innerHTML='<p class="note">Yuklanmoqda...</p>';Promise.all([opLoad(),qyLoad()]).then(([D,Q])=>{if(location.hash!=='#arc/'+id)return;const an=Q?Q.arc[id]:[],L=D.arcs,i=L.findIndex(a=>a.id===id),a=L[i];if(!a){box.innerHTML='<p class="note">Arc topilmadi. <a href="#op-manga">Barcha arclar</a></p>';return}const pv=L[i-1],nx=L[i+1];
- box.innerHTML=`<div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#op-olami">One Piece</a> / <a href="#op-manga">Manga</a> / ${esc(a.t.split(':')[0])}</div>
+ box.innerHTML=`<div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-manga">Manga va anime</a> / <a href="#op-olami">One Piece</a> / <a href="#op-manga">Manga</a> / ${esc(a.t.split(':')[0])}</div>
  <h2>${esc(a.t)}</h2><div class="fmeta">${esc(a.en)} · ${i+1}-arc (33 tadan) · ${esc(a.sg)}</div>
  <div class="kpis"><div><b>${esc(a.ch)}</b><span>manga boblari</span></div><div><b>${esc(a.v)}</b><span>tomlar</span></div><div><b>${esc(a.ep)}</b><span>anime qismlari · <a href="#anime/${a.id}">har biri alohida</a></span></div></div>
  <p class="note">Joy: ${esc(a.w)}</p><p class="arcm">${esc(a.m)}</p>
@@ -1830,7 +1849,7 @@ const epDt=d=>{const[y,m,k]=d.split('-');return `${y}-yil ${+k}-${OY[m-1]}`};
 const epCard=(n,E)=>{const[d,t,en,p,f]=E[n-1];return `<div>${opImg(`https://static.wikia.nocookie.net/onepiece/images/${p}/Episode_${n}.png/revision/latest/scale-to-width-down/400`,n+'-qism')}<small>${n}-qism${f?`<i>${EPF[f]}</i>`:''}</small><p>${esc(t)}</p><span>${esc(en)} · ${epDt(d)}</span></div>`};
 function animeShow(id){const box=document.getElementById('anime-body');box.innerHTML='<p class="note">Yuklanmoqda...</p>';Promise.all([opaLoad(),opLoad(),qyLoad()]).then(([N,D,Q])=>{if(location.hash!=='#anime/'+id)return;const L=N.arcs,i=L.findIndex(a=>a.id===id),a=L[i];if(!a){box.innerHTML='<p class="note">Arc topilmadi. <a href="#op-anime">Barcha anime arclari</a></p>';return}
  const m=a.f?null:D.arcs.find(x=>x.id===id),b=m||a,an=m&&Q?Q.arc[id]:[],pv=L[i-1],nx=L[i+1],T=x=>esc(x.t.split(':')[0]),eps=a.r.flatMap(([x,y])=>Array.from({length:y-x+1},(_,k)=>x+k)),rt=a.r.map(r=>r.join('–')).join(', '),yr=n=>N.e[n-1][0].slice(0,4),y1=yr(eps[0]),y2=yr(eps[eps.length-1]),fl=a.f?0:eps.filter(n=>N.e[n-1][4]).length,PG=24;
- box.innerHTML=`<div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#op-olami">One Piece</a> / <a href="#op-anime">Anime</a> / ${T(a)}</div>
+ box.innerHTML=`<div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#bolim-manga">Manga va anime</a> / <a href="#op-olami">One Piece</a> / <a href="#op-anime">Anime</a> / ${T(a)}</div>
  <h2>${esc(a.t)}</h2><div class="fmeta">${esc(a.en)} · ${i+1}-anime arci (${L.length} tadan) · ${esc(a.sg)}</div>
  <div class="kpis"><div><b>${rt}</b><span>anime qismlari</span></div><div><b>${eps.length} ta</b><span>qism${fl?`, ${fl} tasi mangada yo'q yoki eslatma`:''}</span></div><div><b>${y1===y2?y1:y1+'–'+y2}</b><span>efirga chiqqan yillari</span></div><div><b>${m?esc(a.ch):"Yo'q"}</b><span>${m?'manga boblari':a.nt==='muqova'?'mangada faqat bob muqovalarida':"mangada bu voqea yo'q"}</span></div></div>
  <p class="note">Joy: ${esc(b.w)}</p><p class="arcm">${esc(b.m)}</p>${a.f?`<p class="note">${a.nt==='film'?"Bu arc animening o'zida, film oldidan tayyorlangan. ":a.nt==='muqova'?"Bu voqea mangada boblar muqovasidagi rasmlarda aytilgan, anime uni to'liq qism qilgan. ":"Bu arc anime uchun maxsus yozilgan. "}O'tkazib yuborsangiz ham asosiy voqea tushunarli qoladi.</p>`:`<p><a class="btn gh" href="#arc/${id}">Shu arcning manga sahifasi: ${esc(a.ch)}-boblar</a></p>`}
@@ -1862,9 +1881,11 @@ function blShow(h){const el=document.querySelector('#'+CSS.escape(h||'x')+' [dat
    box.innerHTML=L.map(([c,a],i)=>`<details class="bart"${!w&&i===0?' open':''}><summary><span>${w?esc(c.t)+': ':''}${esc(a.t)}</span></summary><div class="bbody">${a.h}</div></details>`).join('')||'<p class="note">Hech narsa topilmadi.</p>'};
   chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.id;q.value='';draw()});q.addEventListener('input',draw);draw();
  }).catch(()=>{delete el.dataset.on;box.innerHTML='<p class="note">Yuklab bo\'lmadi, sahifani yangilang.</p>'})}
-/* Boshqa olamlar: ro'yxat shu yerda, har birining ma'lumoti ol-<k>.json (umumiy, asarlar, xronologiya), bilim-<k>.json, <k>-qah.json va <k>-xarita.json da.
+/* Olamlar: ro'yxat shu yerda, har birining ma'lumoti ol-<k>.json (umumiy, asarlar, xronologiya), bilim-<k>.json, <k>-qah.json va <k>-xarita.json da.
    Yangi olam: OL ga bitta qator va to'rtta fayl. k kalit, t nom, c turkum, d tavsif, a va b ranglar, go xarita markazi, gn uning nomi, ex, ex2 qidiruv misollari */
-const OLC=['Film va seriallar','Kitoblar','Manga va anime','Animatsiya va o\'yinlar'];
+const OLC=['Film va seriallar','Kitoblar','Manga va anime','O\'yinlar'],OLB=['film','kitob','manga','oyin'];
+/* Alohida yig'ilgan 5 olam qaysi bo'limda (kartalari HTML da, #bolim-* ichida). blN: olamning bo'lim raqami, blA: yo'l ko'rsatkichdagi havola */
+const BL5={lotr:0,rop:0,sw:0,mcu:0,op:2,re:3},blN=k=>k in BL5?BL5[k]:olBy(k).c,blA=k=>`<a href="#bolim-${OLB[blN(k)]}">${OLC[blN(k)]}</a> / `;
 const OL=[
 /*OL*/
 {"k":"got","t":"Taxtlar o'yini","c":0,"d":"Vesteros: Temir taxt, ajdarlar va Devor ortidagi xavf. Uch serial va kitoblar.","a":"#1c2430","b":"#c9a45c","go":"starklar","gn":"Starklar","ex":"Tirion","ex2":"Reyniira","s":[["Taxtlar o'yini, 1-mavsum","s1","Game of Thrones: Season 1 · 2011"],["2-mavsum","s2","Game of Thrones: Season 2 · 2012"],["3-mavsum","s3","Game of Thrones: Season 3 · 2013"],["4-mavsum","s4","Game of Thrones: Season 4 · 2014"],["5-mavsum","s5","Game of Thrones: Season 5 · 2015"],["6-mavsum","s6","Game of Thrones: Season 6 · 2016"],["7-mavsum","s7","Game of Thrones: Season 7 · 2017"],["8-mavsum","s8","Game of Thrones: Season 8 · 2019"],["Ajdarlar xonadoni, 1-mavsum","hd1","House of the Dragon: Season 1 · 2022"],["Ajdarlar xonadoni, 2-mavsum","hd2","House of the Dragon: Season 2 · 2024"],["Ajdarlar xonadoni, 3-mavsum","hd3","House of the Dragon: Season 3 · 2026"],["Yetti qirollik ritsari, 1-mavsum","ksk","A Knight of the Seven Kingdoms: Season 1 · 2026"],["Taxtlar o'yini","b1","A Game of Thrones · 1996"],["Qirollar to'qnashuvi","b2","A Clash of Kings · 1998"],["Qilichlar bo'roni","b3","A Storm of Swords · 2000"],["Qarg'alar bazmi","b4","A Feast for Crows · 2005"],["Ajdarlar bilan raqs","b5","A Dance with Dragons · 2011"],["Yetti qirollik ritsari","dunk","A Knight of the Seven Kingdoms · 1998–2010"],["Olov va qon","fb","Fire & Blood · 2018"],["Muz va olov olami","wif","The World of Ice & Fire · 2014"]]},
@@ -1888,22 +1909,24 @@ const OL=[
 {"k":"hxh","t":"Hunter x Hunter","c":2,"d":"O'n bir yoshli Gon otasini topish uchun dunyodagi eng xavfli imtihonga yoziladi: Xanter bo'lish kerak.","a":"#0b1a12","b":"#5fd06f","go":"tort-dost","gn":"To'rt do'st","ex":"Gon Freecss","ex2":"Killua Zoldyck","s":[["Xanter imtihoni","m1","Hunter Exam · 1998"],["Samoviy arena","m2","Heavens Arena · 1998"],["Yorknyu","m3","Yorknew City · 1999"],["Greed Island","m4","Greed Island · 2001"],["Chumolilar: NGL","m5","Chimera Ant I · 2003"],["Chumolilar: saroy","m6","Chimera Ant II · 2006"],["Rais saylovi va Alluka","m7","Chairman Election · 2011"],["Qora kit va shahzodalar","m8","Succession Contest I · 2012"],["Mafiya va to'da tarixi","m9","Succession Contest II · 2022"],["Favqulodda harbiy holat","m10","Special Martial Law · 2026"],["Kurapika xotiralari","p0","Kurapika's Memories · 2012"],["Xisokaning o'tmishi","p1","Hisoka's Past · 2016"],["Imtihon va Zoldiklar","a1","Hunter Exam · 2011"],["Samoviy arena","a2","Heavens Arena · 2012"],["Yorknyu","a3","Yorknew City · 2012"],["Greed Island","a4","Greed Island · 2012–2013"],["Chumolilar: NGL","a5","Chimera Ant I · 2013"],["Chumolilar: saroy","a6","Chimera Ant II · 2013–2014"],["Saylov va Alluka","a7","Election · 2014"],["Birinchi serial","b1","Hunter x Hunter · 1999–2001"],["Yorknyu yakuni","b2","OVA · 2002"],["Greed Island","b3","Greed Island OVA · 2003"],["G.I. Final","b4","G.I. Final · 2004"],["Qizil xayol","f1","Phantom Rouge · 2013"],["Oxirgi topshiriq","f2","The Last Mission · 2013"]]},
 {"k":"fma","t":"Fullmetal Alchemist","c":2,"d":"Ikki aka-uka onasini tiriltirmoqchi bo'ladi va tanasidan ayriladi. Endi ular yo'qotganini qaytarish yo'lini izlaydi.","a":"#170d0a","b":"#e0a030","go":"elriklar-va-rokbellar","gn":"Elriklar va Rokbellar","ex":"Edward Elric","ex2":"Alphonse Elric","s":[["Reol va yo'l","m1","The Two Alchemists · 2001"],["Nina va Skar","m2","An Alchemist's Anguish · 2001"],["5-laboratoriya va Hyuz","m3","Fullmetal Heart · 2002"],["Rash Vodiysi va Dablis","m4","Master and Apprentice · 2003"],["Sharqdan kelganlar","m5","Emissary From the East · 2004"],["Ochofat ichida","m6","In the Belly of the Beast · 2005"],["Ishval xotirasi","m7","The Hero of Ishval · 2006"],["Briggs","m8","The Northern Wall of Briggs · 2006"],["Kolbadagi mitti","m9","The Dwarf in the Flask · 2007"],["Va'da qilingan kun","m10","The Promised Day · 2008"],["Yakuniy jang","m11","Journey's End · 2009"],["Bonus boblar","m12","Bonus Chapters · 2002–2017"],["Yo'l boshi","a1","Again · 2009"],["Yangi ittifoqchilar","a2","Hologram · 2009"],["Buyuk shimol","a3","Golden Time Lover · 2009"],["Kserks siri","a4","Period · 2009–2010"],["Va'da qilingan kun","a5","Rain · 2010"],["To'rtta OVA","a6","Brotherhood OVA · 2009–2010"],["Imtihon va qizil suv","b1","Those Who Challenge the Sun · 2003"],["Tosh siri","b2","Marcoh's Notes · 2004"],["G'azab va Ochko'z","b3","Sin · 2004"],["Darvozaning narigi yog'i","b4","Laws and Promises · 2004"],["Premium OVA","b5","Premium Collection · 2006"],["Shambala zabtchisi","f1","Conqueror of Shamballa · 2005"],["Milosning muqaddas yulduzi","f2","The Sacred Star of Milos · 2011"],["Jonli film","l1","Fullmetal Alchemist · 2017"],["Skarning o'chi","l2","The Revenge of Scar · 2022"],["Oxirgi o'zgartirish","l3","The Last Transmutation · 2022"],["Olti roman","n1","Light Novels · 2003"],["PlayStation 2 uchligi","g1","Broken Angel trilogy · 2003–2005"],["Wii ikki o'yini","g2","Prince of the Dawn · 2009"],["Mobil o'yin","g3","Fullmetal Alchemist Mobile · 2022"]]},
 {"k":"berserk","t":"Berserk","c":2,"d":"Do'sti o'z orzusi uchun butun to'dasini qurbon qiladi. Tirik qolgan qilichboz endi u bilan ham, taqdirning o'zi bilan ham jang qiladi.","a":"#120b0d","b":"#c0392b","go":"gats-va-safdoshlari","gn":"Gats va safdoshlari","ex":"Guts","ex2":"Griffith","s":[["Qora qilichboz","m1","The Black Swordsman · 1989–1992"],["Oltin asr: kichkina askar","m2","The Golden Age · 1992–1993"],["Doldrey uchun jang","m3","The Battle for Doldrey · 1993–1994"],["Orzuning qulashi","m4","Demise of a Dream · 1994–1995"],["Minoradan qutqarish","m5","Reunion in the Abyss · 1995–1996"],["Tutilish","m6","The Eclipse · 1996–1997"],["Adashgan bolalar","m7","Lost Children · 1997–1998"],["Bog'lovchi zanjir","m8","Binding Chain · 1998–1999"],["Tug'ilish marosimi","m9","Birth Ceremony · 1999–2001"],["Muqaddas yovuz urush","m10","Holy Evil War · 2001–2004"],["Mingyillik lochini imperiyasi","m11","The Falcon of the Millennium Empire · 2004–2010"],["Elflar oroli","m12","Elf Island · 2010–2023"],["Sharqqa surgun","m13","Eastern Exile · 2023 – hozir"],["Qilich shamoli","a1","Sword-Wind Romance · 1997"],["Doldrey va ketish","a2","Conquerors · 1997–1998"],["Tutilish","a3","Time of Eternity · 1998"],["Hukmdor tuxumi","f1","The Egg of the King · 2012"],["Doldrey uchun jang","f2","The Battle for Doldrey · 2012"],["Kelish","f3","The Advent · 2013"],["Oltin asr: Xotira nashri","f4","Memorial Edition · 2022"],["Hukm","b1","Conviction · 2016"],["Mingyillik lochini","b2","Falcon of the Millennium Empire · 2017"],["Gatsning g'azabi","g1","Sword of the Berserk: Guts' Rage · 1999"],["Muqaddas yovuz urush","g2","Holy Evil War Chapter · 2004"],["Berserk Musou","g3","Berserk and the Band of the Hawk · 2016"],["Prototip","p1","Berserk: The Prototype · 1988"],["Olov ajdari ritsari","n1","The Flame Dragon Knight · 2017"]]},
-{"k":"atla","t":"Avatar: Aang haqida afsona","c":3,"d":"Yuz yil muz ichida uxlagan bola uyg'onadi. Xalqi yo'q qilingan, dunyo urushda, tinchlikni esa faqat u qaytara oladi.","a":"#0b1a24","b":"#4aa3c7","go":"aang-jamoasi","gn":"Aang jamoasi","ex":"Aang","ex2":"Zuko","s":[["Yangchen tongi","n3","The Dawn of Yangchen · 2022"],["Yangchen merosi","n4","The Legacy of Yangchen · 2023"],["Kyoshining yuksalishi","n1","The Rise of Kyoshi · 2019"],["Kyoshining soyasi","n2","The Shadow of Kyoshi · 2020"],["Rokuning sinovi","n5","The Reckoning of Roku · 2024"],["Rokuning uyg'onishi","n6","The Awakening of Roku · 2025"],["Birinchi kitob: Suv","s1","Book One: Water · 2005"],["Ikkinchi kitob: Yer","s2","Book Two: Earth · 2006"],["Uchinchi kitob: Olov","s3","Book Three: Fire · 2007–2008"],["Aks-sadolar shahri","n7","City of Echoes · 2025"],["Yo'qolgan sarguzashtlar","d1","The Lost Adventures · 2005–2019"],["Urush kunlari: yakka hikoyalar","d2","War-era graphic novels · 2020–2026"],["Va'da","c1","The Promise · 2012"],["Izlanish","c2","The Search · 2013"],["Yoriq","c3","The Rift · 2014"],["Tutun va soya","c4","Smoke and Shadow · 2015–2016"],["Shimol va Janub","c5","North and South · 2016–2017"],["Nomutanosiblik","c6","Imbalance · 2018–2019"],["Tinchlik kunlari: yakka hikoyalar","d3","Post-war graphic novels · 2021–2025"],["Avatar Aang: Oxirgi havo sohibi","a1","Avatar Aang: The Last Airbender · 2026"],["Respublika shahri uchqunlari","w1","Republic City Hustle · 2013"],["Korra, birinchi kitob: Havo","k1","Book One: Air · 2012"],["Korra, ikkinchi kitob: Ruhlar","k2","Book Two: Spirits · 2013"],["Korra, uchinchi kitob: O'zgarish","k3","Book Three: Change · 2014"],["Korra, to'rtinchi kitob: Muvozanat","k4","Book Four: Balance · 2014"],["Korra haqida afsona (o'yin)","g1","The Legend of Korra · 2014"],["Hudud urushlari","t1","Turf Wars · 2017–2018"],["Imperiya xarobalari","t2","Ruins of the Empire · 2019–2020"],["Korra davri: yakka hikoyalar","d4","Korra-era graphic novels · 2022–2026"],["Avatar: Yetti boshpana","v1","Avatar: Seven Havens · 2026"],["Avatar: Oxirgi havo sohibi (Netflix), 1-fasl","l1","Netflix, season 1 · 2024"],["Avatar: Oxirgi havo sohibi (Netflix), 2-fasl","l2","Netflix, season 2 · 2026"],["Oxirgi havo sohibi","o1","The Last Airbender · 2010"],["Muvozanat izlab","g2","Quest for Balance · 2023"],["Avatar afsonalari (rolli o'yin)","g3","Avatar Legends: The Roleplaying Game · 2022"]]},
+{"k":"atla","t":"Avatar: Aang haqida afsona","c":0,"d":"Yuz yil muz ichida uxlagan bola uyg'onadi. Xalqi yo'q qilingan, dunyo urushda, tinchlikni esa faqat u qaytara oladi.","a":"#0b1a24","b":"#4aa3c7","go":"aang-jamoasi","gn":"Aang jamoasi","ex":"Aang","ex2":"Zuko","s":[["Yangchen tongi","n3","The Dawn of Yangchen · 2022"],["Yangchen merosi","n4","The Legacy of Yangchen · 2023"],["Kyoshining yuksalishi","n1","The Rise of Kyoshi · 2019"],["Kyoshining soyasi","n2","The Shadow of Kyoshi · 2020"],["Rokuning sinovi","n5","The Reckoning of Roku · 2024"],["Rokuning uyg'onishi","n6","The Awakening of Roku · 2025"],["Birinchi kitob: Suv","s1","Book One: Water · 2005"],["Ikkinchi kitob: Yer","s2","Book Two: Earth · 2006"],["Uchinchi kitob: Olov","s3","Book Three: Fire · 2007–2008"],["Aks-sadolar shahri","n7","City of Echoes · 2025"],["Yo'qolgan sarguzashtlar","d1","The Lost Adventures · 2005–2019"],["Urush kunlari: yakka hikoyalar","d2","War-era graphic novels · 2020–2026"],["Va'da","c1","The Promise · 2012"],["Izlanish","c2","The Search · 2013"],["Yoriq","c3","The Rift · 2014"],["Tutun va soya","c4","Smoke and Shadow · 2015–2016"],["Shimol va Janub","c5","North and South · 2016–2017"],["Nomutanosiblik","c6","Imbalance · 2018–2019"],["Tinchlik kunlari: yakka hikoyalar","d3","Post-war graphic novels · 2021–2025"],["Avatar Aang: Oxirgi havo sohibi","a1","Avatar Aang: The Last Airbender · 2026"],["Respublika shahri uchqunlari","w1","Republic City Hustle · 2013"],["Korra, birinchi kitob: Havo","k1","Book One: Air · 2012"],["Korra, ikkinchi kitob: Ruhlar","k2","Book Two: Spirits · 2013"],["Korra, uchinchi kitob: O'zgarish","k3","Book Three: Change · 2014"],["Korra, to'rtinchi kitob: Muvozanat","k4","Book Four: Balance · 2014"],["Korra haqida afsona (o'yin)","g1","The Legend of Korra · 2014"],["Hudud urushlari","t1","Turf Wars · 2017–2018"],["Imperiya xarobalari","t2","Ruins of the Empire · 2019–2020"],["Korra davri: yakka hikoyalar","d4","Korra-era graphic novels · 2022–2026"],["Avatar: Yetti boshpana","v1","Avatar: Seven Havens · 2026"],["Avatar: Oxirgi havo sohibi (Netflix), 1-fasl","l1","Netflix, season 1 · 2024"],["Avatar: Oxirgi havo sohibi (Netflix), 2-fasl","l2","Netflix, season 2 · 2026"],["Oxirgi havo sohibi","o1","The Last Airbender · 2010"],["Muvozanat izlab","g2","Quest for Balance · 2023"],["Avatar afsonalari (rolli o'yin)","g3","Avatar Legends: The Roleplaying Game · 2022"]]},
 {"k":"lol","t":"League of Legends va Arcane","c":3,"d":"Runeterra: rune sehri ustiga qurilgan dunyo. Yuz yetmishdan ortiq qahramon, o'n ming yillik tarix va \"Arcane\" seriali.","a":"#0a1428","b":"#c89b3c","go":"zaun","gn":"Zaun","ex":"Vi","ex2":"Jinx","s":[["Arcane, 1-fasl","a1","Arcane, Season 1 · 2021"],["Arcane, 2-fasl","a2","Arcane, Season 2 · 2024"],["Vayronagarchilik","r1","Ruination · 2022"],["Runeterra o'lkalari","r2","Realms of Runeterra · 2019"],["Garen: Birinchi qalqon","r3","Garen: First Shield · 2020"],["Ambessa: Bo'ri tanlagani","r4","Ambessa: Chosen of the Wolf · 2025"],["League of Legends","g1","League of Legends · 2009"],["Runeterra afsonalari","g2","Legends of Runeterra · 2020"],["Vayron bo'lgan qirol","g3","Ruined King · 2021"],["Xekstex tartibsizligi","g4","Hextech Mayhem · 2021"],["Sehr izlovchi","g5","The Mageseeker · 2023"],["CONV/RGENCE: Ekko hikoyasi","g6","CONVERGENCE: A League of Legends Story · 2023"],["Nunu qo'shig'i","g7","Song of Nunu · 2023"],["Bandl ertagi","g8","Bandle Tale · 2024"],["2XKO","g9","2XKO · 2025"],["Yovvoyi yoriq va Jamoaviy taktika","g10","Wild Rift, Teamfight Tactics · 2019"],["Ash: Urush onasi","c1","Ashe: Warmother · 2018"],["Lyuks","c2","Lux · 2019"],["Zed","c3","Zed · 2019"],["Katarina","c4","Katarina · 2023"],["Sobit yurak","c5","Steadfast Heart · 2021"],["Nunu va Villamp","c6","Nunu & Willump · 2023"],["Olovli to'lqinlar","h1","Burning Tides · 2015"],["Soya va omad","h2","Shadow and Fortune · 2015"],["Qisqa hikoyalar va hayot yo'llari","h3","Universe short stories · 2014"],["Kinolavhalar","v1","Cinematics · 2014"],["2025: Noksus va Ioniya","v2","Welcome to Noxus, Spirit Blossom Beyond · 2025"],["2026: Demasiya va jinlar","v3","For Demacia, Pandemonium · 2026"]]},
 {"k":"wow","t":"Warcraft","c":3,"d":"Azerot: orklar va odamlar urushidan boshlanib, xudolar, ajdarlar va o'liklar olamigacha yetgan dunyo. O'yinlar, romanlar, komikslar va film.","a":"#0b1a33","b":"#f8b700","go":"stormvind","gn":"Stormvind","ex":"Thrall","ex2":"Arthas Menethil","s":[["Warcraft: Orklar va odamlar","g1","Warcraft: Orcs & Humans · 1994"],["Warcraft II: Zulmat to'lqinlari","g2","Warcraft II: Tides of Darkness · 1995"],["Warcraft II: Qorong'i darvoza ortida","g3","Beyond the Dark Portal · 1996"],["Warcraft III: Tartibsizlik hukmronligi","g4","Warcraft III: Reign of Chaos · 2002"],["Warcraft III: Muzlagan taxt","g5","Warcraft III: The Frozen Throne · 2003"],["World of Warcraft","g6","World of Warcraft · 2004"],["Yonuvchi salib yurishi","g7","The Burning Crusade · 2007"],["Lich qiroli g'azabi","g8","Wrath of the Lich King · 2008"],["Ofat","g9","Cataclysm · 2010"],["Pandariya tumanlari","g10","Mists of Pandaria · 2012"],["Draenor hokimlari","g11","Warlords of Draenor · 2014"],["Legion","g12","Legion · 2016"],["Azerot uchun jang","g13","Battle for Azeroth · 2018"],["Soyalar yurti","g14","Shadowlands · 2020"],["Ajdarlar parvozi","g15","Dragonflight · 2022"],["Ichkaridagi urush","g16","The War Within · 2024"],["Yarim tun","g17","Midnight · 2026"],["Hearthstone va Rumble","g18","Hearthstone; Warcraft Rumble · 2014"],["Warcraft: Ikki dunyo to'qnashuvi","f1","Warcraft · 2016"],["Animatsiyalar va kinolavhalar","v1","Animated shorts & cinematics · 2013"],["Tangalilar urushi","b25","War of the Scaleborn · 2023"],["Aspektlar tongi","b17","Dawn of the Aspects · 2013"],["Qadimiylar urushi uchligi","b5","War of the Ancients Trilogy · 2004"],["O'rdaning yuksalishi","b7","Rise of the Horde · 2006"],["So'nggi Qo'riqchi","b4","The Last Guardian · 2002"],["Zulmat to'lqinlari","b8","Tides of Darkness · 2007"],["Qorong'i darvoza ortida","b9","Beyond the Dark Portal · 2008"],["Ajdar kuni","b2","Day of the Dragon · 2001"],["Urug'lar hokimi","b3","Lord of the Clans · 2001"],["Qon va sharaf","b1","Of Blood and Honor · 2001"],["Artas: Lich qirolining yuksalishi","b11","Arthas: Rise of the Lich King · 2009"],["Nafrat aylanasi","b6","Cycle of Hatred · 2006"],["Ajdar tuni","b10","Night of the Dragon · 2008"],["Bo'ron g'azabi","b12","Stormrage · 2010"],["Parchalanish","b13","The Shattering · 2010"],["Trall: Aspektlar shomi","b14","Thrall: Twilight of the Aspects · 2011"],["Bo'riyurak","b15","Wolfheart · 2011"],["Jeyna Praudmur: Urush to'lqinlari","b16","Jaina Proudmoore: Tides of War · 2012"],["Vol'jin: O'rda soyalari","b18","Vol'jin: Shadows of the Horde · 2013"],["Urush jinoyatlari","b19","War Crimes · 2014"],["Illidan","b20","Illidan · 2016"],["Sayohatchi turkumi","b21","World of Warcraft: Traveler · 2016"],["Bo'ron oldidan","b22","Before the Storm · 2018"],["Soyalar ko'tariladi","b23","Shadows Rising · 2020"],["Silvanas","b24","Sylvanas · 2022"],["Qon rishtalari","b26","Blood Ties · 2025"],["Warcraft: Durotan","b27","Warcraft: Durotan · 2016"],["Xronika, 1–4-jildlar","r1","World of Warcraft Chronicle · 2016"],["Qisqa hikoyalar","r2","Warcraft short stories · 2010"],["Azerot ertaklari","r3","Folk & Fairy Tales of Azeroth · 2021"],["World of Warcraft komiksi","c1","World of Warcraft: The Comic · 2007"],["Kul keltiruvchi","c2","Ashbringer · 2008"],["Oborotenlar la'nati","c3","Curse of the Worgen · 2011"],["Quyosh qudug'i uchligi","c4","The Sunwell Trilogy · 2005"],["Afsonalar","c5","Warcraft: Legends · 2008"],["Pandariya marvaridi","c6","Pearl of Pandaria · 2012"],["Qora chavandozlar va Qon qasami","c7","Dark Riders; Bloodsworn · 2013"],["Qo'shimchalar komikslari","c8","Warcraft digital comics · 2014"]]}
 ];
 const OLD={},olBy=k=>OL.find(o=>o.k===k),olK=h=>{const m=/^(.+)-(olami|asar|xron|obraz|bilim)$/.exec(h);return m&&olBy(m[1])?m:null};
 const olGet=k=>OLD[k]||(OLD[k]=fetch('ol-'+k+'.json').then(r=>{if(!r.ok)throw r.status;return r.json()}).catch(e=>{delete OLD[k];throw e}));
 const olC=o=>`<a class="olc" href="#${o.k}-olami" style="--a:${o.a};--b:${o.b}"><b>${esc(o.t)}</b><span>${esc(o.d)}</span></a>`;
-document.getElementById('ol-home').innerHTML=OL.slice(0,8).map(olC).join('');
-document.getElementById('ol-all').innerHTML=OLC.map((c,i)=>{const L=OL.filter(o=>o.c===i);return L.length?`<h3 style="margin-top:26px">${esc(c)}</h3><div class="olg">${L.map(olC).join('')}</div>`:''}).join('');
-document.getElementById('ol-views').innerHTML=OL.map(o=>{const V=(id,t,b)=>`<section class="band view olv" id="${o.k}-${id}" style="--a:${o.a};--b:${o.b}"><div class="in"${id==='bilim'?` data-bilim="${o.k}"`:''}><div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#olamlar">Boshqa olamlar</a> / ${t?`<a href="#${o.k}-olami">${esc(o.t)}</a> / ${t}`:esc(o.t)}</div>${b}</div></section>`,L='<p class="note">Yuklanmoqda...</p>';
+document.querySelectorAll('[data-bl]').forEach(e=>e.insertAdjacentHTML('beforeend',OL.filter(o=>o.c===+e.dataset.bl).map(olC).join('')));
+{const G=[['#1a2a6a','#7a0d12'],['#3a2a14','#8a6a1e'],['#0a3d6b','#c9601a'],['#0f2a14','#5a3a7a']];let all=0;
+document.getElementById('bl-home').innerHTML=OLC.map((t,i)=>{const N=[...document.querySelectorAll(`[data-bl="${i}"] .olc>b`)].map(b=>b.textContent);all+=N.length;return`<a class="hub" href="#bolim-${OLB[i]}" style="background:linear-gradient(110deg,#0c0d10 0%,rgba(12,13,16,.75) 45%,rgba(12,13,16,.15)),linear-gradient(160deg,${G[i][0]},#05060a 55%,${G[i][1]})"><div><span class="chip">${N.length} ta olam</span><h3>${esc(t)}</h3><p>${esc(N.join(', '))}</p><b class="btn">Ichiga kirish</b></div></a>`}).join('');
+document.getElementById('st-olam').textContent=all}
+document.getElementById('ol-views').innerHTML=OL.map(o=>{const V=(id,t,b)=>`<section class="band view olv" id="${o.k}-${id}" style="--a:${o.a};--b:${o.b}"><div class="in"${id==='bilim'?` data-bilim="${o.k}"`:''}><div class="crumb"><a href="#bosh">Bosh sahifa</a> / ${blA(o.k)}${t?`<a href="#${o.k}-olami">${esc(o.t)}</a> / ${t}`:esc(o.t)}</div>${b}</div></section>`,L='<p class="note">Yuklanmoqda...</p>';
  return V('olami','',`<h2>${esc(o.t)}</h2><div data-ol="u">${L}</div>`)+V('asar','Asarlar',`<h2>Asarlar</h2><div data-ol="w">${L}</div>`)+V('xron','Xronologiya',`<h2>Xronologiya</h2><div data-ol="x">${L}</div>`)
  +V('obraz','Qahramonlar',`<h2>Qahramonlar</h2><p class="note">Har birini bossangiz, oilasi, do'stlari va raqiblari bilan bog'langan sahifasi ochiladi. Spoyler bor.</p><div data-q="${o.k}"></div><div data-ol="o"></div>`)
  +V('bilim','Bilimlar',`<h2>Bilimlar</h2><p>Olam qoidalari, tarixi va tahlili. Spoyler bor.</p><input class="bsearch" type="search" placeholder="Bilimlardan qidirish..." aria-label="Bilimlardan qidirish"><div class="bchips"></div><p class="note bdesc"></p><div class="barts">${L}</div>`)}).join('');
 OL.forEach(o=>{QC[o.k]={v:o.k+'-obraz',hub:o.k+'-olami',t:o.t,go:o.go,gn:o.gn,ex:o.ex,ex2:o.ex2,fa:'Barcha asarlar',fl:'Asar'};QS[o.k]=qNew();ad(o.t,'Olam','#'+o.k+'-olami',o.d);(o.s||[]).forEach(([t,id,d])=>ad(t,'Asar · '+o.t,'#asar/'+o.k+'/'+id,d||''))});
-/* Olamning ikkinchi menyusi; olam sahifasi bo'lsa true */
-function olNav(h,qz){const m=olK(h),o=m?olBy(m[1]):(h==='qah'||h==='asar')&&olBy(qz),n=document.getElementById('olnav');n.classList.toggle('on',!!o);if(o){n.style.setProperty('--b',o.b);n.innerHTML=`<span>${esc(o.t)}</span>`+[['olami','Umumiy'],['asar','Asarlar'],['xron','Xronologiya'],['obraz','Qahramonlar'],['bilim','Bilimlar']].map(([v,t])=>`<a href="#${o.k}-${v}">${t}</a>`).join('')}return!!o||h==='olamlar'}
+/* Olamning ikkinchi menyusi; olam sahifasi bo'lsa uning kalitini qaytaradi */
+function olNav(h,qz){const m=olK(h),o=m?olBy(m[1]):(h==='qah'||h==='asar')&&olBy(qz),n=document.getElementById('olnav');n.classList.toggle('on',!!o);if(o){n.style.setProperty('--b',o.b);n.innerHTML=`<span>${esc(o.t)}</span>`+[['olami','Umumiy'],['asar','Asarlar'],['xron','Xronologiya'],['obraz','Qahramonlar'],['bilim','Bilimlar']].map(([v,t])=>`<a href="#${o.k}-${v}">${t}</a>`).join('')}return o?o.k:''}
 const olP=(o,w,i,n)=>poster({t:w.t,y:w.y+' · '+w.ty,href:'#asar/'+o.k+'/'+w.id,badge:n||w.ty,i,sub:w.en,img:wkS(w.i,400)});
 /* Ko'rish yoki o'qish tartibi: rel [[asar, izoh]], '-' bilan boshlangani sarlavha */
 const olT=(o,D,L)=>{let n=0;return`<div class="grid" style="margin-top:14px">${L.map((x,i)=>{const[id,z]=Array.isArray(x)?x:[x];if(id[0]==='-')return`<div class="wsep">${esc(id.slice(1))}</div>`;const w=D.w.find(w=>w.id===id);return olP(o,z?{...w,en:z}:w,i,++n+'. '+w.ty)}).join('')}</div>`};
@@ -1923,7 +1946,7 @@ function olShow(h){const m=olK(h);if(!m)return;const o=olBy(m[1]),box=document.q
 document.getElementById('ol-views').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const v=b.closest('.view');if(b.dataset.t){v.querySelectorAll('[data-t]').forEach(x=>x.classList.toggle('on',x===b));v.querySelectorAll('[data-tb]').forEach(x=>x.hidden=x.dataset.tb!==b.dataset.t)}else if(b.dataset.e)v.querySelector(`[data-er="${b.dataset.e}"]`).scrollIntoView({behavior:'smooth'})});
 /* Bitta asar sahifasi: #asar/<k>/<id>. w: p matn, s bosqichlar [sarlavha, matn, rasm], l saboqlar, f faktlar */
 function asarShow(h){const[,k,id]=h.split('/'),o=olBy(k),box=document.getElementById('asar-body');box.innerHTML='<p class="note">Yuklanmoqda...</p>';if(!o)return;box.style.setProperty('--b',o.b);olGet(k).then(D=>{if(location.hash!=='#'+h)return;const i=D.w.findIndex(w=>w.id===id),w=D.w[i];if(!w){box.innerHTML=`<p class="note">Asar topilmadi. <a href="#${k}-asar">Barcha asarlar</a></p>`;return}const P=D.w[i-1],N=D.w[i+1];
- box.innerHTML=`<div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="#${k}-olami">${esc(o.t)}</a> / <a href="#${k}-asar">Asarlar</a> / ${esc(w.t)}</div><div class="fhero">${w.i?`<img src="${wkS(w.i,500)}" alt="" referrerpolicy="no-referrer" onerror="opErr(this)">`:'<span></span>'}<div><h2 style="margin-top:0">${esc(w.t)}</h2><div class="fmeta">${esc([w.en,w.ty,w.y,w.c].filter(Boolean).join(' · '))}</div>${w.w?`<div class="fmeta"><b>Olam ichida:</b> ${esc(w.w)}</div>`:''}${w.p.map(p=>`<p>${esc(p)}</p>`).join('')}</div></div>
+ box.innerHTML=`<div class="crumb"><a href="#bosh">Bosh sahifa</a> / ${blA(k)}<a href="#${k}-olami">${esc(o.t)}</a> / <a href="#${k}-asar">Asarlar</a> / ${esc(w.t)}</div><div class="fhero">${w.i?`<img src="${wkS(w.i,500)}" alt="" referrerpolicy="no-referrer" onerror="opErr(this)">`:'<span></span>'}<div><h2 style="margin-top:0">${esc(w.t)}</h2><div class="fmeta">${esc([w.en,w.ty,w.y,w.c].filter(Boolean).join(' · '))}</div>${w.w?`<div class="fmeta"><b>Olam ichida:</b> ${esc(w.w)}</div>`:''}${w.p.map(p=>`<p>${esc(p)}</p>`).join('')}</div></div>
  ${w.s?`<h3 style="margin-top:34px">Voqealar rivoji</h3><p class="note">${w.s.length} bosqich. Spoyler bor.</p><div class="tl arct">${w.s.map(([a,b,im],j)=>`<div class="row${im?' pic':''}"><div class="yr">${j+1}</div><div><b>${esc(a)}</b>${esc(b)}</div>${olImg(im,a)}</div>`).join('')}</div>`:''}
  ${w.f?`<h3 style="margin-top:30px">Qiziqarli faktlar</h3><ul class="diff">${w.f.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${w.l?`<h3 style="margin-top:30px">Hayotiy saboqlar</h3><ul class="diff">${w.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
  <div class="fnav">${P?`<a class="fbtn" href="#asar/${k}/${P.id}">← ${esc(P.t)}</a>`:'<span></span>'}${N?`<a class="fbtn" href="#asar/${k}/${N.id}">${esc(N.t)} →</a>`:''}</div>`}).catch(()=>{box.innerHTML='<p class="note">Yuklab bo\'lmadi, sahifani yangilang.</p>'})}
@@ -1937,7 +1960,7 @@ const FCACHE={},FHOME={lotr:['#lotr-kinolar','LOTR'],rop:['#lotr-seriallar','Qud
 /* st: #film/<id>/<bosqich> havolasi shu bosqichga olib boradi */
 function filmShow(id,st){const fr=FRZ(id),box=document.getElementById('film-body');if(!fr){box.innerHTML='<p class="note">Film topilmadi.</p>';return}
  const draw=L=>{const i=L.findIndex(f=>f.id===id),f=L[i];if(!f){box.innerHTML='<p class="note">Film topilmadi.</p>';return}const [hh,hn]=FHOME[fr],pv=L[i-1],nx=L[i+1],pim=(typeof wImg==="function"?wImg(f.q):imgOf(f.q));
-  box.innerHTML=`<div class="crumb"><a href="#bosh">Bosh sahifa</a> / <a href="${hh}">${esc(hn)}</a> / ${esc(f.t)}</div>
+  box.innerHTML=`<div class="crumb"><a href="#bosh">Bosh sahifa</a> / ${blA(fr)}<a href="${hh}">${esc(hn)}</a> / ${esc(f.t)}</div>
   <div class="fhero${f.se?' ep':''}">${f.se?(f.img?`<img src="${f.img}" alt="" referrerpolicy="no-referrer">`:''):pim?`<img src="${pim}" alt="" referrerpolicy="no-referrer">`:''}<div><h2 style="margin-top:0">${esc(f.t)}</h2><div class="fmeta">${f.se?f.se+'-mavsum, '+f.n+'-qism · ':''}${esc(f.en)} · ${f.y}${f.c?' · '+esc(f.c):''}</div>${f.w?`<div class="fmeta"><b>Olam ichida:</b> ${esc(f.w)}</div>`:''}${ratHTML(f.q,null,1)}
   <h3>${f.se?'Qism':'Film'} ma'nosi</h3>${f.m.map(p=>`<p>${esc(p)}</p>`).join('')}</div></div>
   ${f.k?`<h3 style="margin-top:30px">Asosiy qahramonlar</h3><div class="arch">${f.k.map(([n,a,d,im])=>`<div>${im?`<img class="opi" src="${im}" alt="" loading="lazy" referrerpolicy="no-referrer">`:''}<b>${esc(n)}</b>${a?`<span class="fmeta" style="display:block">${esc(a)}</span>`:''}<p>${esc(d)}</p></div>`).join('')}</div>`:''}
