@@ -1050,7 +1050,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
  <div class="in">
   <div class="crumb"><a href="#bosh">Bosh sahifa</a> / Film va seriallar</div>
   <h2>Film va seriallar</h2>
-  <p>Asosan kino va seriallari bilan mashhur olamlar. Olamning boshqa turdagi asarlari ham o'z sahifasida turadi.</p>
+  <p>Kino, serial va kitob olamlari. Olamning boshqa turdagi asarlari ham o'z sahifasida turadi.</p>
   <div class="olg" data-bl="0">
    <a class="olc" href="#lotr-olami" style="--a:#2b6243;--b:#c9a44a"><b>Uzuklar hukmdori olami</b><span>Hobbit, Uzuklar hukmdori, Qudrat uzuklari va Tolkien kitoblari.</span><div class="prog" id="pg-lotr"></div></a>
    <a class="olc" href="#sw-olami" style="--a:#0b1a3a;--b:#7fb8ff"><b>Star Wars</b><span>Skayuoker dostoni, Mandalorian, Andor va galaktika kitoblari.</span><div class="prog" id="pg-sw"></div></a>
@@ -1062,9 +1062,8 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
  <div class="in">
   <div class="crumb"><a href="#bosh">Bosh sahifa</a> / Kitoblar</div>
   <h2>Kitoblar</h2>
-  <p>Kitobdan boshlangan va asosan kitoblari bilan mashhur olamlar. Olamning boshqa turdagi asarlari ham o'z sahifasida turadi.</p>
-  <div class="olg" data-bl="1">
-  </div>
+  <p>Bu bo'lim hozircha bo'sh. Kitob olamlari <a href="#bolim-film">Film va seriallar</a> bo'limida, har birining kitoblari o'z sahifasida turadi.</p>
+  <div class="olg" data-bl="1"></div>
  </div>
 </section>
 <section class="band view" id="bolim-manga">
@@ -1918,7 +1917,7 @@ const olGet=k=>OLD[k]||(OLD[k]=fetch('ol-'+k+'.json').then(r=>{if(!r.ok)throw r.
 const olC=o=>`<a class="olc" href="#${o.k}-olami" style="--a:${o.a};--b:${o.b}"><b>${esc(o.t)}</b><span>${esc(o.d)}</span></a>`;
 document.querySelectorAll('[data-bl]').forEach(e=>e.insertAdjacentHTML('beforeend',OL.filter(o=>o.c===+e.dataset.bl).map(olC).join('')));
 {const G=[['#1a2a6a','#7a0d12'],['#3a2a14','#8a6a1e'],['#0a3d6b','#c9601a'],['#0f2a14','#5a3a7a']];let all=0;
-document.getElementById('bl-home').innerHTML=OLC.map((t,i)=>{const N=[...document.querySelectorAll(`[data-bl="${i}"] .olc>b`)].map(b=>b.textContent);all+=N.length;return`<a class="hub" href="#bolim-${OLB[i]}" style="background:linear-gradient(110deg,#0c0d10 0%,rgba(12,13,16,.75) 45%,rgba(12,13,16,.15)),linear-gradient(160deg,${G[i][0]},#05060a 55%,${G[i][1]})"><div><span class="chip">${N.length} ta olam</span><h3>${esc(t)}</h3><p>${esc(N.join(', '))}</p><b class="btn">Ichiga kirish</b></div></a>`}).join('');
+document.getElementById('bl-home').innerHTML=OLC.map((t,i)=>{const N=[...document.querySelectorAll(`[data-bl="${i}"] .olc>b`)].map(b=>b.textContent);all+=N.length;return`<a class="hub" href="#bolim-${OLB[i]}" style="background:linear-gradient(110deg,#0c0d10 0%,rgba(12,13,16,.75) 45%,rgba(12,13,16,.15)),linear-gradient(160deg,${G[i][0]},#05060a 55%,${G[i][1]})"><div><span class="chip">${N.length?N.length+' ta olam':'Hozircha bo\'sh'}</span><h3>${esc(t)}</h3><p>${esc(N.join(', ')||'Kitob olamlari Film va seriallar bo\'limida turadi.')}</p><b class="btn">Ichiga kirish</b></div></a>`}).join('');
 document.getElementById('st-olam').textContent=all}
 document.getElementById('ol-views').innerHTML=OL.map(o=>{const V=(id,t,b)=>`<section class="band view olv" id="${o.k}-${id}" style="--a:${o.a};--b:${o.b}"><div class="in"${id==='bilim'?` data-bilim="${o.k}"`:''}><div class="crumb"><a href="#bosh">Bosh sahifa</a> / ${blA(o.k)}${t?`<a href="#${o.k}-olami">${esc(o.t)}</a> / ${t}`:esc(o.t)}</div>${b}</div></section>`,L='<p class="note">Yuklanmoqda...</p>';
  return V('olami','',`<h2>${esc(o.t)}</h2><div data-ol="u">${L}</div>`)+V('asar','Asarlar',`<h2>Asarlar</h2><div data-ol="w">${L}</div>`)+V('xron','Xronologiya',`<h2>Xronologiya</h2><div data-ol="x">${L}</div>`)
