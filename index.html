@@ -277,7 +277,7 @@ h4.wo{margin:0 0 8px;font-size:17px;color:var(--fire)}
 .xk .xh{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:10px}.xk .xh b{font:700 22px/1.2 Cinzel,serif;overflow-wrap:anywhere}.xk .xh button{flex:none;width:44px;height:44px;margin:-6px -6px 0 0;border:0;border-radius:10px;background:none;color:inherit;font-size:20px;cursor:pointer}.xk .xh button:hover{background:var(--panel2)}.xk .xh button:focus-visible{outline:2px solid var(--fire)}
 .xk.qp .qi{height:180px;min-height:0;border-radius:10px}.xk .qi img{height:180px;max-height:none;object-fit:contain}.xk p{margin:10px 0}.xk dl{font-size:15px;margin:10px 0;gap:5px 14px}.xk .ql a{font-size:14px}.xk .btn{margin-top:12px}
 @media(max-width:700px){.xk.qp{left:8px;right:8px;top:auto;bottom:8px;width:auto;max-width:none;max-height:62%;padding:12px}.xk p,.xk dl{font-size:15px;line-height:1.4}.xk .xb2{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px}.xk.qp .qi,.xk.qp .qi img{height:104px;min-height:0}.xk p{margin:0}.xk .xh{margin-bottom:4px}.xk .xh b{font-size:19px}.xm.sel .xz{bottom:auto;top:10px;flex-direction:row}.xk.qp.alt{left:8px;right:8px;top:64px;bottom:auto}}@media(max-width:700px) and (hover:none){.xm.sel:not(.full) .xc{height:72vh}}
-.xi:empty{display:none}.xi p{margin:4px 0 8px}.xi .xr{display:flex;flex-wrap:wrap;gap:6px;max-height:150px;overflow:auto}.xi button{font-size:14px;padding:5px 11px;min-height:36px}.xi button.e{border-color:#e5402a;color:#ff8a78}.xi small{color:var(--mute)}
+.xb select{background:var(--bg);color:inherit;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font:inherit;font-size:15px;min-height:44px;max-width:min(260px,100%)}.xb select:focus-visible{outline:2px solid var(--fire)}.xf{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:15px}.xf[hidden]{display:none}.xf button{background:none;border:0;color:#ffc93c;font:inherit;text-decoration:underline;padding:8px 0;min-height:36px;cursor:pointer}.xi:empty{display:none}.xi p{margin:4px 0 8px}.xi .xr{display:flex;flex-wrap:wrap;gap:6px;max-height:150px;overflow:auto}.xi button{font-size:14px;padding:5px 11px;min-height:36px}.xi button.e{border-color:#e5402a;color:#ff8a78}.xi small{color:var(--mute)}
 @media(max-width:700px){.xc{height:60vh}}
 .qf{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 6px}
 .qf input,.qf select{font:inherit;font-size:16px;padding:11px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);min-height:46px}.qf input{flex:2 1 240px}.qf select{flex:1 1 200px;max-width:100%}
@@ -1116,7 +1116,7 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}[data-all],.qg+.
 <footer class="band">
  <div class="in">
   <p><b style="color:#fff">Yangi kino qo'shish yoki tuzatish.</b> Kinoni ko'rib bo'lgach, loyihada nomini va bahoingizni yozing, yoki sahifaning kerakli joyiga izoh (comment) qoldiring. Claude saytni o'sha yerda yangilaydi.</p>
-  <p>MYLIFE · Doston uchun shaxsiy kino kutubxonasi · Oxirgi yangilanish: 2026-12-28 (Olamlar: Titanlar hujumi: fasl, OVA, film va manga oldi sahifalari qayta yozildi)</p>
+  <p>MYLIFE · Doston uchun shaxsiy kino kutubxonasi · Oxirgi yangilanish: 2027-01-02 (Olamlar: Titanlar hujumi: 7 ta manga sahifasi manbadan qayta yozildi)</p>
  </div>
 </footer>
 
@@ -1671,7 +1671,8 @@ function qSet(k){QK=k;XM=QS[k].x;QHF=QS[k].f;const b=document.querySelector(`[da
  <p class="note">Barcha qahramonlar bitta xaritada. Suring, kattalashtiring va sichqonchani ism ustiga olib boring (telefonda ismni bosing): kartasi ochiladi va hamma aloqalari yonadi. Qizil: guruh boshlig'i. Uzuq qizil chiziq: dushmanlik.</p>
  <div class="xm" id="xm-${k}">
   <div class="xt"><div class="xs"><input id="xm-q-${k}" type="search" autocomplete="off" placeholder="Xaritadan topish: ${c.ex}..." aria-label="Xaritadan qahramon topish"><div class="xo" id="xm-o-${k}" hidden></div></div>
-  <div class="xb"><button type="button" data-x="all">Butun xarita</button><button type="button" data-x="home">${c.gn}</button><button type="button" data-l="0" aria-pressed="false">Oila</button><button type="button" data-l="1" aria-pressed="false">Ittifoq</button><button type="button" data-l="2" aria-pressed="false">Dushmanlik</button></div></div>
+  <div class="xb"><select id="xm-a-${k}" aria-label="Xarita uchun ${(c.fl||'Film yoki serial').toLowerCase()}"><option value="">${c.fa||'Barcha film va seriallar'}</option></select><button type="button" data-x="all">Butun xarita</button><button type="button" data-x="home">${c.gn}</button><button type="button" data-l="0" aria-pressed="false">Oila</button><button type="button" data-l="1" aria-pressed="false">Ittifoq</button><button type="button" data-l="2" aria-pressed="false">Dushmanlik</button></div></div>
+  <div class="xf" id="xm-f-${k}" aria-live="polite" hidden></div>
   <div class="xc"><canvas id="xm-c-${k}" role="img" aria-label="${c.t}: barcha qahramonlarning aloqalar xaritasi. Shu ma'lumot pastdagi ro'yxat va har bir qahramon sahifasida matn ko'rinishida ham bor."></canvas><div class="xk qp" id="xm-k-${k}" aria-live="polite" hidden></div><div class="xz"><button type="button" data-x="in" aria-label="Kattalashtirish">+</button><button type="button" data-x="out" aria-label="Kichraytirish">−</button><button type="button" data-x="full" aria-label="To'liq ekran">⛶</button></div></div>
   <div class="xi" id="xm-i-${k}"></div>
  </div>
@@ -1680,15 +1681,17 @@ function qSet(k){QK=k;XM=QS[k].x;QHF=QS[k].f;const b=document.querySelector(`[da
  <p class="note" id="qh-n-${k}">Yuklanmoqda...</p><div class="qg" id="qh-l-${k}"></div><button class="btn gh" type="button" id="qh-m-${k}" hidden>Yana ko'rsatish</button>`;
  qe('qh-q').addEventListener('input',()=>{QHF.n=48;qhShow()});
  qe('qh-g').addEventListener('change',e=>{QHF.g=e.target.value;QHF.n=48;qhShow()});
- qe('qh-a').addEventListener('change',e=>{QHF.a=e.target.value;QHF.n=48;qhShow()});
+ for(const x of['qh-a','xm-a'])qe(x).addEventListener('change',e=>{QHF.a=e.target.value;QHF.n=48;qhShow()});
  qe('qh-m').addEventListener('click',()=>{QHF.n+=96;qhShow()})}
-function xmShow(){const M=XM,k=QK;return Promise.all([qahLoad(k),M.D||fetch(k+'-xarita.json').then(r=>{if(!r.ok)throw r.status;return r.json()})]).then(([Q,D])=>{if(XM!==M)return;XM.Q=Q;const first=!XM.D;XM.D=XM.D||D;if(first)xmInit();requestAnimationFrame(()=>{if(XM!==M)return;xmSize();if(XM.want){const i=Q.by[XM.want];XM.want='';if(i!=null){xmSel(i,1);qe('xm').scrollIntoView({block:'center'})}}else if(first)xmHome();xmDraw()})}).catch(()=>{if(XM===M)qe('xm-i').textContent="Xarita yuklanmadi, sahifani yangilang."})}
-const xmHome=()=>{const c=XM.D.c[0];XM.x=c[1];XM.y=c[2];XM.s=Math.max(.5,Math.min(1.1,Math.min(XM.w,XM.h*1.25)/(c[3]*2)))};
+function xmShow(){const M=XM,k=QK;return Promise.all([qahLoad(k),M.D||fetch(k+'-xarita.json').then(r=>{if(!r.ok)throw r.status;return r.json()})]).then(([Q,D])=>{if(XM!==M)return;XM.Q=Q;const first=!XM.D;XM.D=XM.D||D;if(first)xmInit();requestAnimationFrame(()=>{if(XM!==M)return;xmSize();xmFilt();if(XM.want){const i=Q.by[XM.want];XM.want='';if(i!=null){xmSel(i,1);qe('xm').scrollIntoView({block:'center'})}}else if(first&&!XM.fk)xmHome();xmDraw()})}).catch(()=>{if(XM===M)qe('xm-i').textContent="Xarita yuklanmadi, sahifani yangilang."})}
+const xmHome=()=>{const c=XM.D.c[0];if(!c)return;XM.x=c[1];XM.y=c[2];XM.s=Math.max(.5,Math.min(1.1,Math.min(XM.w,XM.h*1.25)/(c[3]*2)))};
 function xmSize(){const c=XM.c,b=c.parentElement.getBoundingClientRect(),r=Math.min(window.devicePixelRatio||1,2);XM.w=b.width;XM.h=b.height;XM.r=r;const W=Math.round(b.width*r),H=Math.round(b.height*r);if(c.width!==W||c.height!==H){c.width=W;c.height=H}}
-function xmFit(I){const P=XM.D.p;let a=1e9,b=1e9,c=-1e9,d=-1e9;I.forEach(i=>{a=Math.min(a,P[i][0]-90);c=Math.max(c,P[i][0]+90);b=Math.min(b,P[i][1]-40);d=Math.max(d,P[i][1]+40)});XM.x=(a+c)/2;XM.y=(b+d)/2;const w=XM.w-XM.pl,h=XM.h-XM.pb;XM.s=Math.min(1.2,w/(c-a),h/(d-b))*.96;XM.x-=XM.pl/2/XM.s;XM.y+=XM.pb/2/XM.s}
+function xmFit(I){if(!I.length)return;const P=XM.D.p;let a=1e9,b=1e9,c=-1e9,d=-1e9;I.forEach(i=>{a=Math.min(a,P[i][0]-90);c=Math.max(c,P[i][0]+90);b=Math.min(b,P[i][1]-40);d=Math.max(d,P[i][1]+40)});XM.x=(a+c)/2;XM.y=(b+d)/2;const w=XM.w-XM.pl,h=XM.h-XM.pb;XM.s=Math.min(1.2,w/(c-a),h/(d-b))*.96;XM.x-=XM.pl/2/XM.s;XM.y+=XM.pb/2/XM.s}
+/* Butun xarita; filtr yoqilganda guruh doiralari nomlari bilan to'liq sig'adi */
+function xmAll(){if(!XM.fk)return xmFit(XM.D.p.map((_,i)=>i));const C=XM.D.c;if(!C.length)return;const m=(f,g)=>f(...C.map(g)),a=m(Math.min,c=>c[1]-c[3]),b=m(Math.max,c=>c[1]+c[3]),t=m(Math.min,c=>c[2]-c[3]),d=m(Math.max,c=>c[2]+c[3]);XM.x=(a+b)/2;XM.y=(t+d)/2;XM.s=Math.min(1.2,XM.w/(b-a),XM.h/(d-t))}
 /* Qahramonning hamma aloqalari: [raqam, tur, yorliq] */
 const qLb=(i,j)=>((XM.Q.q[i].l||0)[j]);
-const xmRel=i=>{const r=XM.Q.q[i].r,F=[,'ittifoqchi','raqib','aloqador'],m=new Map();r.forEach((l,k)=>l.forEach(x=>{const j=k?x:x[0];if(!m.has(j))m.set(j,[j,k,k?qLb(i,j)||F[k]:x[1]])}));const p=XM.D.p[i][2];if(p>=0&&!m.has(p))m.set(p,[p,3,XM.D.p[i][3]||'jamoa boshlig\'i']);return[...m.values()]};
+const xmRel=i=>{const r=XM.Q.q[i].r,F=[,'ittifoqchi','raqib','aloqador'],m=new Map();r.forEach((l,k)=>l.forEach(x=>{const j=k?x:x[0];if(XM.D.p[j]&&!m.has(j))m.set(j,[j,k,k?qLb(i,j)||F[k]:x[1]])}));const p=XM.D.p[i][2];if(p>=0&&!m.has(p))m.set(p,[p,3,XM.D.p[i][3]||'jamoa boshlig\'i']);return[...m.values()]};
 function xmDraw(){if(XM.raf)return;const M=XM;XM.raf=requestAnimationFrame(()=>{M.raf=0;if(XM!==M||!M.c||!M.c.offsetParent)return;const{D,Q,s,w,h,r,sel}=XM,P=D.p,g=XM.c.getContext('2d'),X=x=>(x-XM.x)*s+w/2,Y=y=>(y-XM.y)*s+h/2,FN='"Source Sans 3",system-ui,sans-serif';
  g.setTransform(r,0,0,r,0,0);g.fillStyle='#16181d';g.fillRect(0,0,w,h);const R=sel>=0?xmRel(sel):[],on=new Set([sel,...R.map(x=>x[0])]),dim=sel>=0,G=dim?XM.g[sel]:-1,LB=[],LN=new Map(),PL=new Map();
  const line=(a,b,c,d,e,t,al,wd)=>{const x1=X(a),y1=Y(b),x2=X(c),y2=Y(d);if(Math.max(x1,x2)<0||Math.min(x1,x2)>w||Math.max(y1,y2)<0||Math.min(y1,y2)>h)return;const q=(e?1:0)+'|'+al+'|'+(wd||Math.max(.6,(e?2.6:1.8)*Math.min(1,s*1.2)));let L=LN.get(q);if(!L)LN.set(q,L=new Path2D());L.moveTo(x1,y1);L.lineTo(x2,y2);if(t)LB.push([x1,y1,x2,y2,t,e,al])};
@@ -1725,12 +1728,34 @@ function xmSel(i,fly,hov){XM.sel=i;XM.hov=!!hov&&i>=0;const box=qe('xm-i'),K=qe(
 function xmPin(i){const s=[XM.x,XM.y,XM.s],a=qe('xm-k').classList.contains('alt');xmSel(i);[XM.x,XM.y,XM.s]=s;qe('xm-k').classList.toggle('alt',a);xmSide(qe('xm-k'),i);xmDraw()}
 function xmSide(K,i){const p=XM.D.p[i],v=XM.W[i]*XM.s/2+12,q=21*XM.s+12,x=(p[0]-XM.x)*XM.s+XM.w/2,y=(p[1]-XM.y)*XM.s+XM.h/2,hit=()=>{const l=K.offsetLeft,t=K.offsetTop;return x+v>l&&x-v<l+K.offsetWidth&&y+q>t&&y-q<t+K.offsetHeight};if(hit()){K.classList.toggle('alt');if(hit())K.classList.toggle('alt')}}
 const xmZoom=(f,x=XM.w/2,y=XM.h/2)=>{const n=Math.max(.04,Math.min(2.2,XM.s*f)),k=1/XM.s-1/n;XM.x+=(x-XM.w/2)*k;XM.y+=(y-XM.h/2)*k;XM.s=n;xmDraw()};
-function xmInit(){const c=XM.c=qe('xm-c'),Q=XM.Q,P=XM.D.p,K=QK,$=i=>document.getElementById(i+'-'+K);XM.N=Q.q.map(e=>e.n.replace(/ \(.*/,''));XM.W=XM.N.map(t=>Math.max(64,t.length*9.2+30));
- const root=i=>{while(P[i][2]>=0)i=P[i][2];return P[i][2]===-1?XM.D.c.findIndex(c=>c[4]===i):-2-P[i][2]};XM.g=P.map((_,i)=>root(i));
- XM.cs=[...XM.D.c].sort((a,b)=>(b===XM.D.c[0])-(a===XM.D.c[0])||b[3]-a[3]);XM.ex=[];Q.q.forEach((e,i)=>[0,1,2].forEach(k=>e.r[k].forEach(x=>{const j=k?x:x[0];if(j>i&&P[i][2]!==j&&P[j][2]!==i)XM.ex.push([i,j,k,k?qLb(i,j)||(k===1?'ittifoqchi':'raqib'):x[1]])})));
+/* Joylashuvni xaritaga qo'yadi: XM.g guruh raqami, XM.cs guruhlar chizish tartibida, XM.ex daraxtga kirmagan aloqalar. p siyrak bo'lishi mumkin (filtrda yashirilganlar yo'q) */
+function xmUse(D){const P=D.p,Q=XM.Q.q;XM.D=D;
+ const root=i=>{while(P[i][2]>=0)i=P[i][2];return P[i][2]===-1?D.c.findIndex(c=>c[4]===i):-2-P[i][2]};XM.g=P.map((_,i)=>root(i));
+ XM.cs=[...D.c].sort((a,b)=>(b===D.c[0])-(a===D.c[0])||b[3]-a[3]);XM.ex=[];P.forEach((p,i)=>[0,1,2].forEach(k=>Q[i].r[k].forEach(x=>{const j=k?x:x[0];if(j>i&&P[j]&&p[2]!==j&&P[j][2]!==i)XM.ex.push([i,j,k,k?qLb(i,j)||(k===1?'ittifoqchi':'raqib'):x[1]])})))}
+/* Tanlangan film yoki guruh qahramonlari uchun ixcham joylashuv: guruhlar saqlanadi, boshlig'i filtrdan o'tmagan guruh markazida nomi turadi */
+function xmPart(keep){const D=XM.D0,S=new Set(keep),G=new Map(),P=[],C=[];xmUse(D);
+ keep.forEach(i=>{const g=XM.g[i];G.has(g)?G.get(g).push(i):G.set(g,[i])});
+ G.forEach((I,g)=>{const c=D.c[g],h=c[4]>=0&&S.has(c[4])?c[4]:-1,t=c[0].replace(/ \(.*/,''),B=[],kids=new Map(),up=i=>D.p[i][2]>=0&&S.has(D.p[i][2])?D.p[i][2]:-1,O=[];
+  I.forEach(i=>{if(i===h)return;const u=up(i);kids.has(u)?kids.get(u).push(i):kids.set(u,[i])});
+  const walk=u=>(kids.get(u)||[]).forEach(i=>{O.push(i);walk(i)});walk(h);if(h>=0)walk(-1);
+  const put=(i,x,y)=>{B.push([i,x,y,(i<0?Math.max(120,t.length*10+50):XM.W[i])/2])};put(h,0,0);
+  O.forEach((i,n)=>{const v=XM.W[i]/2;for(let k=0;;k++){const a=n*2.4+k*.37,R=95+k*3.2,x=Math.cos(a)*R*1.25,y=Math.sin(a)*R;if(!B.some(b=>Math.abs(b[1]-x)<b[3]+v+26&&Math.abs(b[2]-y)<(b[0]===h?84:62))){put(i,x,y);break}}});
+  C.push({g,h,t:c[0],B,n:I.length,r:Math.max(...B.map(b=>Math.hypot(Math.abs(b[1])+b[3]-14,Math.abs(b[2])+14)))+(h>=0?36:16)})});
+ const W=Math.max(.6,Math.min(1.7,XM.w/XM.h)),first=C.find(c=>c.g===0);C.sort((a,b)=>b.r-a.r);C.forEach((c,n)=>{for(let k=0;;k++){const a=k*.5,R=n?k*7:0,x=Math.cos(a)*R*W,y=Math.sin(a)*R;if(!C.slice(0,n).some(o=>Math.hypot(o.x-x,o.y-y)<o.r+c.r+14)){c.x=x;c.y=y;break}}});
+ if(first){C.splice(C.indexOf(first),1);C.unshift(first)}
+ C.forEach((c,n)=>c.B.forEach(([i,x,y])=>{if(i<0)return;const o=D.p[i],u=o[2],ok=u>=0?S.has(u):u<-1;P[i]=[c.x+x,c.y+y,i===c.h?-1:u>=0&&S.has(u)?u:c.h>=0?c.h:-2-n,ok?o[3]:'',ok?o[4]:0]}));
+ return{p:P,c:C.map(c=>[c.t,c.x,c.y,c.r,c.h,c.n]),s:D.s.filter(l=>S.has(l[0])&&S.has(l[1]))}}
+/* Ro'yxatdagi film va guruh filtri xaritaga ham o'tadi; ism bo'yicha qidiruv faqat ro'yxatniki */
+function xmFilt(){const Q=XM.Q,F=QHF;if(!XM.D0||!XM.c.offsetParent)return;const key=F.a||F.g?F.a+'|'+F.g:'';if(XM.fk===key)return;const had=XM.fk;XM.fk=key;
+ const g=Q.g.find(x=>x.s===F.g),I=key?(g?g.m:Q.o).filter(i=>!F.a||Q.q[i].fa.includes(F.a)):null;
+ xmUse(I?xmPart(I):XM.D0);xmSel(-1);qe('xm-o').hidden=true;qe('xm-q').value='';
+ const f=qe('xm-f'),n=[F.a&&Q.at[F.a],g&&g.t].filter(Boolean).map(esc).join(', ');f.hidden=!I;f.innerHTML=I?`<span>${n}: ${I.length?I.length+' ta qahramon va ular orasidagi aloqalar':'bunday qahramon yo\'q'}</span><button type="button" data-x="nof">Hammasini ko'rsatish</button>`:'';
+ if(I)xmAll();else if(had)xmHome();xmDraw()}
+function xmInit(){const c=XM.c=qe('xm-c'),Q=XM.Q,K=QK,$=i=>document.getElementById(i+'-'+K);XM.N=Q.q.map(e=>e.n.replace(/ \(.*/,''));XM.W=XM.N.map(t=>Math.max(64,t.length*9.2+30));
+ XM.D0=XM.D;xmUse(XM.D);
  const T=new Map();let mv=0,pd=0;const at=e=>{const b=c.getBoundingClientRect();return[e.clientX-b.left,e.clientY-b.top]};
  /* n nuqtadagi ism; px: ism atrofida kamida shuncha joy ham hisobga olinadi */
- const hitAt=(n,px)=>{const x=(n[0]-XM.w/2)/XM.s+XM.x,y=(n[1]-XM.h/2)/XM.s+XM.y,pad=Math.max(0,(px-21*XM.s)/XM.s);let b=-1,bd=1e9;P.forEach((p,i)=>{const dx=Math.abs(p[0]-x)-XM.W[i]/2-pad,dy=Math.abs(p[1]-y)-21-pad;if(dx<0&&dy<0){const d=Math.hypot(p[0]-x,p[1]-y);if(d<bd){bd=d;b=i}}});return b};
+ const hitAt=(n,px)=>{const x=(n[0]-XM.w/2)/XM.s+XM.x,y=(n[1]-XM.h/2)/XM.s+XM.y,pad=Math.max(0,(px-21*XM.s)/XM.s);let b=-1,bd=1e9;XM.D.p.forEach((p,i)=>{const dx=Math.abs(p[0]-x)-XM.W[i]/2-pad,dy=Math.abs(p[1]-y)-21-pad;if(dx<0&&dy<0){const d=Math.hypot(p[0]-x,p[1]-y);if(d<bd){bd=d;b=i}}});return b};
  /* sichqoncha ism ustiga borsa, bosmasdan karta ochiladi; qisqa kutish yo'l-yo'lakay o'tilgan ismlarni o'tkazib yuboradi */
  let hv=-1,ht=0,hc=0;const shut=ms=>{clearTimeout(hc);hc=setTimeout(()=>{if(XM.c===c&&XM.hov)xmSel(-1,0,1)},ms)};
  c.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;if(!e.buttons)T.delete(e.pointerId);if(e.buttons||T.size)return;const b=hitAt(at(e),4);if(b===hv)return;hv=b;c.style.cursor=b<0?'':'pointer';clearTimeout(ht);clearTimeout(hc);if(b<0)shut(900);else if(b!==XM.sel)ht=setTimeout(()=>{if(!T.size&&XM.c===c)xmSel(b,0,1)},XM.sel>=0&&!XM.hov?400:90)});
@@ -1743,8 +1768,8 @@ function xmInit(){const c=XM.c=qe('xm-c'),Q=XM.Q,P=XM.D.p,K=QK,$=i=>document.get
  c.addEventListener('pointerup',up);c.addEventListener('pointercancel',up);
  c.addEventListener('wheel',e=>{if(!XM.act&&!e.ctrlKey&&!$('xm').classList.contains('full'))return;e.preventDefault();const[x,y]=at(e);xmZoom(Math.exp(-Math.max(-60,Math.min(60,e.deltaY))*.004),x,y)},{passive:false});c.addEventListener('mouseleave',()=>{if(!T.size)XM.act=0});
  const full=f=>{$('xm').classList.toggle('full',f);document.body.style.overflow=$('xm').classList.contains('full')?'hidden':'';xmSize();xmDraw()};
- $('xm').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const x=b.dataset.x;if(b.dataset.i){xmSel(+b.dataset.i,1);$('xm-o').hidden=true}else if(b.dataset.l){const k=+b.dataset.l;XM.l[k]=!XM.l[k];b.setAttribute('aria-pressed',XM.l[k]);if(XM.sel>=0)xmSel(-1);xmDraw()}else if(x==='cls')xmSel(-1);else if(x==='in')xmZoom(1.5);else if(x==='out')xmZoom(1/1.5);else if(x==='full')full();else if(x==='all'){xmSel(-1);xmFit(P.map((_,i)=>i));xmDraw()}else if(x==='home'){xmSel(-1);xmHome();xmDraw()}});
- $('xm-q').addEventListener('input',()=>{const w=norm($('xm-q').value.trim()).split(/\s+/).filter(Boolean),o=$('xm-o'),l=w.length?Q.o.filter(i=>w.every(v=>Q.q[i].k.includes(v))).slice(0,7):[];o.hidden=!w.length;o.innerHTML=l.length?l.map(i=>`<button type="button" data-i="${i}">${esc(Q.q[i].n)} <small>${esc(Q.q[i].w)}</small></button>`).join(''):'<button type="button" disabled>Topilmadi</button>'});
+ $('xm').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const x=b.dataset.x;if(b.dataset.i){xmSel(+b.dataset.i,1);$('xm-o').hidden=true}else if(b.dataset.l){const k=+b.dataset.l;XM.l[k]=!XM.l[k];b.setAttribute('aria-pressed',XM.l[k]);if(XM.sel>=0)xmSel(-1);xmDraw()}else if(x==='cls')xmSel(-1);else if(x==='in')xmZoom(1.5);else if(x==='out')xmZoom(1/1.5);else if(x==='full')full();else if(x==='all'){xmSel(-1);xmAll();xmDraw()}else if(x==='nof'){Object.assign(QHF,{a:'',g:'',n:48});qhShow()}else if(x==='home'){xmSel(-1);xmHome();xmDraw()}});
+ $('xm-q').addEventListener('input',()=>{const w=norm($('xm-q').value.trim()).split(/\s+/).filter(Boolean),o=$('xm-o'),l=w.length?Q.o.filter(i=>XM.D.p[i]&&w.every(v=>Q.q[i].k.includes(v))).slice(0,7):[];o.hidden=!w.length;o.innerHTML=l.length?l.map(i=>`<button type="button" data-i="${i}">${esc(Q.q[i].n)} <small>${esc(Q.q[i].w)}</small></button>`).join(''):`<button type="button" disabled>${XM.fk?'Tanlanganlar orasida topilmadi':'Topilmadi'}</button>`});
  $('xm-q').addEventListener('keydown',e=>{if(e.key==='Enter'){const b=$('xm-o').querySelector('[data-i]');if(b)b.click()}});
  document.addEventListener('keydown',e=>{if(e.key!=='Escape'||!c.offsetParent)return;if(XM.sel>=0)xmSel(-1);else if($('xm').classList.contains('full'))full(false)});addEventListener('hashchange',()=>{if($('xm').classList.contains('full'))full(false)});
  addEventListener('resize',()=>{if(c.offsetParent){xmSize();xmDraw()}});if(document.fonts)document.fonts.ready.then(xmDraw)}
@@ -1799,7 +1824,7 @@ const qTile=(e,t,x)=>`<a class="qt${x?' x':''}" href="${qHref(e)}">${qImg(e,200)
 function qhSet(f){if(!f)return;Object.assign(QHF,{g:'',a:'',n:48});qe('qh-q').value='';if(f.startsWith('g-'))QHF.g=f.slice(2);if(f.startsWith('a-'))QHF.a=f.slice(2);if(f.startsWith('x-'))XM.want=f.slice(2)}
 function qhShow(){const k=QK;return qahLoad(k).then(D=>{if(QK!==k)return;const G=qe('qh-g'),A=qe('qh-a');
  if(G.options.length<2){G.insertAdjacentHTML('beforeend',D.g.filter(g=>g.n>1).sort((a,b)=>b.n-a.n).map(g=>`<option value="${g.s}">${esc(g.t)} (${g.n})</option>`).join(''));A.insertAdjacentHTML('beforeend',D.fl.filter(a=>a[3]).map(a=>`<option value="${a[0]}">${esc(a[1])} (${a[3]})</option>`).join(''))}
- const g=D.g.find(x=>x.s===QHF.g);if(g&&g.n<2&&![...G.options].some(o=>o.value===g.s))G.add(new Option(g.t+' (1)',g.s));G.value=QHF.g;A.value=QHF.a;
+ const g=D.g.find(x=>x.s===QHF.g);if(g&&g.n<2&&![...G.options].some(o=>o.value===g.s))G.add(new Option(g.t+' (1)',g.s));G.value=QHF.g;A.value=QHF.a;const B=qe('xm-a');if(B.options.length<2&&A.options.length>1)B.innerHTML=A.innerHTML;B.value=QHF.a;xmFilt();
  const w=norm(qe('qh-q').value.trim()).split(/\s+/).filter(Boolean),l=(g?g.m:D.o).filter(i=>(!QHF.a||D.q[i].fa.includes(QHF.a))&&w.every(v=>D.q[i].k.includes(v)));
  qe('qh-n').textContent=l.length?`${l.length} ta qahramon`+(l.length>QHF.n?`, ${QHF.n} tasi ko'rsatildi`:''):"Bunday qahramon topilmadi. Boshqa yozilishini sinab ko'ring, masalan inglizcha nomini.";
  qe('qh-l').innerHTML=l.slice(0,QHF.n).map(i=>{const e=D.q[i];return qTile(e,e.g.length?D.g[e.g[0][0]].t:D.at[e.a]||'')}).join('');qe('qh-m').hidden=l.length<=QHF.n}).catch(()=>{if(QK===k)qe('qh-n').textContent="Yuklab bo'lmadi, sahifani yangilang."})}
